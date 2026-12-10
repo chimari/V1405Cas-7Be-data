@@ -2,6 +2,20 @@
 
 Reproduction data for *Ionization corrections to ⁷Be abundances in classical novae: New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae*.
 
+## Single-EW reproduction update — 10 December 2026
+
+Start with [the canonical EW master](reproduction_20261210/EW_master.csv) and [pipeline instructions](reproduction_20261210/README.md). Download [the self-contained EW/data update](reproduction_20261210/V1405Cas_single_EW_reproduction_20261210.zip), extract it, and run `ew_pipeline/run.py`, `build_tables.py`, then `verify.py`. Dependencies: numpy, pandas, scipy, h5py.
+
+The 134-row master is the sole editable adopted EW input (118 primary transitions + 16 diagnostic features). The root CSV is a byte-identical distribution mirror of `ew_pipeline/inputs/EW_master.csv` inside the ZIP. Both publication line tables are generated subsets, not independently edited sources.
+
+The update freshly refits the six-parameter CoG, inverts individual EWs, and exports lower-level targets for Cloudy. It supplies the [baseline solution](reproduction_20261210/baseline_CoG_solution.csv), [generated TeX table](reproduction_20261210/cog_baseline.tex), [stage-by-stage index](reproduction_20261210/REPRODUCTION_INDEX.csv), and [verification results](reproduction_20261210/verification.json). The primary solution is reproduced within 0.001 K and 1e-6 dex; no saved best-fit normalization is used as an input. The fixed opacity, sampling/window geometry, Mn HFS, Mg components and pinned Korg partition table are included.
+
+Scope: Cloudy and the 512-draw uncertainty propagation are **not rerun** by this pipeline. Their earlier inputs and archived results remain in the three packages below. The additional Balmer constraint is profile-derived, not an EW row. The reconstructed Fe I display amplitude differs from the historical value by 0.0031 dex and is explicitly reported; this does not replace any adopted abundance target. The new appendix illustration sources, including the UV025 incident-spectrum plot, are also preserved in the update.
+
+The existing scientific EWs and adopted abundances are unchanged. Verify downloads with [SHA256SUMS](SHA256SUMS). All earlier archives remain unchanged.
+
+## Earlier complete figure and model archives
+
 Download the [base reproduction archive](V1405Cas-7Be-reproduction.zip), the [Fe/H update](V1405Cas-7Be-FeH-update-20261127.zip), and the [fifth-review update](V1405Cas-7Be-referee5-update-20261127.zip). Extract them in that order into the same directory and replace matching files. Start with the resulting manuscript_reproduction/README.md. It indexes 23 manuscript figures, 18 tables, four electronic tables, and three supplementary figures.
 
 **Matching manuscript version.** The 27 November 2026 fifth-review revision adds UV025 synthetic photometry (section 7.1), the Fe II column comparison (Table 14), and the eight Balmer sensitivity runs (Table 18, Appendix 9). The fifth-review update includes source CSVs, calculation scripts, Cloudy C25.00 input decks and selected diagnostic outputs. For the earlier Fe/H and hydrogen-column grids, Figure 23, and the comparison-nova diagnostics, use the Fe/H update.

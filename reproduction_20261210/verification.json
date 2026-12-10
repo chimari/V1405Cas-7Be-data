@@ -1,0 +1,18 @@
+{
+  "primary_rows": 118,
+  "diagnostic_features": 16,
+  "Tex_difference_K": -0.00012192506619612686,
+  "max_primary_EW_difference_dex": 9.13901838313787e-09,
+  "max_inverse_column_difference_dex": 2.5295321393059567e-12,
+  "one_percent_EW_control_max_parameter_change": 0.00021116413322808114,
+  "diagnostic_display_differences_dex": {
+    "Ca HK": 1.1860096282845234e-06,
+    "Na D1": -2.579919140544007e-07,
+    "Na joint control": -1.8779987520645136e-07,
+    "Fe I linear EW": -0.003131910336831467,
+    "V II provisional": -5.757194361954987e-05
+  },
+  "diagnostic_note": "Ground/Mg columns reproduce closely. Fe I weak-line display uses the explicit canonical sideband/noise prescription; its 0.0031 dex difference from the historical display normalization is reported, not silently substituted into the paper. Fe I is a Cloudy EW screen, not an adjusted abundance target.",
+  "scope": "Fresh 118-line refit + individual EW inversions + diagnostic targets. Cloudy executables and uncertainty Monte Carlo are not executed by this run.",
+  "all_primary_regression_checks_passed": true
+}

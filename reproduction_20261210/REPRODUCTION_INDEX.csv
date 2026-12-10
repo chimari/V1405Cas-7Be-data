@@ -1,0 +1,9 @@
+stage,input,code,output,verification_scope
+Primary EW/atomic/window inputs,inputs/EW_master.csv,run.py + core.py,output/baseline_CoG_solution.csv; output/primary_predictions.csv,fresh_refit_verified
+Observed lower-level columns,same master + response auxiliaries,run.py,output/observed_lower_levels_per_line.csv; output/observed_lower_level_targets.csv,fresh_inversion_verified
+Diagnostic columns and targets,same master + Mg component data,diagnostics.py,output/diagnostic_predictions.csv; output/Cloudy_observed_level_targets.csv,fresh_inversion_with_legacy_display_differences_reported
+Primary and diagnostic publication tables,same master,build_tables.py,output/primary_lines.tex; output/diagnostic_lines.tex,generated_from_single_EW_master
+CoG reference parameters and U(T),same master + partition_funcs.h5,build_tables.py,output/cog_baseline.tex,generated_from_fresh_refit
+Cloudy reference slab and atomic files,cloudy_reference/model.in; cloudy_data_sha256.json; cloudy_overlays/,"Cloudy C25.00, version in CLOUDY_DATA.md",cloudy_reference/depth_outputs.zip; assessment.json,archived_only_no_Cloudy_rerun
+Conditional errors / response matrix / 512 draws,"three published 20261127 archives, see root README and SHA256SUMS",original archive scripts,saved intervals and draws in archived reproduction,archived_only_not_recomputed_from_this_master
+New explanatory appendix plots,appendix_sources/ and UV025_sources/ in update archive,their build.py scripts,included PDFs,illustration_sources_and_cached_inputs_archived
