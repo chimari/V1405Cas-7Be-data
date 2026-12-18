@@ -1,0 +1,150 @@
+{
+  "date_JST": "2026-12-19",
+  "baseline_commit": "ac8b86b6e50c0920a237eaa077ab1fd736341bec",
+  "figures": 26,
+  "tables": 23,
+  "manuscript_pages": 45,
+  "files": {
+    "FIGURE_INDEX.csv": {
+      "bytes": 6491,
+      "sha256": "1fc544859c0a6f0a644e9b00a4b87375f8c504fc555597b77871a28933c2900a"
+    },
+    "FILE_MANIFEST.json": {
+      "bytes": 746035,
+      "sha256": "daf73ee334a92eb9c870b7b15968ef9028e05745e5921e9b577865000a16cc40"
+    },
+    "README.md": {
+      "bytes": 2679,
+      "sha256": "2ee62b3dd53849051b2bab7e80192908c612e8898c916bcec022c6384647c2ee"
+    },
+    "REPRODUCTION.md": {
+      "bytes": 3822,
+      "sha256": "dcf4c4d76042b97d48ff6716a9393feca0d786bcafe91f1b363fecc52bd57a40"
+    },
+    "V1405Cas_v64_full_readthrough_source_20261219.zip": {
+      "bytes": 4431951,
+      "sha256": "3c5b19733b6e69daf246d9d2a1af965af8f0c846165063fece33e26db164b6dc"
+    },
+    "model_controls.zip.part001": {
+      "bytes": 8388608,
+      "sha256": "24bcc5c4f16d8d5a6bc6d031e04ebbced24ef8e7ba75f3891ea73c81b8902a68"
+    },
+    "model_controls.zip.part002": {
+      "bytes": 8388608,
+      "sha256": "828a33f49e0c7edc932c38dd57fa676461025a83f8f6dcd7b96d4b5a01bacc6c"
+    },
+    "model_controls.zip.part003": {
+      "bytes": 8388608,
+      "sha256": "eb2cd0e25ae0df34f85aca1f5f6fe12181cc258945cb976a748a33871f900b0f"
+    },
+    "model_controls.zip.part004": {
+      "bytes": 8388608,
+      "sha256": "f412fc8e9d32fe130f0df470e870d615b7122dbb2adb1307c3c2d828b8d936fb"
+    },
+    "model_controls.zip.part005": {
+      "bytes": 8388608,
+      "sha256": "b3c8e0991e2393f8b783397f1bf04660ae52a091344a78d457ed3cc36bf903a2"
+    },
+    "model_controls.zip.part006": {
+      "bytes": 8388608,
+      "sha256": "4c0b51e6ac49b33bc126d5082363eeb8ddc8ccbefab358bcca9ffdab221eb332"
+    },
+    "model_controls.zip.part007": {
+      "bytes": 8388608,
+      "sha256": "4788d5e1d026fde1f27485a72c949a3efa94fc0fad3e17e2bfa814f6abc1b983"
+    },
+    "model_controls.zip.part008": {
+      "bytes": 8388608,
+      "sha256": "a30681942a3fb05531c5b2addda7e398c2bcfeb16a88192e933f6ca6937379e7"
+    },
+    "model_controls.zip.part009": {
+      "bytes": 8388608,
+      "sha256": "987ccb6b20614c3b011a62a8af9b6a27ea6494106a7fb82169e47b9aa29a2222"
+    },
+    "model_controls.zip.part010": {
+      "bytes": 6577680,
+      "sha256": "e49644202936766a170cac82c9ec205daa5b8c702354e34af14084677be7813e"
+    },
+    "reassemble_verify.py": {
+      "bytes": 1820,
+      "sha256": "c4315acb2187edd31f025cd909048eb6bbce3d32beb2d7fa2dea141332868232"
+    },
+    "redraw_validation.json": {
+      "bytes": 553,
+      "sha256": "cf0b2a2a7b60f6c8a78a0d6e84835c71d93dde4d6702cdf2cf15ab1c97dc7a4e"
+    },
+    "scientific_inputs.zip.part001": {
+      "bytes": 8388608,
+      "sha256": "2665c61dbaf8c6a19e2d26ccef9079c7072602556489a3a5bd69fa8a0754048c"
+    },
+    "scientific_inputs.zip.part002": {
+      "bytes": 8388608,
+      "sha256": "3fcb70fdb4b4c506d0aec42cfe516c3effd2993431ab6b4fb3cc7641351faca6"
+    },
+    "scientific_inputs.zip.part003": {
+      "bytes": 8388608,
+      "sha256": "b4db86d97db063a2b82e00c7621ce097779d0c35af22b3596070180326b69446"
+    },
+    "scientific_inputs.zip.part004": {
+      "bytes": 8388608,
+      "sha256": "537cb2652ccd23859db337c0a2be0780a0cd5beb88f5480d9463e3245554318f"
+    },
+    "scientific_inputs.zip.part005": {
+      "bytes": 8388608,
+      "sha256": "00b65632015dacdd8a2fa30b184e5341a71f6ff15dc957ed0de42a1b4e2a0c20"
+    },
+    "scientific_inputs.zip.part006": {
+      "bytes": 8388608,
+      "sha256": "31475410ef7d4f0a9c7a0c847a58abce3201ea89589b2a0612ed93b05732278a"
+    },
+    "scientific_inputs.zip.part007": {
+      "bytes": 8388608,
+      "sha256": "5b75b41e3ab071569ebac5b484ac91d78516b0e91ddea6cf714b32c99600b4fa"
+    },
+    "scientific_inputs.zip.part008": {
+      "bytes": 8388608,
+      "sha256": "401b27a3ec8be7bf9f58e04d35889d4f59793618f6f9148d347d8ee332b6e66d"
+    },
+    "scientific_inputs.zip.part009": {
+      "bytes": 2533028,
+      "sha256": "ed0b96d32fb08b095f082ebcc72843a921f0fe81abb9a67d54bfdb151dd23513"
+    },
+    "software_versions.json": {
+      "bytes": 202,
+      "sha256": "e85beca86f6caaefdbb9aecf81d672572f255bf558b30a42bbf74a5d04068923"
+    }
+  },
+  "split_archives": {
+    "model_controls.zip": {
+      "bytes": 82075152,
+      "sha256": "9f541e4cb4a7a783823cbf225ff85829b84b7a5058408c919cda096254dd5496",
+      "parts": [
+        "model_controls.zip.part001",
+        "model_controls.zip.part002",
+        "model_controls.zip.part003",
+        "model_controls.zip.part004",
+        "model_controls.zip.part005",
+        "model_controls.zip.part006",
+        "model_controls.zip.part007",
+        "model_controls.zip.part008",
+        "model_controls.zip.part009",
+        "model_controls.zip.part010"
+      ]
+    },
+    "scientific_inputs.zip": {
+      "bytes": 69641892,
+      "sha256": "f49ec38dac4ba40ccd5d073da4d4cd8706391c101e6265826d1e1c7f6f85cd7e",
+      "parts": [
+        "scientific_inputs.zip.part001",
+        "scientific_inputs.zip.part002",
+        "scientific_inputs.zip.part003",
+        "scientific_inputs.zip.part004",
+        "scientific_inputs.zip.part005",
+        "scientific_inputs.zip.part006",
+        "scientific_inputs.zip.part007",
+        "scientific_inputs.zip.part008",
+        "scientific_inputs.zip.part009"
+      ]
+    }
+  }
+}

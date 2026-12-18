@@ -2,6 +2,12 @@
 
 Reproduction data for *Ionization corrections to ⁷Be abundances in classical novae: New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae*.
 
+## V64 figure/data backup — 19 December 2026
+
+The [latest additive snapshot](revision_20261219/README.md) matches the 45-page manuscript with **26 figures and 23 tables**. It adds current figure PDFs, source/input mappings, canonical EW/CoG and later analysis data, density/velocity and 5–7 km/s controls, selected final Cloudy outputs, and the latest plotting scripts. Old archives below remain unchanged.
+
+Start with [FIGURE_INDEX.csv](revision_20261219/FIGURE_INDEX.csv) and [REPRODUCTION.md](revision_20261219/REPRODUCTION.md). Clone or download every file in `revision_20261219/`, then run `python3 reassemble_verify.py --output reproduced_v64` there. This verifies checksums, reassembles split ZIPs and extracts the final source overlay. The backup contains 2,141 individually indexed scientific-input/control files. Four latest renderers were rerun successfully; model grids and uncertainty simulations were not rerun for this backup. Full intermediate Cloudy radiation/line-blend dumps and executables are outside its scope.
+
 ## Single-EW reproduction update — 10 December 2026
 
 Start with [the canonical EW master](reproduction_20261210/EW_master.csv) and [pipeline instructions](reproduction_20261210/README.md). Download [the self-contained EW/data update](reproduction_20261210/V1405Cas_single_EW_reproduction_20261210.zip), extract it, and run `ew_pipeline/run.py`, `build_tables.py`, then `verify.py`. Dependencies: numpy, pandas, scipy, h5py.

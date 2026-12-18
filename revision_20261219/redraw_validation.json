@@ -1,0 +1,26 @@
+[
+  {
+    "script": "compact_residuals_record/build.py",
+    "exit_code": 0,
+    "same_page_sizes": true,
+    "same_text": true
+  },
+  {
+    "script": "layout_review_record/build_uv_layout.py",
+    "exit_code": 0,
+    "same_page_sizes": true,
+    "same_text": true
+  },
+  {
+    "script": "appendix_merge_record/plot_merged.py",
+    "exit_code": 0,
+    "same_page_sizes": true,
+    "same_text": true
+  },
+  {
+    "script": "revision_material/plot_density_velocity_profiles.py",
+    "exit_code": 0,
+    "same_page_sizes": true,
+    "same_text": true
+  }
+]
