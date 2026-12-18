@@ -21,3 +21,7 @@ Outputs are written into `plotting_v64/fig/`, alongside local CSV/JSON/preview p
 |25: robustness/error-scale panels|appendix_merge_record/plot_merged.py|continuum curves/observations, width-control summaries and registered FeII error scales|
 
 These are plot reconstructions. They launch no Cloudy process, refit no per-line amplitudes and replace no adopted abundance. Profile synthesis uses the archived b=6km/s populations and frozen common mapping. The width controls and full execution packages remain in [revision_20261219/](../revision_20261219/README.md). Other figures use the broader archive and earlier baseline renderers listed in [FIGURE_INDEX.csv](../figures_v64/FIGURE_INDEX.csv).
+
+## Figure1 PDF compatibility repair
+
+`python3 plotting_v64/figure1_pdf_record/repair_pdf.py` supplies the missing phase operand in four existing dashed-line annotation streams. Install PyMuPDF (included in requirements). This is a PDF syntax repair, not a photometric redraw; validation confirms unchanged text, native raster data and lower-panel pixels. The corrected file is written to `plotting_v64/fig/V1405Cas_AAVSO_lightcurve.pdf`. The original published PDF is retained alongside the repair script.

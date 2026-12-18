@@ -1,27 +1,26 @@
 {
   "scientific_snapshot_commit": "e8b64345ba490f2ad40ab71f09c361665ed8febf",
-  "source_manuscript": "V1405Cas_v64_full_readthrough_20261219",
-  "current_figures": 26,
+  "figure1_compatibility_fix": true,
   "files": {
     "CITATION.cff": {
       "bytes": 822,
       "sha256": "028c30a8bcb100cae79c49471932ce34dd8e040887f19b65784f56a6a0d06768"
     },
     "README.md": {
-      "bytes": 6790,
-      "sha256": "efb0365806a5c025301e22f5c03f74740af5b7b277724111a18016d6004d7020"
+      "bytes": 6970,
+      "sha256": "bdf253d7ef7fa9e44cdd7c2d50e4b130b7d1c0c2b98c7fa15e6097a34cee3532"
     },
     "figures_v64/FIGURE_INDEX.csv": {
-      "bytes": 6491,
-      "sha256": "1fc544859c0a6f0a644e9b00a4b87375f8c504fc555597b77871a28933c2900a"
+      "bytes": 6494,
+      "sha256": "eb0481db1eea8e153dd1ce8f0bb5b22828668c6514b42abe01a3690f466dbcd7"
     },
     "figures_v64/FeII_model_residuals.pdf": {
       "bytes": 18007,
       "sha256": "353ae19e0d22304b8976e005304555630d8f8cc040aa5e265940f0391f42c2a8"
     },
     "figures_v64/README.md": {
-      "bytes": 3062,
-      "sha256": "4c444ed958b495f69524ff908989cde4df044ec168c1bb2fc1ef775af707178c"
+      "bytes": 3373,
+      "sha256": "97ae9ca02480d8075db0264b87f6a1b2e94663bb596a41e5d13e7bdf3f5f6288"
     },
     "figures_v64/UV025_B1_depth_profiles.pdf": {
       "bytes": 18160,
@@ -32,8 +31,8 @@
       "sha256": "100e1d746003adb11999cf36cf8593bb1bbf4ad05db96ef2ae53bc18ea7a1a23"
     },
     "figures_v64/V1405Cas_AAVSO_lightcurve.pdf": {
-      "bytes": 42821,
-      "sha256": "8163ebf98fefc8ac99894efac809fe6f1fa7182421c92e27285d966796dbc007"
+      "bytes": 42824,
+      "sha256": "e479304774743cc6ea591c23f6384f69302999b3be3209b4bacbdafa0a63374b"
     },
     "figures_v64/V1405Cas_HVC_Be_profile_comparison.pdf": {
       "bytes": 95363,
@@ -124,8 +123,8 @@
       "sha256": "02931bad9123277ad9ef569c12b7f63eaa22f074b7ee968325a1e074f2483ece"
     },
     "plotting_v64/README.md": {
-      "bytes": 2356,
-      "sha256": "b0d0abe2afc9fa7090ff5d44a9f70cdf104e83961e845d95d419e5167d80bdfa"
+      "bytes": 2863,
+      "sha256": "c820fbdd026cd27719ee0df3c85e3ac1d29f2f7548942a4ea24bce2c336157ac"
     },
     "plotting_v64/appendix_merge_record/inputs/continuum/FeI_observed.csv": {
       "bytes": 28953,
@@ -167,6 +166,22 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
+    "plotting_v64/figure1_pdf_record/README.md": {
+      "bytes": 605,
+      "sha256": "2c034b7717e88611e304d73a6fe1d236ebbbf6bcada26686d8b9648b31c93044"
+    },
+    "plotting_v64/figure1_pdf_record/published_1db338f_lightcurve.pdf": {
+      "bytes": 42821,
+      "sha256": "8163ebf98fefc8ac99894efac809fe6f1fa7182421c92e27285d966796dbc007"
+    },
+    "plotting_v64/figure1_pdf_record/repair_pdf.py": {
+      "bytes": 1437,
+      "sha256": "8dbfb06a091765260ba41fa4a4436edb1fe52a4e5355ca0732497ef2ad136da1"
+    },
+    "plotting_v64/figure1_pdf_record/validation.json": {
+      "bytes": 316,
+      "sha256": "a4e3df9574e5e85feab525377bbfad03561b5b507e64fbe87b65f6de13a1523e"
+    },
     "plotting_v64/layout_review_record/build_uv_layout.py": {
       "bytes": 3477,
       "sha256": "6fa80933b3d60351a179918467b8d00b2d15a15bd57d1a2d1455d7cbaba71e5c"
@@ -180,8 +195,8 @@
       "sha256": "cf0b2a2a7b60f6c8a78a0d6e84835c71d93dde4d6702cdf2cf15ab1c97dc7a4e"
     },
     "plotting_v64/requirements.txt": {
-      "bytes": 35,
-      "sha256": "b6ec1c184274a14551ef8a1a48a305b424cc90cbb2f316c80e2fec84b1772527"
+      "bytes": 43,
+      "sha256": "2203f6c8a363849095d6606628278ec7a7b5682adb13ea8d58dcae18e63f1d15"
     },
     "plotting_v64/revision_material/plot_density_velocity_profiles.py": {
       "bytes": 5286,

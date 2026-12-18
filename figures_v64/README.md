@@ -1,6 +1,6 @@
 # Current V64 figures
 
-These are the exact 26 figure PDFs in the 19 December 2026, 45-page full-readthrough manuscript. Earlier archived figure numbers are superseded. Data snapshot: [`e8b6434`](https://github.com/chimari/V1405Cas-7Be-data/tree/e8b64345ba490f2ad40ab71f09c361665ed8febf/revision_20261219).
+These are the 26 figure PDFs for the 19 December 2026 V64 manuscript. Figure1 includes a PDF annotation compatibility repair: four missing dash-phase operands were supplied; photometric inputs, native raster data, all text and the lower-panel pixels are unchanged. [Repair source and validation](../plotting_v64/figure1_pdf_record/README.md). The immutable scientific snapshot below retains the earlier PDF. Earlier archived figure numbers are superseded. Data snapshot: [`e8b6434`](https://github.com/chimari/V1405Cas-7Be-data/tree/e8b64345ba490f2ad40ab71f09c361665ed8febf/revision_20261219).
 
 | Figure | PDF | Manuscript label |
 |---|---|---|

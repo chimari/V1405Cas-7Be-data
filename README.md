@@ -4,7 +4,7 @@ Data and figure reproduction for *Excitation and ionization constraints on ⁷Be
 
 ## Current version: V64, 19 December 2026
 
-The latest manuscript has **26 figures and 23 tables**. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
+The latest manuscript has **26 figures and 23 tables**. The current gallery includes a [Figure1 PDF annotation compatibility repair](plotting_v64/figure1_pdf_record/README.md); the photometric data and scientific results are unchanged. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
 
 | Purpose | Start here |
 |---|---|
