@@ -1,6 +1,6 @@
-# Four current V64 figure renderers
+# Current V64 figure renderers
 
-The source files and frozen plotting inputs here are byte-identical copies of the sources used for Figures7,23,24,25 in data snapshot `e8b64345ba490f2ad40ab71f09c361665ed8febf`. All four were verified by rerunning from saved inputs. The independently preserved final PDFs are in [figures_v64/](../figures_v64/README.md).
+The diagnostic renderers for Figures7,23,24,25 retain byte-identical source/input copies from data snapshot `e8b64345ba490f2ad40ab71f09c361665ed8febf`. All four were verified by rerunning from saved inputs. The independently preserved final PDFs are in [figures_v64/](../figures_v64/README.md).
 
 From the repository root, create a Python environment and install `python3 -m pip install -r plotting_v64/requirements.txt`. Python3.10+ is required; NumPy2.x is needed for `numpy.trapezoid` in the profile renderer. See [software_versions.json](software_versions.json) for the versions used in the redraw check; requirements list the packages rather than claiming a cross-platform lockfile.
 
@@ -25,3 +25,7 @@ These are plot reconstructions. They launch no Cloudy process, refit no per-line
 ## Figure1 PDF compatibility repair
 
 `python3 plotting_v64/figure1_pdf_record/repair_pdf.py` supplies the missing phase operand in four existing dashed-line annotation streams. Install PyMuPDF (included in requirements). This is a PDF syntax repair, not a photometric redraw; validation confirms unchanged text, native raster data and lower-panel pixels. The corrected file is written to `plotting_v64/fig/V1405Cas_AAVSO_lightcurve.pdf`. The original published PDF is retained alongside the repair script.
+
+## Current full-vector Figure1
+
+Run `python3 plotting_v64/figure1_vector_record/build_figure1.py`. The frozen optical, Swift and HDS epoch CSVs are directly included. The original aggregation and all scientific values are retained; point rasterization is disabled and fonts are embedded. See [source and independent checks](figure1_vector_record/README.md). This supersedes the historical Figure1 PDF dash repair above as the current renderer. The output path is `plotting_v64/fig/V1405Cas_AAVSO_lightcurve.pdf`.

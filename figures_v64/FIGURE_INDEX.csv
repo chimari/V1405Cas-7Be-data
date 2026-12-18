@@ -1,5 +1,5 @@
 current_figure,label,current_pdf,sha256,source_or_archive_locator,scope
-1,lc,fig/V1405Cas_AAVSO_lightcurve.pdf,e479304774743cc6ea591c23f6384f69302999b3be3209b4bacbdafa0a63374b,plotting_v64/figure1_pdf_record/repair_pdf.py; scientific inputs unchanged,Exact final PDF backed up; renderer availability is described in REPRODUCTION.md.
+1,lc,fig/V1405Cas_AAVSO_lightcurve.pdf,5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b,plotting_v64/figure1_vector_record/build_figure1.py; frozen AAVSO/Swift/HDS epoch CSVs,Exact final PDF backed up; renderer availability is described in REPRODUCTION.md.
 2,overview,fig/V1405Cas_spectrum_overview.pdf,d5548450d57fb9bb3f8dba76480093ad01e5239460eea9ce6e3271547b5077e8,analysis_observational_checks/; public baseline archives,Exact final PDF backed up; renderer availability is described in REPRODUCTION.md.
 3,vel,fig/velocity.pdf,02931bad9123277ad9ef569c12b7f63eaa22f074b7ee968325a1e074f2483ece,analysis_4panel/; public baseline archives,Exact final PDF backed up; renderer availability is described in REPRODUCTION.md.
 4,metalshape,fig/metal_overlay.pdf,9f45487697133cbe323cda6778ce3894bb3af4ff1298e3104a31c56b5278f5d6,analysis_4panel/; public baseline archives,Exact final PDF backed up; renderer availability is described in REPRODUCTION.md.

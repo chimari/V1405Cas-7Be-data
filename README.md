@@ -4,13 +4,13 @@ Data and figure reproduction for *Excitation and ionization constraints on ⁷Be
 
 ## Current version: V64, 19 December 2026
 
-The latest manuscript has **26 figures and 23 tables**. The current gallery includes a [Figure1 PDF annotation compatibility repair](plotting_v64/figure1_pdf_record/README.md); the photometric data and scientific results are unchanged. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
+The latest manuscript has **26 figures and 23 tables**. The gallery now includes a [full-vector Figure1 reconstructed from frozen optical/Swift data](plotting_v64/figure1_vector_record/README.md); its former raster-resolution caveat is resolved, with unchanged photometric values. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
 
 | Purpose | Start here |
 |---|---|
 | View the current 26 figures | [Figure gallery and numbered PDF links](figures_v64/README.md) |
 | Locate inputs and earlier renderers | [Figure/source index with PDF hashes](figures_v64/FIGURE_INDEX.csv) |
-| Redraw the four latest revised figures | [Directly browsable scripts, frozen inputs and instructions](plotting_v64/README.md) |
+| Redraw the current revised figures | [Directly browsable scripts, frozen inputs and instructions](plotting_v64/README.md) |
 | Obtain the complete additive scientific snapshot | [19 December archive and scope](revision_20261219/README.md) |
 | Verify and extract the split archives | [Reproduction instructions](revision_20261219/REPRODUCTION.md) |
 | Identify the dataset version | [CITATION.cff](CITATION.cff), scientific snapshot commit [`e8b64345ba490f2ad40ab71f09c361665ed8febf`](https://github.com/chimari/V1405Cas-7Be-data/tree/e8b64345ba490f2ad40ab71f09c361665ed8febf/revision_20261219) |
@@ -25,7 +25,7 @@ This checks the distribution files, joins the split ZIPs, extracts the current s
 
 The snapshot includes canonical EW/CoG inputs, composition/UV and Fe-rate controls, instrumental and held-out prediction checks, density/velocity and four-epoch data, selected final Cloudy outputs, and current manuscript/figure sources. The [public-file checksums](PUBLIC_SHA256SUMS) cover the directly browsable gallery/renderers; the immutable snapshot retains its separate checksum files.
 
-Four current figure renderers have been rerun successfully from frozen inputs. This publication update adds no Cloudy run, abundance fit or uncertainty simulation. The selected-output archive omits intermediate thickness-search trials and large radiation/line-blend dumps; Cloudy executables/runtime data are supplied externally. Some historical figures and the archived 512-draw uncertainty calculation use the baseline packages below. Figure numbers in those older records are historical.
+The four diagnostic renderers and the current full-vector Figure1 have been checked from frozen inputs. This publication update adds no Cloudy run, abundance fit or uncertainty simulation. The selected-output archive omits intermediate thickness-search trials and large radiation/line-blend dumps; Cloudy executables/runtime data are supplied externally. Some historical figures and the archived 512-draw uncertainty calculation use the baseline packages below. Figure numbers in those older records are historical.
 
 The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. A manuscript that cites the current complete additive snapshot should identify `e8b64345ba490f2ad40ab71f09c361665ed8febf`.
 

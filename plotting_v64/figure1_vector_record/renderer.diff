@@ -1,0 +1,101 @@
+--- original_renderer.py
++++ full_vector_renderer.py
+@@ -1,5 +1,7 @@
+ """Render the long and HDS-epoch views of the existing AAVSO light curve."""
+ from argparse import ArgumentParser
++from pathlib import Path
++import json, hashlib, csv
+ from datetime import datetime, timezone
+ import numpy as np
+ import matplotlib
+@@ -22,9 +24,11 @@
+ 
+ def main():
+     parser = ArgumentParser(description=__doc__)
+-    parser.add_argument('photometry')
+-    parser.add_argument('output')
+-    parser.add_argument('swift_photometry')
++    root = Path(__file__).resolve().parent
++    parser.add_argument('photometry', nargs='?', default=str(root/'photometry.csv'))
++    parser.add_argument('output', nargs='?', default=str(root.parent/'fig/V1405Cas_AAVSO_lightcurve.pdf'))
++    parser.add_argument('swift_photometry', nargs='?', default=str(root/'swift_uvw1.csv'))
++    parser.add_argument('--epochs', default=str(root/'hds_epochs.csv'))
+     args = parser.parse_args()
+     points = pd.read_csv(args.photometry)
+     points['phase'] = points.jd - DISCOVERY_JD
+@@ -40,16 +44,21 @@
+     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9.2,'axes.linewidth':.7,
+                          'xtick.direction':'in','ytick.direction':'in','ytick.right':True,
+                          'pdf.fonttype':42})
+-    fig, (long, close) = plt.subplots(2,1,figsize=(4.15,5.15),
+-                                    gridspec_kw={'height_ratios':[1.12,1]})
+-    fig.subplots_adjust(left=.145,right=.976,top=.968,bottom=.16,hspace=.23)
++    # Keep the existing final-PDF dimensions and axes boxes, including epoch-label margin.
++    width,height = 298.79998779296875,369.8399963378906
++    fig = plt.figure(figsize=(width/72,height/72))
++    def axes(box):
++        x0,y0,x1,y1 = box
++        return fig.add_axes([x0/width,1-y1/height,(x1-x0)/width,(y1-y0)/height])
++    long = axes([43.32600021362305,40.8748779296875,291.6288146972656,170.97962951660156])
++    close = axes([43.32600021362305,199.30064392089844,291.6288146972656,315.4656066894531])
+     near = points[points.phase.between(lo,hi)]
+     v = points[points.band == 'Johnson V'].copy()
+     v['day'] = np.floor(v.phase).astype(int)
+     by_observer = v.groupby(['day','observer'])[['phase','mag']].median()
+     daily = by_observer.groupby('day')[['phase','mag']].median()
+     long.scatter(daily.phase, daily.mag, s=7, c='#28763d', linewidths=0,
+-                 rasterized=True, zorder=3)
++                 rasterized=False, zorder=3)
+     for band,(color,label,marker) in STYLE.items():
+         a = near[near.band==band]
+         for transformed, b in a.groupby('transformed'):
+@@ -69,9 +78,7 @@
+                  borderaxespad=0,markerscale=1.15)
+     close.axvspan(begin,end,color='.55',alpha=.28,zorder=1)
+     close.axvline((begin+end)/2,color='.27',lw=.65,zorder=2)
+-    close.axvline(aras,color='.5',lw=.75,ls='--',zorder=2)
+     close.text((begin+end)/2-.06,5.55,'HDS',ha='right',va='center',fontsize=8.3)
+-    close.text(aras+.06,5.55,'ARAS',ha='left',va='center',fontsize=8.3)
+     close.set(xlim=(lo,hi),ylim=(8.6,5.4),xlabel='Days since discovery',ylabel='Magnitude')
+     close.xaxis.set_major_locator(MultipleLocator(1))
+     close.xaxis.set_minor_locator(MultipleLocator(.25))
+@@ -82,7 +89,38 @@
+         ax.set_axisbelow(True)
+         ax.text(.94 if ax is long else .026,.94,label,transform=ax.transAxes,fontsize=9.2,va='top',
+                 bbox=dict(facecolor='white',edgecolor='none',pad=1.2),zorder=5)
+-    fig.savefig(args.output,dpi=360)
++    # Keep the right-edge 105-day tick fully within the original page width.
++    for label in close.get_xticklabels():
++        if abs(label.get_position()[0]-hi)<1e-8: label.set_ha('right')
++    epochs = pd.read_csv(args.epochs)
++    assert len(epochs)==4
++    assert abs(float(epochs.loc[epochs.label.eq('Jun 26'),'phase_days'].iloc[0])-(begin+end)/2)<1e-8
++    for row in epochs.itertuples(index=False):
++        long.axvline(row.phase_days, color=row.color, lw=.55, dashes=(2,2), alpha=.70, zorder=4)
++        long.annotate(row.label, xy=(row.phase_days,1), xycoords=('data','axes fraction'),
++                      xytext=(2.1,4),textcoords='offset points',rotation=90,
++                      ha='left',va='bottom',fontsize=7,color=row.color,annotation_clip=False)
++    fig.text((291.6288146972656-47)/width,1-24/height,'HDS 2021 UT',fontsize=7,color='.2')
++    # Export exactly the data selected by the original plotting prescription.
++    daily.to_csv(root/'daily_V.csv',index=True)
++    close_rows = near[near.transformed.notna()].copy()
++    close_rows.to_csv(root/'close_optical.csv',index=False)
++    pd.DataFrame({'phase_days':uv_phase,'mag':uv.mag,'filter':uv['filter']}).to_csv(root/'swift_display.csv',index=False)
++    plt.savefig(args.output)
++    fig.savefig(root/'preview.png',dpi=220)
++    plt.close(fig)
++    meta = {'input_rows':len(pd.read_csv(args.photometry)),'selected_rows':len(points),
++            'daily_V_days':len(daily),'close_optical_rows':len(close_rows),
++            'unclassified_transformed_rows_omitted_as_in_original':int(near.transformed.isna().sum()),
++            'swift_rows':len(uv),'discovery_JD':DISCOVERY_JD,
++            'hds_begin_phase_days':begin,'hds_end_phase_days':end,
++            'daily_V_aggregation':'median per observer per day, then median across observers',
++            'per_band_transformed_counts':{str(k):int(v) for k,v in close_rows.groupby(['band','transformed']).size().items()},
++            'rasterized':False,'pdf_fonttype':42,
++            'pdf_size_points':[width,height],'new_fit_or_measurement':False,
++            'input_sha256':{Path(fn).name:hashlib.sha256(Path(fn).read_bytes()).hexdigest() for fn in [args.photometry,args.swift_photometry,args.epochs]}}
++    (root/'data_validation.json').write_text(json.dumps(meta,indent=2))
++    print(json.dumps(meta,indent=2))
+     assert len(near)>100 and near.transformed.any() and begin<end<aras
+ 
+ if __name__=='__main__':
