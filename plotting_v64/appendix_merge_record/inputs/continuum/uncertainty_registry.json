@@ -1,0 +1,2906 @@
+{
+  "NOVA_E28A02F28E12": {
+    "ion": "Fe II",
+    "EW": 89.9199331104885,
+    "sigma_EW": 2.343906385509618,
+    "sigma_EW_long": 2.640855506284,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "VALD extraction 219761; gf:RU; bibliography in FeII_sources/VALD_FeII_refs.bib",
+    "gf_covariance_note": "VALD uncertainty record retained literally; not interpreted as independent formal 1-sigma",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.497,
+    "rest_air_A": 3116.579
+  },
+  "NOVA_2EDFDFB3DFE5": {
+    "ion": "Fe II",
+    "EW": 82.93603992548546,
+    "sigma_EW": 1.723109749346921,
+    "sigma_EW_long": 1.9413394205037813,
+    "sigma_loggf": 0.07,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.38,
+    "rest_air_A": 3170.337
+  },
+  "P005": {
+    "ion": "Fe II",
+    "EW": 74.93086798075728,
+    "sigma_EW": 1.0814065452591417,
+    "sigma_EW_long": 1.215580194340189,
+    "sigma_loggf": null,
+    "blue": [
+      -58.0,
+      -43.0
+    ],
+    "red": [
+      25.0,
+      45.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz FeII 2013   1 wl:K13   2 gf:RU   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.189,
+    "rest_air_A": 3243.72511
+  },
+  "NOVA_C83BA1747192": {
+    "ion": "Fe II",
+    "EW": 183.7607352736793,
+    "sigma_EW": 2.0973801415217777,
+    "sigma_EW_long": 2.364085013922242,
+    "sigma_loggf": 0.04,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.51,
+    "rest_air_A": 3255.887
+  },
+  "NOVA_FAFF4862E643": {
+    "ion": "Fe II",
+    "EW": 118.66364125025176,
+    "sigma_EW": 1.7401599034820772,
+    "sigma_EW_long": 1.9615770607431933,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "VALD extraction 219761; gf:T83av; bibliography in FeII_sources/VALD_FeII_refs.bib",
+    "gf_covariance_note": "VALD uncertainty record retained literally; not interpreted as independent formal 1-sigma",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.66,
+    "rest_air_A": 3281.292
+  },
+  "C12": {
+    "ion": "Fe II",
+    "EW": 126.11754400224254,
+    "sigma_EW": 1.1853352609410477,
+    "sigma_EW_long": 1.3376777597517306,
+    "sigma_loggf": null,
+    "blue": [
+      -127.0,
+      -87.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'_          Kurucz FeII 2013   1 wl:K13   2 gf:RU   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.227,
+    "rest_air_A": 3493.47259
+  },
+  "P157": {
+    "ion": "Fe II",
+    "EW": 19.34357449017905,
+    "sigma_EW": 0.8080566129628806,
+    "sigma_EW_long": 0.9114979908307866,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -48.0
+    ],
+    "red": [
+      25.0,
+      50.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz FeII 2013   1 wl:K13   2 gf:RU   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.18,
+    "rest_air_A": 3614.88224
+  },
+  "P132": {
+    "ion": "Fe II",
+    "EW": 43.80667246787728,
+    "sigma_EW": 0.7947737051921364,
+    "sigma_EW_long": 0.8959676980406444,
+    "sigma_loggf": null,
+    "blue": [
+      -70.0,
+      -45.0
+    ],
+    "red": [
+      25.0,
+      50.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz FeII 2013   1 wl:K13   2 gf:RU   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.76,
+    "rest_air_A": 3621.26438
+  },
+  "NOVA_A3125695C073": {
+    "ion": "Fe II",
+    "EW": 57.62106870562712,
+    "sigma_EW": 0.9423376865524418,
+    "sigma_EW_long": 1.0629118383511642,
+    "sigma_loggf": 0.05,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.38,
+    "rest_air_A": 4173.461
+  },
+  "NOVA_EFAEA99E2787": {
+    "ion": "Fe II",
+    "EW": 50.09853764254592,
+    "sigma_EW": 1.0448668235394778,
+    "sigma_EW_long": 1.1785565540859466,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.51,
+    "rest_air_A": 4178.862
+  },
+  "NOVA_EC7CB566A1B8": {
+    "ion": "Fe II",
+    "EW": 184.05701790848207,
+    "sigma_EW": 0.7182367405051419,
+    "sigma_EW_long": 0.8103298371127342,
+    "sigma_loggf": 0.05,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.02,
+    "rest_air_A": 4233.167
+  },
+  "NOVA_B9665C9EB45E": {
+    "ion": "Fe II",
+    "EW": 24.392844142479348,
+    "sigma_EW": 0.8559935199555615,
+    "sigma_EW_long": 0.965661214885251,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.92,
+    "rest_air_A": 4296.572
+  },
+  "NOVA_E9AAF3B027E9": {
+    "ion": "Fe II",
+    "EW": 43.45651536523809,
+    "sigma_EW": 0.9172402174082316,
+    "sigma_EW_long": 1.0347319908232917,
+    "sigma_loggf": 0.1,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.52,
+    "rest_air_A": 4303.176
+  },
+  "NOVA_7487A93FE5E5": {
+    "ion": "Fe II",
+    "EW": 85.32042920553057,
+    "sigma_EW": 0.8079366243883912,
+    "sigma_EW_long": 0.911498049269525,
+    "sigma_loggf": 0.07,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -1.95,
+    "rest_air_A": 4351.769
+  },
+  "NOVA_562A373F0067": {
+    "ion": "Fe II",
+    "EW": 32.01266522413599,
+    "sigma_EW": 0.7543771786281153,
+    "sigma_EW_long": 0.8510696276559927,
+    "sigma_loggf": 0.09,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.57,
+    "rest_air_A": 4416.83
+  },
+  "P022": {
+    "ion": "Fe II",
+    "EW": 33.90634542820294,
+    "sigma_EW": 0.3021482267655385,
+    "sigma_EW_long": 0.340663455800483,
+    "sigma_loggf": null,
+    "blue": [
+      -65.0,
+      -45.0
+    ],
+    "red": [
+      25.0,
+      50.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E0.10      Kurucz FeII 2013   1 wl:K13   4 gf:KK   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.7,
+    "rest_air_A": 4491.39714
+  },
+  "NOVA_535439F166DF": {
+    "ion": "Fe II",
+    "EW": 64.06889451277885,
+    "sigma_EW": 0.4462349005268234,
+    "sigma_EW_long": 0.5034835230512632,
+    "sigma_loggf": 0.06,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.42,
+    "rest_air_A": 4508.288
+  },
+  "NOVA_68FB59A14A24": {
+    "ion": "Fe II",
+    "EW": 33.515531925215484,
+    "sigma_EW": 0.9580523106537456,
+    "sigma_EW_long": 1.0809444854274677,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.6,
+    "rest_air_A": 4515.339
+  },
+  "NOVA_E00ACC4829AE": {
+    "ion": "Fe II",
+    "EW": 44.66266352961686,
+    "sigma_EW": 0.8332405651673707,
+    "sigma_EW_long": 0.9401274428651442,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.65,
+    "rest_air_A": 4520.224
+  },
+  "NOVA_2494A50D5F8E": {
+    "ion": "Fe II",
+    "EW": 89.20064045516453,
+    "sigma_EW": 0.7520415703619928,
+    "sigma_EW_long": 0.8485351137680617,
+    "sigma_loggf": 0.06,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -2.29,
+    "rest_air_A": 4522.634
+  },
+  "NOVA_4872B3734B01": {
+    "ion": "Fe II",
+    "EW": 184.53807539098668,
+    "sigma_EW": 0.97653795620094,
+    "sigma_EW_long": 1.1019453463143631,
+    "sigma_loggf": 0.06,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -1.92,
+    "rest_air_A": 4549.474
+  },
+  "NOVA_00F58E831C04": {
+    "ion": "Fe II",
+    "EW": 15.437984481509153,
+    "sigma_EW": 0.4462793125725056,
+    "sigma_EW_long": 0.5035065119315824,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.95,
+    "rest_air_A": 4576.34
+  },
+  "NOVA_3D53A7867142": {
+    "ion": "Fe II",
+    "EW": 163.35898734535826,
+    "sigma_EW": 0.8222107592262768,
+    "sigma_EW_long": 0.9278881662952452,
+    "sigma_loggf": 0.05,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2019, ApJS, 243, 33, Table 6; DOI:10.3847/1538-4365/ab322e",
+    "gf_covariance_note": "upper-level lifetime scale may correlate transitions; no covariance matrix supplied",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -1.94,
+    "rest_air_A": 4583.837
+  },
+  "L150": {
+    "ion": "Fe II",
+    "EW": 28.687947540050875,
+    "sigma_EW": 2.766740719492164,
+    "sigma_EW_long": 2.8147849244095884,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E0.10      Kurucz FeII 2013   1 wl:K13   4 gf:BGHR   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -3.0,
+    "rest_air_A": 4731.44759
+  },
+  "NOVA_1FC1F898ABF9": {
+    "ion": "Fe II",
+    "EW": 486.61776574321584,
+    "sigma_EW": 1.2749008512283868,
+    "sigma_EW_long": 1.2970783644374553,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.26,
+    "rest_air_A": 4923.927
+  },
+  "NOVA_1D28B1DBAF57": {
+    "ion": "Fe II",
+    "EW": 595.1031611196918,
+    "sigma_EW": 1.041076565556685,
+    "sigma_EW_long": 1.0592282816646617,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.1,
+    "rest_air_A": 5018.44
+  },
+  "NOVA_81037DAC53A5": {
+    "ion": "Fe II",
+    "EW": 643.9280912714759,
+    "sigma_EW": 1.4888461315195132,
+    "sigma_EW_long": 1.5148492090262635,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.0,
+    "rest_air_A": 5169.033
+  },
+  "NOVA_7B9ECAD58619": {
+    "ion": "Fe II",
+    "EW": 100.81942297616888,
+    "sigma_EW": 2.004740979684158,
+    "sigma_EW_long": 2.039517075746285,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.22,
+    "rest_air_A": 5197.577
+  },
+  "NOVA_A2F1AFFCDCB6": {
+    "ion": "Fe II",
+    "EW": 89.26895243508437,
+    "sigma_EW": 1.6283390807992315,
+    "sigma_EW_long": 1.6565523022973183,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.18,
+    "rest_air_A": 5234.625
+  },
+  "NOVA_2C7C14494852": {
+    "ion": "Fe II",
+    "EW": 9.748347510306994,
+    "sigma_EW": 1.692683814982913,
+    "sigma_EW_long": 1.7220334680373466,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -3.13,
+    "rest_air_A": 5264.80243
+  },
+  "NOVA_F0C944FF84C4": {
+    "ion": "Fe II",
+    "EW": 177.8417237987466,
+    "sigma_EW": 1.6307463430985454,
+    "sigma_EW_long": 1.659058472464058,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.87,
+    "rest_air_A": 5316.609
+  },
+  "NOVA_EF408B2028D3": {
+    "ion": "Fe II",
+    "EW": 42.51457250972429,
+    "sigma_EW": 1.4971111624577338,
+    "sigma_EW_long": 1.523091034113388,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.57,
+    "rest_air_A": 5362.869
+  },
+  "L179": {
+    "ion": "Fe II",
+    "EW": 13.147094647670755,
+    "sigma_EW": 1.765581419653886,
+    "sigma_EW_long": 1.796454502908619,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "VALD gf:RU; Raassen & Uylings 1998 linked author distribution; FeII.E1.loggf, source row 6160, retrieved 2026-11-10; loggf -2.82651 rounds to adopted -2.827; wavelength source remains K13",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -2.827,
+    "rest_air_A": 6147.734
+  },
+  "NOVA_AE49A44D46D0": {
+    "ion": "Fe II",
+    "EW": 24.35527780020928,
+    "sigma_EW": 1.3234786363237867,
+    "sigma_EW_long": 1.3465515530617949,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.6,
+    "rest_air_A": 6238.38593
+  },
+  "NOVA_07E21EB31437": {
+    "ion": "Fe II",
+    "EW": 63.36543461848361,
+    "sigma_EW": 1.4070333070269718,
+    "sigma_EW_long": 1.431553137722817,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.3,
+    "rest_air_A": 6247.557
+  },
+  "NOVA_7A220E8D6269": {
+    "ion": "Fe II",
+    "EW": 16.06379070370856,
+    "sigma_EW": 1.2929505097789016,
+    "sigma_EW_long": 1.3155024167317164,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.64,
+    "rest_air_A": 6416.919
+  },
+  "L184": {
+    "ion": "Fe II",
+    "EW": 13.149973217611103,
+    "sigma_EW": 1.9168084429517265,
+    "sigma_EW_long": 1.9503247563973565,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E0.05      Kurucz FeII 2013   1 wl:K13   4 gf:T83av   1 K13   1 K13   1 K13   1 K13   1 K13   3 BA-J   1 K13            Fe+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -3.52,
+    "rest_air_A": 6432.676
+  },
+  "NOVA_0009E4DF141B": {
+    "ion": "Fe II",
+    "EW": 98.4520918486362,
+    "sigma_EW": 1.3731856920704923,
+    "sigma_EW_long": 1.3971452588539168,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Melendez & Barbuy 2009, A&A, 497, 611, Table 1; DOI:10.1051/0004-6361/200811508",
+    "gf_covariance_note": "multiplet normalization shared; L/S denotes calibration method, not a line-specific 1-sigma error",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.05,
+    "rest_air_A": 6456.383
+  },
+  "C02": {
+    "ion": "Ti II",
+    "EW": 99.5928373242736,
+    "sigma_EW": 5.709870919011238,
+    "sigma_EW_long": 6.38901057140521,
+    "sigma_loggf": null,
+    "blue": [
+      -182.0,
+      -162.0
+    ],
+    "red": [
+      -57.0,
+      -47.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.12,
+    "rest_air_A": 3075.224
+  },
+  "C03": {
+    "ion": "Ti II",
+    "EW": 118.30944697543806,
+    "sigma_EW": 5.343234821321011,
+    "sigma_EW_long": 6.036951368017446,
+    "sigma_loggf": null,
+    "blue": [
+      -127.0,
+      -87.0
+    ],
+    "red": [
+      83.0,
+      123.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": 0.06,
+    "rest_air_A": 3078.6442
+  },
+  "NOVA_197B63788973": {
+    "ion": "Ti II",
+    "EW": 155.79970412378785,
+    "sigma_EW": 2.2716548770278537,
+    "sigma_EW_long": 2.559718942894049,
+    "sigma_loggf": 0.0231623723681734,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.23,
+    "rest_air_A": 3088.037
+  },
+  "NOVA_5D6BA72AA270": {
+    "ion": "Ti II",
+    "EW": 41.17983361734938,
+    "sigma_EW": 2.295048841896949,
+    "sigma_EW_long": 2.585690143108868,
+    "sigma_loggf": 0.0239374911285256,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.07,
+    "rest_air_A": 3202.537
+  },
+  "L031": {
+    "ion": "Ti II",
+    "EW": 228.80847549426744,
+    "sigma_EW": 2.711967367795987,
+    "sigma_EW_long": 3.058738915667168,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "Wood et al. 2013 ApJS208,27 Table4 row 131",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": 0.44,
+    "rest_air_A": 3234.5146
+  },
+  "L032": {
+    "ion": "Ti II",
+    "EW": 138.65538808013943,
+    "sigma_EW": 3.530878414296957,
+    "sigma_EW_long": 3.973746027728187,
+    "sigma_loggf": null,
+    "blue": [
+      -115.0,
+      -90.0
+    ],
+    "red": [
+      35.0,
+      50.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "Wood et al. 2013, ApJS 208, 27, electronic Table 4, row 133",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "numeric_formal_loggf_sigma_not_assigned",
+    "adopted_loggf": 0.24,
+    "rest_air_A": 3236.572
+  },
+  "NOVA_9F9A34DA9BDC": {
+    "ion": "Ti II",
+    "EW": 107.18603290189358,
+    "sigma_EW": 1.4689646689778115,
+    "sigma_EW_long": 1.6552532356778316,
+    "sigma_loggf": 0.0206806896144405,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.03,
+    "rest_air_A": 3241.994
+  },
+  "C06": {
+    "ion": "Ti II",
+    "EW": 80.4202855924838,
+    "sigma_EW": 1.5229521333386296,
+    "sigma_EW_long": 1.714343121414826,
+    "sigma_loggf": null,
+    "blue": [
+      -67.0,
+      -52.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": 0.38,
+    "rest_air_A": 3248.598
+  },
+  "P190": {
+    "ion": "Ti II",
+    "EW": 18.459369476898964,
+    "sigma_EW": 0.932388646684788,
+    "sigma_EW_long": 1.0463922721097825,
+    "sigma_loggf": null,
+    "blue": [
+      -52.0,
+      -32.0
+    ],
+    "red": [
+      22.0,
+      45.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.34,
+    "rest_air_A": 3282.3267
+  },
+  "NOVA_96AEA9E2ACCB": {
+    "ion": "Ti II",
+    "EW": 51.22408600780911,
+    "sigma_EW": 1.7603064719658883,
+    "sigma_EW_long": 1.9834519284014995,
+    "sigma_loggf": 0.0224635076846509,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.45,
+    "rest_air_A": 3287.661
+  },
+  "P183": {
+    "ion": "Ti II",
+    "EW": 16.338568594969406,
+    "sigma_EW": 1.4167160726834347,
+    "sigma_EW_long": 1.5955229081366282,
+    "sigma_loggf": null,
+    "blue": [
+      -70.0,
+      -45.0
+    ],
+    "red": [
+      20.0,
+      45.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.07,
+    "rest_air_A": 3318.0228
+  },
+  "NOVA_B33581E0B3B1": {
+    "ion": "Ti II",
+    "EW": 32.85570468387704,
+    "sigma_EW": 2.6171456929310155,
+    "sigma_EW_long": 2.9492810391447857,
+    "sigma_loggf": 0.0251764917045363,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.34,
+    "rest_air_A": 3321.699
+  },
+  "NOVA_2575EC272BA7": {
+    "ion": "Ti II",
+    "EW": 74.14704385582608,
+    "sigma_EW": 0.8495371316749727,
+    "sigma_EW_long": 0.9571803799156128,
+    "sigma_loggf": 0.0219235195191545,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.26,
+    "rest_air_A": 3329.453
+  },
+  "NOVA_5989C9BFFB00": {
+    "ion": "Ti II",
+    "EW": 48.15158816219265,
+    "sigma_EW": 1.1796227638067298,
+    "sigma_EW_long": 1.3293478190990888,
+    "sigma_loggf": 0.0257632319773115,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.1,
+    "rest_air_A": 3332.111
+  },
+  "C10": {
+    "ion": "Ti II",
+    "EW": 132.597935810208,
+    "sigma_EW": 0.9631496720480446,
+    "sigma_EW_long": 1.088346101077554,
+    "sigma_loggf": null,
+    "blue": [
+      -127.0,
+      -87.0
+    ],
+    "red": [
+      83.0,
+      123.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": 0.34,
+    "rest_air_A": 3341.8747
+  },
+  "NOVA_BCF4D83C3413": {
+    "ion": "Ti II",
+    "EW": 173.28887990261032,
+    "sigma_EW": 0.9937803921028984,
+    "sigma_EW_long": 1.1202190116196222,
+    "sigma_loggf": 0.0217147240951625,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.28,
+    "rest_air_A": 3372.8
+  },
+  "NOVA_C9BE757ECC00": {
+    "ion": "Ti II",
+    "EW": 150.90857856326053,
+    "sigma_EW": 1.3364419362796105,
+    "sigma_EW_long": 1.5062534092345778,
+    "sigma_loggf": 0.0221902290023559,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.15,
+    "rest_air_A": 3383.768
+  },
+  "NOVA_3BF2C9F75589": {
+    "ion": "Ti II",
+    "EW": 68.42711207371416,
+    "sigma_EW": 1.2913849920170166,
+    "sigma_EW_long": 1.455353099797868,
+    "sigma_loggf": 0.0213337640233176,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.41,
+    "rest_air_A": 3387.846
+  },
+  "NOVA_C02555129C82": {
+    "ion": "Ti II",
+    "EW": 51.01575956036941,
+    "sigma_EW": 0.7888809883194385,
+    "sigma_EW_long": 0.8891588256469045,
+    "sigma_loggf": 0.023206575368876,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.38,
+    "rest_air_A": 3504.896
+  },
+  "P168": {
+    "ion": "Ti II",
+    "EW": 12.148238597793409,
+    "sigma_EW": 0.7982181101404358,
+    "sigma_EW_long": 0.9006694753368687,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -48.0
+    ],
+    "red": [
+      25.0,
+      55.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.02     Sc-Ni Wisconsin    3 wl:Sal12a   3 gf:WLSC   3 Sal12a   3 Sal12a   1 K16   1 K16   1 K16   1 K16   3 WLSC            Ti+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.18,
+    "rest_air_A": 3520.252
+  },
+  "NOVA_402CCEF2F4EA": {
+    "ion": "Ti II",
+    "EW": 40.56707069336072,
+    "sigma_EW": 0.7519446177021583,
+    "sigma_EW_long": 0.8477966609529735,
+    "sigma_loggf": 0.025546734229603,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.07,
+    "rest_air_A": 3741.635
+  },
+  "NOVA_716CF29CB392": {
+    "ion": "Ti II",
+    "EW": 130.2920574425058,
+    "sigma_EW": 3.077923063151114,
+    "sigma_EW_long": 3.470587242461334,
+    "sigma_loggf": 0.0230598839948629,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": 0.28,
+    "rest_air_A": 3759.296
+  },
+  "NOVA_6B1B69567CD2": {
+    "ion": "Ti II",
+    "EW": 32.57154687094909,
+    "sigma_EW": 1.2240618762712658,
+    "sigma_EW_long": 1.380394302404771,
+    "sigma_loggf": 0.027022767762869,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.29,
+    "rest_air_A": 3900.551
+  },
+  "NOVA_FF866DB57649": {
+    "ion": "Ti II",
+    "EW": 33.256429666147795,
+    "sigma_EW": 0.8569766962952922,
+    "sigma_EW_long": 0.9664001528903164,
+    "sigma_loggf": 0.0276034628328337,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.36,
+    "rest_air_A": 3913.468
+  },
+  "P193": {
+    "ion": "Ti II",
+    "EW": 21.85105822328402,
+    "sigma_EW": 0.9890496589616344,
+    "sigma_EW_long": 1.1161656093958252,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "Wood et al. 2013 ApJS208,27 Table4 row 273",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -0.13,
+    "rest_air_A": 4163.6437
+  },
+  "NOVA_1EBA9FE02EAB": {
+    "ion": "Ti II",
+    "EW": 8.38457242838212,
+    "sigma_EW": 1.1988237855902084,
+    "sigma_EW_long": 1.3522681584278544,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Pickering, Thorne & Perez 2001, ApJS132403, corrected electronic Table3 in 2002, ApJS138247, DOI10.1086/323910; adopted VALD total gf agrees at printed precision",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.9297501824644844,
+    "rest_air_A": 4294.099
+  },
+  "NOVA_CABD95E0EC68": {
+    "ion": "Ti II",
+    "EW": 38.55394806233117,
+    "sigma_EW": 0.6645540892345789,
+    "sigma_EW_long": 0.7496323893075162,
+    "sigma_loggf": 0.0442593102576562,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.46,
+    "rest_air_A": 4300.049
+  },
+  "NOVA_3D555491FF99": {
+    "ion": "Ti II",
+    "EW": 8.358950919069477,
+    "sigma_EW": 0.8506208311393382,
+    "sigma_EW_long": 0.9594833338795076,
+    "sigma_loggf": 0.0482549424336946,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -1.12,
+    "rest_air_A": 4312.864
+  },
+  "NOVA_64529A8C9044": {
+    "ion": "Ti II",
+    "EW": 30.72918555140657,
+    "sigma_EW": 0.8186704500382069,
+    "sigma_EW_long": 0.9235720516611484,
+    "sigma_loggf": 0.0277948468418081,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.54,
+    "rest_air_A": 4395.033
+  },
+  "NOVA_5E0CD95424F4": {
+    "ion": "Ti II",
+    "EW": 22.434734031312228,
+    "sigma_EW": 0.6214625217002882,
+    "sigma_EW_long": 0.7011609226537764,
+    "sigma_loggf": 0.0278904713148877,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.71,
+    "rest_air_A": 4443.794
+  },
+  "NOVA_013EDD176BAB": {
+    "ion": "Ti II",
+    "EW": 24.322342942667326,
+    "sigma_EW": 0.7986422059591101,
+    "sigma_EW_long": 0.9009929152744814,
+    "sigma_loggf": 0.0277209243768033,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.77,
+    "rest_air_A": 4501.273
+  },
+  "NOVA_B9DC346331A6": {
+    "ion": "Ti II",
+    "EW": 29.349342245839548,
+    "sigma_EW": 0.96175272896084,
+    "sigma_EW_long": 1.0849281861254052,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Pickering, Thorne & Perez 2001, ApJS132403, corrected electronic Table3 in 2002, ApJS138247, DOI10.1086/323910; adopted VALD total gf agrees at printed precision",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.5297501824644846,
+    "rest_air_A": 4533.969
+  },
+  "NOVA_B040CA498441": {
+    "ion": "Ti II",
+    "EW": 19.751314403055844,
+    "sigma_EW": 0.4021690079319259,
+    "sigma_EW_long": 0.4537488958822687,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Pickering, Thorne & Perez 2001, ApJS132403, corrected electronic Table3 in 2002, ApJS138247, DOI10.1086/323910; adopted VALD total gf agrees at printed precision",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.6897501824644845,
+    "rest_air_A": 4563.761
+  },
+  "NOVA_3F0C9CB94B23": {
+    "ion": "Ti II",
+    "EW": 28.81109319790765,
+    "sigma_EW": 0.6196541096707646,
+    "sigma_EW_long": 0.6991366134621028,
+    "sigma_loggf": 0.0420999752865397,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Wood et al. 2013, ApJS, 208, 27, Table 4; DOI:10.1088/0067-0049/208/2/27",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.31,
+    "rest_air_A": 4571.968
+  },
+  "NOVA_0042B8276DE5": {
+    "ion": "Ti II",
+    "EW": 7.039569989468287,
+    "sigma_EW": 1.4044246580965962,
+    "sigma_EW_long": 1.428746893735126,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Pickering, Thorne & Perez 2001, ApJS132403, corrected electronic Table3 in 2002, ApJS138247, DOI10.1086/323910; adopted VALD total gf agrees at printed precision",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.05,
+    "rest_air_A": 5188.68713
+  },
+  "P159": {
+    "ion": "Cr II",
+    "EW": 49.43621528945053,
+    "sigma_EW": 2.6430027006792667,
+    "sigma_EW_long": 2.9782600886005257,
+    "sigma_loggf": null,
+    "blue": [
+      -70.0,
+      -45.0
+    ],
+    "red": [
+      25.0,
+      55.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz CrII 2016   1 wl:K16   2 gf:RU   1 K16   1 K16   1 K16   1 K16   1 K16   3 BA-J   1 K16            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.137,
+    "rest_air_A": 3107.56825
+  },
+  "NOVA_6C27EDAF2D3E": {
+    "ion": "Cr II",
+    "EW": 282.77999967689414,
+    "sigma_EW": 2.2330419003330526,
+    "sigma_EW_long": 2.516571459560814,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.08,
+    "rest_air_A": 3118.646
+  },
+  "NOVA_43B947CCA32C": {
+    "ion": "Cr II",
+    "EW": 302.5913708422977,
+    "sigma_EW": 2.6465964991132083,
+    "sigma_EW_long": 2.983468265510413,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": 0.1,
+    "rest_air_A": 3120.359
+  },
+  "P140": {
+    "ion": "Cr II",
+    "EW": 55.71914945644709,
+    "sigma_EW": 2.158348947604261,
+    "sigma_EW_long": 2.419387541380269,
+    "sigma_loggf": null,
+    "blue": [
+      -56.0,
+      -44.0
+    ],
+    "red": [
+      35.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz CrII 2016   1 wl:K16   2 gf:RU   1 K16   1 K16   1 K16   1 K16   1 K16   3 BA-J   1 K16            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.243,
+    "rest_air_A": 3122.60121
+  },
+  "NOVA_3D498232DEE9": {
+    "ion": "Cr II",
+    "EW": 329.7585914632692,
+    "sigma_EW": 2.269114033607502,
+    "sigma_EW_long": 2.558154651676607,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": 0.26,
+    "rest_air_A": 3124.973
+  },
+  "NOVA_035935F4F49E": {
+    "ion": "Cr II",
+    "EW": 141.7994309109651,
+    "sigma_EW": 2.5410562368493905,
+    "sigma_EW_long": 2.863290848184181,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.53,
+    "rest_air_A": 3128.692
+  },
+  "NOVA_40D46E9B9678": {
+    "ion": "Cr II",
+    "EW": 156.31262687511605,
+    "sigma_EW": 3.411811245289844,
+    "sigma_EW_long": 3.8436912111825854,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.44,
+    "rest_air_A": 3136.681
+  },
+  "P246": {
+    "ion": "Cr II",
+    "EW": 25.11079761793036,
+    "sigma_EW": 2.090940424205316,
+    "sigma_EW_long": 2.358050064521028,
+    "sigma_loggf": null,
+    "blue": [
+      -90.0,
+      -48.0
+    ],
+    "red": [
+      25.0,
+      50.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz CrII 2016   1 wl:K16   2 gf:RU   1 K16   1 K16   1 K16   1 K16   1 K16   3 BA-J   1 K16            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.892,
+    "rest_air_A": 3158.02666
+  },
+  "NOVA_70AC8FB59B11": {
+    "ion": "Cr II",
+    "EW": 177.11047041418803,
+    "sigma_EW": 2.2429970250646827,
+    "sigma_EW_long": 2.5276444723950164,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.19,
+    "rest_air_A": 3180.693
+  },
+  "C05": {
+    "ion": "Cr II",
+    "EW": 152.1691711320361,
+    "sigma_EW": 2.4017018681312554,
+    "sigma_EW_long": 2.7100766801940583,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -52.0
+    ],
+    "red": [
+      83.0,
+      123.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.03     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.32,
+    "rest_air_A": 3197.07578
+  },
+  "NOVA_04859A0A37E5": {
+    "ion": "Cr II",
+    "EW": 157.67378076931735,
+    "sigma_EW": 2.4793278744700946,
+    "sigma_EW_long": 2.793968191175804,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.48,
+    "rest_air_A": 3209.176
+  },
+  "P028": {
+    "ion": "Cr II",
+    "EW": 19.85021368615864,
+    "sigma_EW": 0.8047808269912037,
+    "sigma_EW_long": 0.9063988084840784,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -48.0
+    ],
+    "red": [
+      22.0,
+      42.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.04     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.53,
+    "rest_air_A": 3328.35007
+  },
+  "NOVA_54445DA34AA8": {
+    "ion": "Cr II",
+    "EW": 60.8926713723798,
+    "sigma_EW": 1.558494244145848,
+    "sigma_EW_long": 1.7561397821567408,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.02,
+    "rest_air_A": 3336.321
+  },
+  "P014": {
+    "ion": "Cr II",
+    "EW": 64.83821369472582,
+    "sigma_EW": 0.8745151884567886,
+    "sigma_EW_long": 0.9856624675396588,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -48.0
+    ],
+    "red": [
+      22.0,
+      45.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.03     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.03,
+    "rest_air_A": 3347.83065
+  },
+  "P016": {
+    "ion": "Cr II",
+    "EW": 25.97312759645984,
+    "sigma_EW": 1.50144181347526,
+    "sigma_EW_long": 1.692915038816623,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -50.0
+    ],
+    "red": [
+      25.0,
+      48.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.04     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.41,
+    "rest_air_A": 3353.12371
+  },
+  "P148": {
+    "ion": "Cr II",
+    "EW": 40.50257299986896,
+    "sigma_EW": 1.0082209560259376,
+    "sigma_EW_long": 1.135750822228834,
+    "sigma_loggf": null,
+    "blue": [
+      -90.0,
+      -50.0
+    ],
+    "red": [
+      20.0,
+      40.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz CrII 2016   1 wl:K16   2 gf:RU   1 K16   1 K16   1 K16   1 K16   1 K16   3 BA-J   1 K16            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.464,
+    "rest_air_A": 3357.40003
+  },
+  "NOVA_0F642651846B": {
+    "ion": "Cr II",
+    "EW": 176.1649595366212,
+    "sigma_EW": 1.0964560483990633,
+    "sigma_EW_long": 1.235700182975075,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.5,
+    "rest_air_A": 3358.491
+  },
+  "C11": {
+    "ion": "Cr II",
+    "EW": 168.5087195870062,
+    "sigma_EW": 0.8914953210331056,
+    "sigma_EW_long": 1.0036491349313303,
+    "sigma_loggf": null,
+    "blue": [
+      -127.0,
+      -87.0
+    ],
+    "red": [
+      23.0,
+      38.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "'E 0.04     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.2,
+    "rest_air_A": 3360.29066
+  },
+  "NOVA_C17D11E68670": {
+    "ion": "Cr II",
+    "EW": 284.03045056815137,
+    "sigma_EW": 1.2552029100725146,
+    "sigma_EW_long": 1.4152947068859512,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.04,
+    "rest_air_A": 3368.041
+  },
+  "P017": {
+    "ion": "Cr II",
+    "EW": 41.14386477983692,
+    "sigma_EW": 0.9046804984111854,
+    "sigma_EW_long": 1.019725728349176,
+    "sigma_loggf": null,
+    "blue": [
+      -82.0,
+      -48.0
+    ],
+    "red": [
+      22.0,
+      45.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.03     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.98,
+    "rest_air_A": 3378.32993
+  },
+  "NOVA_36448619F6CC": {
+    "ion": "Cr II",
+    "EW": 94.80099842754984,
+    "sigma_EW": 1.5094649620964946,
+    "sigma_EW_long": 1.7011845280052933,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.85,
+    "rest_air_A": 3382.675
+  },
+  "NOVA_BE433E7D0036": {
+    "ion": "Cr II",
+    "EW": 33.747162997104226,
+    "sigma_EW": 1.5044817934233,
+    "sigma_EW_long": 1.6954018383216638,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.4,
+    "rest_air_A": 3391.424
+  },
+  "NOVA_423CFE73671D": {
+    "ion": "Cr II",
+    "EW": 242.02162917630284,
+    "sigma_EW": 0.8861307304408166,
+    "sigma_EW_long": 0.9987404905826206,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.27,
+    "rest_air_A": 3408.757
+  },
+  "NOVA_C81E3CE69213": {
+    "ion": "Cr II",
+    "EW": 145.90962935815344,
+    "sigma_EW": 1.208170910403176,
+    "sigma_EW_long": 1.361849573821834,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.66,
+    "rest_air_A": 3421.202
+  },
+  "NOVA_634ECBF8220B": {
+    "ion": "Cr II",
+    "EW": 233.3955413628609,
+    "sigma_EW": 1.1622362678305276,
+    "sigma_EW_long": 1.3103777397230505,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.33,
+    "rest_air_A": 3422.732
+  },
+  "NOVA_928A8E497893": {
+    "ion": "Cr II",
+    "EW": 150.2767140527327,
+    "sigma_EW": 1.2266719802351809,
+    "sigma_EW_long": 1.3826461457961354,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.68,
+    "rest_air_A": 3433.295
+  },
+  "P221": {
+    "ion": "Cr II",
+    "EW": 11.713253077018678,
+    "sigma_EW": 0.6797403118837413,
+    "sigma_EW_long": 0.7666247590090435,
+    "sigma_loggf": null,
+    "blue": [
+      -78.0,
+      -48.0
+    ],
+    "red": [
+      25.0,
+      48.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'_          Kurucz CrII 2016   1 wl:K16   2 gf:RU   1 K16   1 K16   1 K16   1 K16   1 K16   3 BA-J   1 K16            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.861,
+    "rest_air_A": 3650.35836
+  },
+  "NOVA_3B5D269DA628": {
+    "ion": "Cr II",
+    "EW": 11.518841206233477,
+    "sigma_EW": 0.7934550529911419,
+    "sigma_EW_long": 0.8950344103606577,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.45,
+    "rest_air_A": 4261.913
+  },
+  "NOVA_6500727793E6": {
+    "ion": "Cr II",
+    "EW": 86.44303691508156,
+    "sigma_EW": 1.04371954336619,
+    "sigma_EW_long": 1.1776172363931692,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.43,
+    "rest_air_A": 4558.65
+  },
+  "NOVA_93138A8191BB": {
+    "ion": "Cr II",
+    "EW": 64.35387966856263,
+    "sigma_EW": 0.6338471366119095,
+    "sigma_EW_long": 0.7151775340542149,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.65,
+    "rest_air_A": 4588.199
+  },
+  "NOVA_00E9D90D5A2D": {
+    "ion": "Cr II",
+    "EW": 38.68439794665751,
+    "sigma_EW": 0.964730010186452,
+    "sigma_EW_long": 1.0885317281738556,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -0.89,
+    "rest_air_A": 4618.803
+  },
+  "L151": {
+    "ion": "Cr II",
+    "EW": 43.32587505112001,
+    "sigma_EW": 2.702392821712122,
+    "sigma_EW_long": 2.749531447140478,
+    "sigma_loggf": null,
+    "blue": [
+      -115.0,
+      -90.0
+    ],
+    "red": [
+      45.0,
+      65.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "Lawler et al. 2017, ApJS 228, 10, Table 4; wavelength: Sansonetti & Nave 2014 via VALD SNave",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "",
+    "adopted_loggf": -0.92,
+    "rest_air_A": 4824.13069
+  },
+  "L152": {
+    "ion": "Cr II",
+    "EW": 31.76092183111089,
+    "sigma_EW": 3.705345466705957,
+    "sigma_EW_long": 3.769776005108028,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.06     Sc-Ni Wisconsin    4 wl:SNave   4 gf:LSNE   4 SNave   4 SNave   1 K16   1 K16   1 K16   3 BA-J   4 LSNE            Cr+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -1.11,
+    "rest_air_A": 4848.2496
+  },
+  "NOVA_53BE4D18FBAA": {
+    "ion": "Cr II",
+    "EW": 26.131735727386143,
+    "sigma_EW": 2.026948313322756,
+    "sigma_EW_long": 2.0620522131458863,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.17,
+    "rest_air_A": 5237.32185
+  },
+  "NOVA_A901097A745A": {
+    "ion": "Cr II",
+    "EW": 11.909796528644977,
+    "sigma_EW": 1.5693689429822797,
+    "sigma_EW_long": 1.5965696137604537,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.62,
+    "rest_air_A": 5313.581
+  },
+  "NOVA_309B6D03C062": {
+    "ion": "Cr II",
+    "EW": 7.570707928387105,
+    "sigma_EW": 1.6308102643577755,
+    "sigma_EW_long": 1.6590762343450365,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Lawler et al. 2017, ApJS, 228, 10; DOI:10.3847/1538-4365/228/1/10",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.72,
+    "rest_air_A": 5334.868
+  },
+  "NOVA_232B098718D7": {
+    "ion": "Mn II",
+    "EW": 154.4311190105635,
+    "sigma_EW": 0.9795263209737356,
+    "sigma_EW_long": 1.1040711835837655,
+    "sigma_loggf": 0.0239941702708978,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2011, ApJS, 194, 35, Table 3 recommended column; DOI:10.1088/0067-0049/194/2/35",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.346,
+    "rest_air_A": 3441.988
+  },
+  "NOVA_C383E168D517": {
+    "ion": "Mn II",
+    "EW": 96.6250834297116,
+    "sigma_EW": 1.3657119205624286,
+    "sigma_EW_long": 1.539350694305264,
+    "sigma_loggf": 0.0233850874870981,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2011, ApJS, 194, 35, Table 3 recommended column; DOI:10.1088/0067-0049/194/2/35",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.631,
+    "rest_air_A": 3460.316
+  },
+  "NOVA_1A367B3C791E": {
+    "ion": "Mn II",
+    "EW": 56.76009879036855,
+    "sigma_EW": 1.3024541231685864,
+    "sigma_EW_long": 1.4679585446499002,
+    "sigma_loggf": 0.0244290646070579,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Den Hartog et al. 2011, ApJS, 194, 35, Table 3 recommended column; DOI:10.1088/0067-0049/194/2/35",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "registered_numeric_sigma",
+    "adopted_loggf": -0.837,
+    "rest_air_A": 3482.905
+  },
+  "L077": {
+    "ion": "Mn II",
+    "EW": 46.60247831455909,
+    "sigma_EW": 1.820009312603808,
+    "sigma_EW_long": 2.052686188982263,
+    "sigma_loggf": null,
+    "blue": [
+      -100.0,
+      -80.0
+    ],
+    "red": [
+      40.0,
+      60.0
+    ],
+    "window": [
+      -60.0,
+      35.0
+    ],
+    "source": "'E 0.03     Sc-Ni Wisconsin    4 wl:SugCor   4 gf:DLSSC   4 SugCor   4 SugCor   1 K09   1 K09   1 K09   1 K09   4 DLSSC            Mn+'",
+    "gf_covariance_note": "",
+    "gf_sigma_status": "no_new_formal_sigma_assigned",
+    "adopted_loggf": -0.921,
+    "rest_air_A": 3488.675
+  },
+  "NOVA_F51BFA34B565": {
+    "ion": "Ni II",
+    "EW": 37.840346568466565,
+    "sigma_EW": 1.2555723504051255,
+    "sigma_EW_long": 1.4148027886056715,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Clear, Uylings & Raassen 2026 A&A706,A120 Table A2; DOI:10.1051/0004-6361/202557443; dataset DOI:10.5281/zenodo.18152832",
+    "gf_covariance_note": "Shared theory model/transition integrals may correlate gf errors; no independent Gaussian errors invented",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.05,
+    "rest_air_A": 3373.96934
+  },
+  "NOVA_79BD67878AC0": {
+    "ion": "Ni II",
+    "EW": 45.64615454645161,
+    "sigma_EW": 1.2929173362187447,
+    "sigma_EW_long": 1.4572630924270549,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Clear, Uylings & Raassen 2026 A&A706,A120 Table A2; DOI:10.1051/0004-6361/202557443; dataset DOI:10.5281/zenodo.18152832",
+    "gf_covariance_note": "Shared theory model/transition integrals may correlate gf errors; no independent Gaussian errors invented",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.93,
+    "rest_air_A": 3407.3
+  },
+  "NOVA_1367EDDA5348": {
+    "ion": "Ni II",
+    "EW": 38.652191533144006,
+    "sigma_EW": 1.4526519048603823,
+    "sigma_EW_long": 1.6372098087970484,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Clear, Uylings & Raassen 2026 A&A706,A120 Table A2; DOI:10.1051/0004-6361/202557443; dataset DOI:10.5281/zenodo.18152832",
+    "gf_covariance_note": "Shared theory model/transition integrals may correlate gf errors; no independent Gaussian errors invented",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -2.0,
+    "rest_air_A": 3465.642
+  },
+  "NOVA_461EB6B0C2A9": {
+    "ion": "Ni II",
+    "EW": 141.33649273726408,
+    "sigma_EW": 0.5895663086219495,
+    "sigma_EW_long": 0.6645973447299204,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Clear, Uylings & Raassen 2026 A&A706,A120 Table A2; DOI:10.1051/0004-6361/202557443; dataset DOI:10.5281/zenodo.18152832",
+    "gf_covariance_note": "Shared theory model/transition integrals may correlate gf errors; no independent Gaussian errors invented",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.56,
+    "rest_air_A": 3513.987
+  },
+  "NOVA_6662157FFFFC": {
+    "ion": "Ni II",
+    "EW": 79.62851738219547,
+    "sigma_EW": 1.118773509695261,
+    "sigma_EW_long": 1.2611741246592114,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57.0,
+      28.0
+    ],
+    "source": "Clear, Uylings & Raassen 2026 A&A706,A120 Table A2; DOI:10.1051/0004-6361/202557443; dataset DOI:10.5281/zenodo.18152832",
+    "gf_covariance_note": "Shared theory model/transition integrals may correlate gf errors; no independent Gaussian errors invented",
+    "gf_sigma_status": "not_registered_numeric_sigma",
+    "adopted_loggf": -1.79,
+    "rest_air_A": 3576.764
+  },
+  "D07": {
+    "ion": "Fe I",
+    "EW": 12.174519174871074,
+    "sigma_EW": 0.9095816009946444,
+    "sigma_EW_long": null,
+    "sigma_loggf": null,
+    "blue": [
+      -77.0,
+      -57.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57,
+      28
+    ],
+    "source": "FMW88",
+    "gf_sigma_status": "no_numeric_sigma_in_diagnostic_registry",
+    "gf_covariance_note": "unquantified",
+    "adopted_loggf": 0.406,
+    "rest_air_A": 3581.19272
+  },
+  "D08": {
+    "ion": "Fe I",
+    "EW": 5.801731790248879,
+    "sigma_EW": 0.9517460062893685,
+    "sigma_EW_long": null,
+    "sigma_loggf": null,
+    "blue": [
+      -57.0,
+      -37.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57,
+      28
+    ],
+    "source": "FMW88",
+    "gf_sigma_status": "no_numeric_sigma_in_diagnostic_registry",
+    "gf_covariance_note": "unquantified",
+    "adopted_loggf": 0.119,
+    "rest_air_A": 3820.42486
+  },
+  "D10": {
+    "ion": "Fe I",
+    "EW": 5.355445196371929,
+    "sigma_EW": 0.8112568528650198,
+    "sigma_EW_long": null,
+    "sigma_loggf": null,
+    "blue": [
+      -57.0,
+      -37.0
+    ],
+    "red": [
+      33.0,
+      53.0
+    ],
+    "window": [
+      -57,
+      28
+    ],
+    "source": "FMW88",
+    "gf_sigma_status": "no_numeric_sigma_in_diagnostic_registry",
+    "gf_covariance_note": "unquantified",
+    "adopted_loggf": 0.28,
+    "rest_air_A": 4045.81188
+  }
+}

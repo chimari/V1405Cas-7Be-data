@@ -1,0 +1,13 @@
+{
+  "archive": "V1405Cas_density_b6_kuromi_v1_return.zip",
+  "sha256": "37e83eff3e84ce6a089da206cfe9f316c8fd50ba12719a5849883f7ec5bf271e",
+  "source_library_id": "libfile_fde3_f-ba0b0eea36a88191b1c08a1ef4bbef5a_20c6e343da0c8191b73101e3d97f1241",
+  "original_prefix": "V1405Cas_density_b6_kuromi_v1_20261217/",
+  "states": [
+    "GASS_constant",
+    "GASS_strong"
+  ],
+  "new_Cloudy_run": false,
+  "uniform_population_update_library_id": "libfile_fde3_f-395f5e6d0ba48191a6cb01fc1eabe428_20c6e343da0c8191b73101e3d97f1241",
+  "uniform_current_model": "completed fine-grid GASS_constant_fine; 709 zones, 8 iterations"
+}

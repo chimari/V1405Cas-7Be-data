@@ -1,0 +1,52 @@
+{
+  "D07": {
+    "ID": "D07",
+    "ion": "Fe I",
+    "level": 6,
+    "energy_eV": 0.8589957473054541,
+    "g": 11.0,
+    "loggf": 0.406,
+    "lambda_A": 3581.19272,
+    "observed_EW_mA": 12.174519174871074
+  },
+  "D08": {
+    "ID": "D08",
+    "ion": "Fe I",
+    "level": 6,
+    "energy_eV": 0.8589957473054541,
+    "g": 11.0,
+    "loggf": 0.119,
+    "lambda_A": 3820.42486,
+    "observed_EW_mA": 5.801731790248879
+  },
+  "D10": {
+    "ID": "D10",
+    "ion": "Fe I",
+    "level": 11,
+    "energy_eV": 1.4848643802049406,
+    "g": 9.0,
+    "loggf": 0.28,
+    "lambda_A": 4045.81188,
+    "observed_EW_mA": 5.355445196371929
+  },
+  "NOVA_68FB59A14A24": {
+    "ID": "NOVA_68FB59A14A24",
+    "ion": "Fe II",
+    "level": 34,
+    "energy_eV": 2.844115968591755,
+    "g": 6.0,
+    "loggf": -2.6,
+    "lambda_A": 4515.339,
+    "observed_EW_mA": 33.515531925215484
+  },
+  "NOVA_AE49A44D46D0": {
+    "ID": "NOVA_AE49A44D46D0",
+    "ion": "Fe II",
+    "level": 49,
+    "energy_eV": 3.8886956267992,
+    "g": 4.0,
+    "loggf": -2.6,
+    "lambda_A": 6238.38593,
+    "observed_EW_mA": 24.35527780020928
+  }
+}

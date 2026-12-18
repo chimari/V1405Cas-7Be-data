@@ -1,12 +1,33 @@
 # Beryllium-7 in classical novae
 
-Reproduction data for *Ionization corrections to ⁷Be abundances in classical novae: New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae*.
+Data and figure reproduction for *Excitation and ionization constraints on ⁷Be abundances in classical novae: New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae*.
 
-## V64 figure/data backup — 19 December 2026
+## Current version: V64, 19 December 2026
 
-The [latest additive snapshot](revision_20261219/README.md) matches the 45-page manuscript with **26 figures and 23 tables**. It adds current figure PDFs, source/input mappings, canonical EW/CoG and later analysis data, density/velocity and 5–7 km/s controls, selected final Cloudy outputs, and the latest plotting scripts. Old archives below remain unchanged.
+The latest manuscript has **26 figures and 23 tables**. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
 
-Start with [FIGURE_INDEX.csv](revision_20261219/FIGURE_INDEX.csv) and [REPRODUCTION.md](revision_20261219/REPRODUCTION.md). Clone or download every file in `revision_20261219/`, then run `python3 reassemble_verify.py --output reproduced_v64` there. This verifies checksums, reassembles split ZIPs and extracts the final source overlay. The backup contains 2,141 individually indexed scientific-input/control files. Four latest renderers were rerun successfully; model grids and uncertainty simulations were not rerun for this backup. Full intermediate Cloudy radiation/line-blend dumps and executables are outside its scope.
+| Purpose | Start here |
+|---|---|
+| View the current 26 figures | [Figure gallery and numbered PDF links](figures_v64/README.md) |
+| Locate inputs and earlier renderers | [Figure/source index with PDF hashes](figures_v64/FIGURE_INDEX.csv) |
+| Redraw the four latest revised figures | [Directly browsable scripts, frozen inputs and instructions](plotting_v64/README.md) |
+| Obtain the complete additive scientific snapshot | [19 December archive and scope](revision_20261219/README.md) |
+| Verify and extract the split archives | [Reproduction instructions](revision_20261219/REPRODUCTION.md) |
+| Identify the dataset version | [CITATION.cff](CITATION.cff), scientific snapshot commit [`e8b64345ba490f2ad40ab71f09c361665ed8febf`](https://github.com/chimari/V1405Cas-7Be-data/tree/e8b64345ba490f2ad40ab71f09c361665ed8febf/revision_20261219) |
+
+To obtain the full snapshot, clone/download every file in `revision_20261219/`, change into that directory and run:
+
+```bash
+python3 reassemble_verify.py --output reproduced_v64
+```
+
+This checks the distribution files, joins the split ZIPs, extracts the current source overlay and validates 2,141 individual scientific-input/control files. Python's standard library is sufficient for extraction; plotting and fitting dependencies are documented separately. The output directory must not already exist.
+
+The snapshot includes canonical EW/CoG inputs, composition/UV and Fe-rate controls, instrumental and held-out prediction checks, density/velocity and four-epoch data, selected final Cloudy outputs, and current manuscript/figure sources. The [public-file checksums](PUBLIC_SHA256SUMS) cover the directly browsable gallery/renderers; the immutable snapshot retains its separate checksum files.
+
+Four current figure renderers have been rerun successfully from frozen inputs. This publication update adds no Cloudy run, abundance fit or uncertainty simulation. The selected-output archive omits intermediate thickness-search trials and large radiation/line-blend dumps; Cloudy executables/runtime data are supplied externally. Some historical figures and the archived 512-draw uncertainty calculation use the baseline packages below. Figure numbers in those older records are historical.
+
+The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. A manuscript that cites the current complete additive snapshot should identify `e8b64345ba490f2ad40ab71f09c361665ed8febf`.
 
 ## Single-EW reproduction update — 10 December 2026
 
@@ -31,3 +52,4 @@ The supplementary plots can also be viewed directly for [V339 Del](supplementary
 Raw Subaru/HDS frames are available from [SMOKA](https://smoka.nao.ac.jp/). The observation log gives the dates and instrumental settings.
 
 Verify the three downloaded ZIP files against [SHA256SUMS](SHA256SUMS).
+

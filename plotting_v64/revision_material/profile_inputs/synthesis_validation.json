@@ -1,0 +1,9 @@
+{
+  "max_column_conservation_error": 2.220446049250313e-16,
+  "number_profiles": 10,
+  "per_line_amplitude_fitted": false,
+  "velocity_distribution_refitted": false,
+  "local_turbulence_kms": 6,
+  "profile_anchor": "Fe II 4515/4576; 4515 shown",
+  "new_Cloudy_run": false
+}
