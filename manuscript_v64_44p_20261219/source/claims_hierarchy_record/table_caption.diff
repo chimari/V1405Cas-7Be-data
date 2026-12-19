@@ -1,0 +1,11 @@
+--- before/table.tex
++++ after/table.tex
+@@ -28,7 +28,7 @@
+ \end{tabular}
+ \end{lrbox}
+ \aligntablecaption{\wd\manuscripttable}
+-\caption{$^{7}$Be mass fractions in the four absorption components, corrected for decay back to discovery.}
++\caption{Thin-EW estimates and conditional slab conversions of $^{7}$Be mass fractions, corrected for decay back to discovery.}
+ \label{tab:be-mass-comparison}
+ \usebox{\manuscripttable}
+ \begin{tabnote}

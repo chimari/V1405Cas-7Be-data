@@ -1,0 +1,16 @@
+{
+  "version": "V64",
+  "date": "2026-12-19",
+  "pages": 44,
+  "figures": 26,
+  "tables": 24,
+  "status": "pre-submission manuscript draft",
+  "directory": "manuscript_v64_44p_20261219",
+  "pdf": "manuscript_v64_44p_20261219/V1405Cas_v64_final_readthrough_20261219.pdf",
+  "pdf_sha256": "646b993f7dc56b0e035d6b24576ab229947308c7401008dcaa820464e4527c63",
+  "source_zip": "manuscript_v64_44p_20261219/V1405Cas_v64_final_readthrough_source_20261219.zip",
+  "source_zip_sha256": "cf34fab476e6cf894e4c0ed9b362d9419e7fc590692a0729d5e38f2ce8181c24",
+  "source": "manuscript_v64_44p_20261219/source",
+  "scientific_data_commit": "aea3e97e29159bc03bdf1bb162749a8c6fa40926",
+  "review": "manuscript_v64_44p_20261219/source/final_readthrough_record/REVIEW.md"
+}

@@ -1,0 +1,13 @@
+# Figure1: full-vector reconstruction, 19 December 2026
+
+Run `python3 figure1_vector_record/build_figure1.py` from the manuscript-source root (or run the script by its absolute path). It reads the frozen local optical/Swift/epoch CSVs and writes `fig/V1405Cas_AAVSO_lightcurve.pdf`; no network request, fit or new measurement is made. Dependencies: numpy, pandas, matplotlib. PDF fonts are embedded TrueType; scatter rasterization is disabled. `verify.py` additionally uses PyMuPDF and the Poppler `pdfimages` command.
+
+Inputs were recovered from the existing manuscript's `evidence/Fig1/`: photometry.csv (19,703 rows), swift_uvw1.csv (2 rows) and build_figure1.py. The epoch CSV is from `revision_material/Fig1_epochs_20261218/hds_epochs.csv`. Optical data are the archived AAVSO snapshot. The Swift rows originate from `V1405_Cas_data/Swift/readout_streak_2024.txt` in Aydi et al. (2026) online material, DOI10.6084/m9.figshare.30330472. They are plotted as qualitative reference values, outside the stated readout-streak bright limit, without newly assigned errors.
+
+Aggregation is unchanged: within each discovery-relative day, first take each observer's median V magnitude/phase, then the median across observers. The source selects 782 daily points. The close panel retains the same 255 optical rows with known transformed status, plus two Swift values. One close-window row without a transformed flag is omitted, as in the original renderer. Filled/open markers retain the transformed/untransformed distinction. Independent standard-library aggregation matches the exported daily medians exactly. Nine transformed FJQ observations give the same V=7.293 normalization (the manuscript's 10:14–10:18 times are rounded to minutes).
+
+The final previous PDF's dimensions, axes boxes, x/y ranges and four epoch markers are preserved. The June marker is the midpoint of the existing HDS time window. The existing final figure has no ARAS marker; the historical renderer's ARAS overlay is therefore omitted here. The 105-day tick is aligned to keep its label inside the right page edge. The chart is recreated from data, rather than enlarging the old raster scatter.
+
+Exports: daily_V.csv, close_optical.csv, swift_display.csv. data_validation.json records selection counts and input hashes; validation.json records independent aggregation, normalization, labels, page dimensions, embedded fonts, no raster images and no PDF syntax errors. PDF metadata may differ between builds, so PDF byte identity is not a portable redraw test. Scientific inputs and numerical values are unchanged.
+
+This replaces the prior low-resolution scatter representation and supersedes the earlier Figure1 dash-command repair as the current drawing source.

@@ -1,0 +1,14 @@
+{
+  "pages": 46,
+  "figures": 26,
+  "tables": 24,
+  "abstract_words": 267,
+  "all_existing_figure_and_table_files_identical": true,
+  "all_figure_placement_and_size_macros_identical": true,
+  "abstract_and_bibliography_unchanged": true,
+  "new_table": "tab:inference-scope",
+  "new_table_numbers_shift_existing_tables": true,
+  "existing_non_table_label_numbers_unchanged": true,
+  "undefined_references_overfull_boxes_or_outside_page_text": false,
+  "new_photoionization_calculations": false
+}

@@ -1,0 +1,40 @@
+{
+  "pages": 45,
+  "figures": 26,
+  "tables": 23,
+  "numbering_unchanged": true,
+  "caption_and_scientific_text_unchanged": true,
+  "other_25_figures_identical": true,
+  "table_files_identical": true,
+  "entire_manuscript_raster_images": 0,
+  "undefined_refs_or_overfull": false,
+  "data_commit": "aea3e97e29159bc03bdf1bb162749a8c6fa40926",
+  "figure1_validation": {
+    "independent_daily_V_max_abs_difference": 0.0,
+    "daily_V_days": 782,
+    "same_255_close_optical_points": true,
+    "unchanged_FJQ_V_median": 7.293,
+    "FJQ_points": 9,
+    "raster_images": 0,
+    "fonts": [
+      {
+        "name": "GCWXDV+DejaVuSans-Oblique",
+        "type": "Type0",
+        "embedded": true
+      },
+      {
+        "name": "BMQQDV+DejaVuSans",
+        "type": "Type0",
+        "embedded": true
+      }
+    ],
+    "pdf_parser_errors": false,
+    "all_epoch_labels_present": true,
+    "size_points": [
+      298.79998779296875,
+      369.8399963378906
+    ],
+    "sha256": "5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b",
+    "new_fit_or_measurement": false
+  }
+}

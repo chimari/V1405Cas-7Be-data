@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\small\setlength{\tabcolsep}{4pt}
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{lrrrrrr}
+\hline
+\multicolumn{7}{l}{\textit{(a) EW estimates and adopted reference slabs}} \\
+Nova & $\Delta t$ (d) & Decay factor & Published EWs & Current thin EWs & Ref. CoG + Cloudy & Thin EW/Cloudy$^{a}$ \\
+\hline
+V1405 Cas & 100 & 3.68 & \ldots & $3.99\times10^{-5}$ & $5.94\times10^{-9}$ & $6.7\times10^3$ \\
+V5668 Sgr & 74.4 & 2.64 & $(2.41\pm0.60)\times10^{-4}$ & $1.98\times10^{-4}$ & $5.62\times10^{-7}$ & $3.5\times10^2$ \\
+V2944 Oph & 95.2 & 3.46 & $(9.8\pm5.9)\times10^{-5}$ & $1.32\times10^{-4}$ & \ldots & \ldots \\
+V339 Del & 48.7 & 1.89 & $6.2\times10^{-5}$ & $6.95\times10^{-5}$ & $3.47\times10^{-7}$ & $2.0\times10^2$ \\
+\hline
+\multicolumn{7}{l}{\textit{(b) Conditional noise and trial ranges for CoG + Cloudy}} \\
+Nova & \multicolumn{3}{l}{Uncertainty or trial set} & \multicolumn{2}{c}{Mass fraction} & \\
+\hline
+V1405 Cas & \multicolumn{3}{l}{Measurement noise (16th--84th percentiles)} & \multicolumn{2}{c}{$(5.81$--$6.05)\times10^{-9}$} & \\
+ & \multicolumn{3}{l}{Common covering and background reruns} & \multicolumn{2}{c}{$(4.95$--$6.03)\times10^{-9}$} & \\
+ & \multicolumn{3}{l}{Cloudy reruns at two profile extrema} & \multicolumn{2}{c}{$(4.77$--$6.20)\times10^{-9}$} & \\
+ & \multicolumn{3}{l}{Joint grid (four Fe/Balmer passes)} & \multicolumn{2}{c}{$(0.594$--$1.18)\times10^{-8}$} & \\
+V5668 Sgr & \multicolumn{3}{l}{Be-profile trials (fixed slab and Fe II)} & \multicolumn{2}{c}{$(4.08$--$5.80)\times10^{-7}$} & \\
+ & \multicolumn{3}{l}{Joint slab grid (36 trials)} & \multicolumn{2}{c}{$7.94\times10^{-8}$--$1.00\times10^{-6}$} & \\
+ & \multicolumn{3}{l}{Fe/H--$N_{\rm H}$ grid (two Ca II and Na I matches)} & \multicolumn{2}{c}{$7.9\times10^{-8}$--$5.6\times10^{-7}$} & \\
+V339 Del & \multicolumn{3}{l}{Fe II stopping-column scan (five trials)} & \multicolumn{2}{c}{$(1.23$--$9.79)\times10^{-7}$} & \\
+ & \multicolumn{3}{l}{Fe/H--$N_{\rm H}$ grid (four Ca II and Na I matches)} & \multicolumn{2}{c}{$4.4\times10^{-8}$--$3.5\times10^{-7}$} & \\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Thin-EW estimates and conditional slab conversions of $^{7}$Be mass fractions, corrected for decay back to discovery.}
+\label{tab:be-mass-comparison}
+\usebox{\manuscripttable}
+\begin{tabnote}
+(a) Published values refer to the absorbers near $-786$ and $-878$ km s$^{-1}$ in V5668 Sgr and V2944 Oph \citep[table 3]{t16}, and $-1103$ km s$^{-1}$ in V339 Del \citep{t15}. The reference slabs are UV025 B1, the optically normalized 1.54 kpc blackbody for V5668 Sgr, and the optically normalized $+47$ d STIS-shaped model for V339 Del. The comparison Cloudy slabs, before any post-processing rescaling of their Fe II level columns, exceed the Fe II EW tolerance. A common rescaling control does not establish a self-consistent joint solution. All five V339 Del stopping-column trials also exceed the Balmer tolerance. V2944 Oph remains unresolved. For V1405 Cas the thin-EW mass fraction and the daughter $^{7}$Li/Fe number ratio (table~\ref{tab:empirical-be}) both round to $3.99\times10^{-5}$. Complete decay of the reference discovery-epoch inventories gives $A(^{7}{\rm Li})_{\rm equiv}=3.06$ for V1405 Cas, 5.04 for V5668 Sgr and 4.83 for V339 Del.
+$^{a}$ Current thin-EW estimate divided by the reference CoG + Cloudy estimate, with the respective abundance normalizations.
+(b) Trial ranges are minima and maxima for each stated test. The V1405 Cas reruns hold the Fe II stopping column fixed, and the slab-grid row uses the reference Be II target. The V1405 Cas ranges omit uncertainties in total Fe and the mass conversion; see the separate He/CNO and UV tests in subsection~\ref{sec:atomic-photoionization}. The model-based entries in (a,b) use $X_0=(7/1.356)({}^{7}{\rm Be/H})_{\rm obs}\,2^{\Delta t/(53.22\,{\rm d})}$ at a common fixed mass per H nucleus of $1.356\,m_{\rm u}$, with rounding applied only after conversion. The V5668 Sgr joint grid varies source temperature, gas density and the Fe II stopping column. The Fe/H--$N_{\rm H}$ rows use trials within 0.30 dex of the observed Ca II column. For Na I we require agreement within 0.30 dex of the adopted V5668 Sgr column and use the observational upper limit for V339 Del. The V339 Del stopping-column row scales the reference mass fraction by the inverse modeled Be II ground-level column at fixed Be/H and observed Be II target. Varying the input spectrum alone gives a span of 0.03 per cent at the reference stopping column. See table~\ref{tab:empirical-be} and subsection~\ref{sec:comparison-ionization} for the trial prescriptions.
+\end{tabnote}
+\end{table*}

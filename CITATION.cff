@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this dataset and identify the immutable scientific-data snapshot commit e8b64345ba490f2ad40ab71f09c361665ed8febf."
+message: "Please cite this dataset and identify the immutable scientific-data and figure commit aea3e97e29159bc03bdf1bb162749a8c6fa40926; manuscript revisions are archived separately."
 title: "Beryllium-7 in classical novae: data and figure reproduction"
 type: dataset
 authors:
@@ -7,6 +7,6 @@ authors:
     given-names: Akito
 version: "v64-20261219"
 date-released: 2026-12-19
-url: "https://github.com/chimari/V1405Cas-7Be-data/tree/e8b64345ba490f2ad40ab71f09c361665ed8febf/revision_20261219"
+url: "https://github.com/chimari/V1405Cas-7Be-data/tree/aea3e97e29159bc03bdf1bb162749a8c6fa40926"
 repository-code: "https://github.com/chimari/V1405Cas-7Be-data"
-abstract: "Reduced-spectrum analysis inputs, figure reproduction scripts, archived model controls and current figure PDFs for V1405 Cas and three comparison novae. The V64 snapshot has 26 figures and 23 tables; physical model assumptions and reproduction limits are documented in the archive."
+abstract: "Reduced-spectrum analysis inputs, figure reproduction scripts, archived model controls and current figure PDFs for V1405 Cas and three comparison novae. The current gallery has 26 figures; the separately archived latest manuscript has 44 pages and 24 tables. Physical assumptions and reproduction limits are documented in the archive."

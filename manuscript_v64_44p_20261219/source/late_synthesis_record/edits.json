@@ -1,0 +1,6 @@
+{
+  "before_paragraph": "The lower ionic Be II/Fe II in V1405 Cas could reflect Be-poor processed gas or dilution only if it traces lower elemental Be/Fe at comparable Fe abundance. Unknown Fe abundance, ion/level populations and synthesis timing prevent that identification.",
+  "after_paragraph": "The lower ionic Be II/Fe II in V1405 Cas could reflect Be-poor processed gas or dilution only if it traces lower elemental Be/Fe at comparable Fe abundance. Delayed ejection alone does not imply later synthesis: initially formed \\beiso\\ also decays before launch (subsubsection~\\ref{sec:decay-corrections}). If later burning involved gas already depleted in $^{3}$He, the remaining fuel could limit fresh \\beiso\\ production \\citep{h96}. Such processing is a possibility, not established for the LVC. Its nuclear history and ejecta mass fraction remain unknown, so its conditional abundance need not represent the ejecta average.",
+  "conclusion_anchor": "The iron-group pattern and geometry leave the absorber's origin, mixing fraction and white-dwarf composition open.",
+  "conclusion_addition": "Delayed ejection alone implies neither later synthesis nor $^{3}$He depletion; additional burning of $^{3}$He-depleted gas remains a possible, unestablished history for the selected component. "
+}

@@ -1,0 +1,23 @@
+{
+  "pages": 44,
+  "previous_pages": 45,
+  "figures": 26,
+  "tables": 24,
+  "abstract_words": 267,
+  "keywords": 3,
+  "alt_texts": 26,
+  "bibitems_and_used_citation_keys": 84,
+  "citation_mismatch": false,
+  "same_labels_and_numbers": true,
+  "all_26_figure_files_and_dimensions_unchanged": true,
+  "matches_public_commit_figure_hashes": true,
+  "public_scientific_commit": "aea3e97e29159bc03bdf1bb162749a8c6fa40926",
+  "all_scientific_numeric_table_files_unchanged": true,
+  "appendix7_tables_and_density_equation_unchanged": true,
+  "abstract_and_main_results_unchanged": true,
+  "bibitems_identical_only_order_changed": true,
+  "undefined_refs_overfull_or_outside_page_text": false,
+  "raster_image_instances": 0,
+  "new_Cloudy_calculations": false,
+  "scientific_limitations_resolved_by_this_edit": false
+}

@@ -1,0 +1,29 @@
+\begingroup
+\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{lrrrrrll}
+\caption{Additional diagnostic features: adopted or alternative LVC equivalent widths.}\label{tab:diagnostics}\\
+\hline
+Ion & $\lambda_{\rm air}$ (\AA) & $\chi$ (eV) & $\log gf$ & $W_\lambda$ (m\AA) & $s_{\rm c}$ (m\AA) & Note & $gf$ source\\
+\hline
+\endhead
+\hline
+\multicolumn{8}{p{.84\textwidth}}{\footnotesize The diagnostic sample is excluded from the joint CoG fit; its uses are specified in subsection~\ref{sec:diagnostic-transitions}. The machine-readable table is \texttt{EW\_master.csv}. $s_{\rm c}$ is conditional measurement noise. The tied fit using background B1 supplies the two Be EWs and their shared amplitude (figure~\ref{be}); the text gives their percentile intervals. Ca, Na, Mg and V 3093/3102 use fixed-normalization sideband noise where continuum-anchor covariance is unavailable, with the Cr correction fixed at V 3093. Fe I and V 3517 include their local background fits. Notes: (a) empirical Be fit with background B1; (b) Ca including background emission; (c) Na on He I emission; (d) Fe I; (e) auxiliary Mg multiplet; (f) Mg 5184 target; (g) V blend-corrected/revised background; (h) V 3517 A background. FW10: \citet{fw10}, with \citet{yan98}; Be wavelengths: \citet{noer15,edlen66}. M20/H15: \citet{meir20,het15}; NIST10: \citet{nist10}; FMW88: \citet{fmw88}; OB91: \citet{ob91}; PR17: \citet{pr17}. W14*: \citet{wood14}; retained +0.572/+0.452 round to +0.57/+0.45, without validation of the third decimal. W14v is the VALD attribution for 3517.}\\
+\endlastfoot
+$^{7}$Be II & 3130.584 & 0.000 & $-0.178$ & 85.0 & -- & a & FW10\\ % internal ID: D01
+$^{7}$Be II & 3131.228 & 0.000 & $-0.479$ & 45.7 & -- & a & FW10\\ % internal ID: D02
+Ca II & 3933.663 & 0.000 & $+0.116$ & 295.0 & 1.28 & b & M20\\ % internal ID: D03
+Ca II & 3968.469 & 0.000 & $-0.194$ & 198.5 & 1.23 & b & H15\\ % internal ID: D04
+Na I & 5889.951 & 0.000 & $+0.108$ & 99.8 & 0.69 & c & NIST10\\ % internal ID: D05
+Na I & 5895.924 & 0.000 & $-0.194$ & 60.5 & 1.78 & c & NIST10\\ % internal ID: D06
+Fe I & 3581.193 & 0.859 & $+0.406$ & 12.2 & 0.91 & d & FMW88\\ % internal ID: D07
+Fe I & 3820.425 & 0.859 & $+0.119$ & 5.8 & 0.95 & d & FMW88\\ % internal ID: D08
+Fe I & 3825.881 & 0.915 & $-0.037$ & 2.7 & 1.29 & d & FMW88\\ % internal ID: D09
+Fe I & 4045.812 & 1.485 & $+0.280$ & 5.4 & 0.81 & d & FMW88\\ % internal ID: D10
+Fe I & 4063.594 & 1.557 & $+0.062$ & 2.8 & 1.07 & d & OB91\\ % internal ID: D11
+Mg I & 3838.292 & 2.717 & $+0.485$ & 40.1 & 1.51 & e & PR17\\ % internal ID: D12
+Mg I & 5183.604 & 2.717 & $-0.168$ & 20.3 & 2.57 & f & PR17\\ % internal ID: D13
+V II & 3093.101 & 0.392 & $+0.572$ & 54.0 & 4.33 & g & W14*\\ % internal ID: D14
+V II & 3102.300 & 0.368 & $+0.452$ & 55.4 & 4.55 & g & W14*\\ % internal ID: D15
+V II & 3517.300 & 1.128 & $-0.240$ & 6.75 & 1.33 & h & W14v\\ % internal ID: D16
+\end{longtable}
+\endgroup

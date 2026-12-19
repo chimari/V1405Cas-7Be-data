@@ -4,10 +4,11 @@ Data and figure reproduction for *Excitation and ionization constraints on ⁷Be
 
 ## Current version: V64, 19 December 2026
 
-The latest manuscript has **26 figures and 23 tables**. The gallery now includes a [full-vector Figure1 reconstructed from frozen optical/Swift data](plotting_v64/figure1_vector_record/README.md); its former raster-resolution caveat is resolved, with unchanged photometric values. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
+The latest manuscript is the **44-page V64 draft with 26 figures and 24 tables**: [PDF](manuscript_v64_44p_20261219/V1405Cas_v64_final_readthrough_20261219.pdf), [complete source ZIP](manuscript_v64_44p_20261219/V1405Cas_v64_final_readthrough_source_20261219.zip), [browsable TeX and review record](manuscript_v64_44p_20261219/README.md). [LATEST_MANUSCRIPT.json](LATEST_MANUSCRIPT.json) records the current version and hashes. The earlier frozen scientific snapshot remains unchanged. The gallery now includes a [full-vector Figure1 reconstructed from frozen optical/Swift data](plotting_v64/figure1_vector_record/README.md); its former raster-resolution caveat is resolved, with unchanged photometric values. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
 
 | Purpose | Start here |
 |---|---|
+| Read or build the latest 44-page manuscript | [PDF,source and validation](manuscript_v64_44p_20261219/README.md) |
 | View the current 26 figures | [Figure gallery and numbered PDF links](figures_v64/README.md) |
 | Locate inputs and earlier renderers | [Figure/source index with PDF hashes](figures_v64/FIGURE_INDEX.csv) |
 | Redraw the current revised figures | [Directly browsable scripts, frozen inputs and instructions](plotting_v64/README.md) |
@@ -27,7 +28,7 @@ The snapshot includes canonical EW/CoG inputs, composition/UV and Fe-rate contro
 
 The four diagnostic renderers and the current full-vector Figure1 have been checked from frozen inputs. This publication update adds no Cloudy run, abundance fit or uncertainty simulation. The selected-output archive omits intermediate thickness-search trials and large radiation/line-blend dumps; Cloudy executables/runtime data are supplied externally. Some historical figures and the archived 512-draw uncertainty calculation use the baseline packages below. Figure numbers in those older records are historical.
 
-The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. A manuscript that cites the current complete additive snapshot should identify `e8b64345ba490f2ad40ab71f09c361665ed8febf`.
+The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. The current manuscript cites scientific commit `aea3e97e29159bc03bdf1bb162749a8c6fa40926`, which includes the additive snapshot and the reconstructed full-vector Figure1. The latest editorial manuscript is archived separately in [manuscript_v64_44p_20261219](manuscript_v64_44p_20261219/README.md).
 
 ## Single-EW reproduction update — 10 December 2026
 

@@ -1,0 +1,21 @@
+{
+  "pages": 45,
+  "figures": 26,
+  "tables": 23,
+  "abstract_words": 267,
+  "edited_sections": [
+    "8.5",
+    "9"
+  ],
+  "other_manuscript_text_identical": true,
+  "all_figure_and_table_files_identical": true,
+  "same_label_numbers": true,
+  "undefined_or_overfull": false,
+  "pages_with_new_text": [
+    32,
+    33
+  ],
+  "bibliography_unchanged": true,
+  "new_Cloudy_or_nuclear_network_calculations": false,
+  "synthesis_history_inferred": false
+}

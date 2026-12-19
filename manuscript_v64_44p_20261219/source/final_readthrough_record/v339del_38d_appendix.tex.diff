@@ -1,0 +1,19 @@
+--- before/v339del_38d_appendix.tex
++++ after/v339del_38d_appendix.tex
+@@ -1,14 +1,12 @@
+ \section{V339 Del at 38 days after optical maximum}
+ \label{app:v339del-38d}
+-Figure~\ref{fig:v339del-38d-integrated-cog} shows the Subaru/HDS spectrum of 2013 September 23 UT \citep{t15}, about 39.8 d after discovery. Ion-specific templates describe the integrated absorption in overlapping subcomponents. The 23-line CoG fit gives $T_{\rm ex}\simeq12{,}900$ K for trial $C_f=0.275$, motivated by the \beiso\ II floor. Ca II K gives a conditional ground-level column of $\log_{10}[N_g/({\rm cm^{-2}})]=12.93$. The \beiso\ II doublet has tied optical depths in the Cr II blend fit and constrains the absorption floor more closely than the \beiso\ II column. Doubling the \beiso\ II optical depths at fixed covering fraction and profile shapes increases the isolated EWs across the adopted velocity window by about 4 and 7 per cent for 3130 and 3131\,\AA, respectively. This weak response limits the abundance constraint at this epoch.
+-
+-Backgrounds and blends prevent reliable Fe I component columns for an Fe I/Fe II LTE/Saha density estimate. The CoG permits conditional Ti/Fe and Cr/Fe Saha trials, but saturated Be II gives no adopted elemental Be/Fe. This epoch remains separate from the $+47$ d absorber.
++Figure~\ref{fig:v339del-38d-integrated-cog} shows the 2013 September 23 HDS spectrum \citep{t15}, 39.8 d after discovery. Ion-specific templates describe overlapping subcomponents; the 23-line CoG gives $T_{\rm ex}\simeq12{,}900$ K at trial $C_f=0.275$, motivated by the Be II floor. Ca II K gives conditional $\log_{10}[N_g/({\rm cm^{-2}})]=12.93$. The tied Be II doublet in the Cr II blend constrains the floor more than the column: doubling Be optical depths at fixed covering/profile changes isolated 3130/3131 EWs by only 4/7 per cent. Backgrounds/blends prevent a reliable Fe I/Fe II Saha density. Ti/Cr Saha trials remain conditional; no elemental Be/Fe is adopted. This epoch remains separate from the $+47$ d absorber.
+ 
+ \begin{figure}[!htbp]
+ \centering
+ \includegraphics[width=\textwidth,height=.72\textheight,keepaspectratio]{fig/V339Del_38d_profiles_Be_CoG.pdf}
+ \par\raggedright
+-\caption{V339 Del at $+38$ d from optical maximum. (a) Heliocentric iron-group profiles with the EW window shaded ($-1010$ to $-940$ km s$^{-1}$). The $-1043$ km s$^{-1}$ component lies blueward of it. Dashed traces indicate background-sensitive lines or tentative identifications; gaps mark masks. (b) Joint fit of the \beiso\ II doublet and Cr II 3132, anchored to the plateau near 3121.5\,\AA\ (shading). The middle and lower panels show isolated model depths and flux residuals. (c) CoG for 23 iron-group lines. Open symbols show measured EWs and inner filled symbols show predictions at the same opacity. The Ca II squares are diagnostics on the scale set by K alone. The \beiso\ II diamonds show isolated model EWs from (b) integrated over the velocity window in (a). Arrows illustrate the weak EW response to larger Be opacity.
++\caption{V339 Del at $+38$ d from optical maximum. (a) Heliocentric profiles with the EW window shaded ($-1010$ to $-940$ km s$^{-1}$); the $-1043$ component lies blueward. Dashed traces are background-sensitive or tentative; gaps mark masks. (b) Tied Be II/Cr II blend fit anchored near 3121.5\,\AA\ (shading), with isolated model depths and flux residuals below. (c) The 23-line CoG: open symbols show measured EWs, inner filled symbols predictions at the same opacity. Ca II uses K alone for normalization. Be II diamonds are isolated-model EWs within the window in (a); arrows show their weak response to larger Be opacity.
+ \par Alt text: Iron-group profiles show several velocity subcomponents. The beryllium blend has a flat absorption floor, and large changes in beryllium opacity barely move its points along the saturated curve of growth.}
+ \label{fig:v339del-38d-integrated-cog}
+ \end{figure}
