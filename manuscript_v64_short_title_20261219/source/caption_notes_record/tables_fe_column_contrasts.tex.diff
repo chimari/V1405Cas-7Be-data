@@ -1,0 +1,10 @@
+--- before/tables/fe_column_contrasts.tex
++++ after/tables/fe_column_contrasts.tex
+@@ -20,6 +20,7 @@
+ \label{tab:fe-column-contrasts}
+ \usebox{\manuscripttable}
+ \begin{tabnote}
++\lefttablenote
+ $N$ is the total Fe II column of V1405 Cas in cm$^{-2}$.
+ The last two columns divide each comparison ratio by that of V1405 Cas.
+ In (b), the V339 Del and V5668 Sgr reference values are fixed at $2.33\times10^{-3}$ and $3.45\times10^{-3}$, respectively.

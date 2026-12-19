@@ -1,0 +1,22 @@
+[
+  {
+    "before": "with ground-level-to-total Be corrections of 1.00--1.48.",
+    "after": "with ground-level-to-total Be factors of 1.48 and 1.00, respectively.",
+    "reason": "Identify the two prescription-specific factors rather than imply an allowed range."
+  },
+  {
+    "before": "The comparison novae lack reliable Fe I density constraints, and their tested non-LTE slabs fail Fe II excitation; neither unique LTE abundances nor revised non-LTE abundances follow.",
+    "after": "The comparison novae lack reliable Fe I density constraints, and their tested non-LTE slabs fail Fe II excitation. The present diagnostics select no unique LTE abundance, and no revised non-LTE abundance is established.",
+    "reason": "Tie LTE non-uniqueness explicitly to the present diagnostics, as in Sec8 and the conclusion."
+  },
+  {
+    "before": "Appendix~\\ref{app:density-velocity} tests fixed-composition depth populations with a prescribed bulk-velocity distribution. A density peak improves absolute Fe I main-component profiles through the separate grid, continuum-window and 5--7 km s$^{-1}$ controls, while Fe II remains too weak. It offers a possible structural description, not a unique geometry or an identification of the same gas across epochs.",
+    "after": "The prescribed density and velocity structures in appendix~\\ref{app:density-velocity} improve absolute Fe I cores but retain Fe II deficits. These fixed-composition tests offer a possible structural description, without establishing a unique geometry or origin.",
+    "reason": "Keep the physical implication in Sec7; leave the control inventory and robustness details in Sec6 and the appendix."
+  },
+  {
+    "before": "; ground-level-to-total Be corrections span 1.00--1.48.",
+    "after": "; their ground-level-to-total Be factors are 1.48 and 1.00, respectively.",
+    "reason": "Match the abstract and the explicit two-prescription accounting in Sec5."
+  }
+]

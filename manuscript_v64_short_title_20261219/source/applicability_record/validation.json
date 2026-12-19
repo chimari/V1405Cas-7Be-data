@@ -1,0 +1,20 @@
+{
+  "pages_local": 44,
+  "figures": 26,
+  "tables": 24,
+  "abstract_words": 267,
+  "changed_file": "main.tex",
+  "new_scope_paragraph": "end ofSec7",
+  "conclusion": "scope and per-absorber ionization assessment; existing repetitive summaries condensed",
+  "line_width_alone_does_not_preclude_CoG": true,
+  "component_structure_covering_saturation_discussed": true,
+  "no_universal_Be_Ca_correction_claimed": true,
+  "global_ejecta_extrapolation_disclaimed": true,
+  "abstract_and_bibliography_unchanged": true,
+  "all_tables_figures_and_captions_unchanged": true,
+  "previous_caption_note_and_Data_Availability_fixes_preserved": true,
+  "labels_and_numbering_unchanged": true,
+  "undefined_refs_overfull_or_outside_page_text": false,
+  "Overleaf_server_compile_performed": false,
+  "new_model_calculation": false
+}

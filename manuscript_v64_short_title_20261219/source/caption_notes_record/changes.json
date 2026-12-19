@@ -1,0 +1,23 @@
+{
+  "files": [
+    "main.tex",
+    "tables/cog_baseline_compact.tex",
+    "tables/diagnostic_lines.tex",
+    "tables/model_constraint_status.tex",
+    "tables/comparison_ratios.tex",
+    "tables/comparison_saha_density_trials.tex",
+    "tables/be_mass_fraction_comparison.tex",
+    "tables/fe_column_contrasts.tex",
+    "appendix_absorption_evolution.tex",
+    "tables/excluded_lines.tex",
+    "tables/primary_lines.tex",
+    "appendix_density_velocity.tex"
+  ],
+  "counts": {
+    "tabnote_blocks": 12,
+    "parbox_notes_new_alignment": 2,
+    "longtable_postnotes": 2,
+    "longtable_footer": 1,
+    "figure_caption": 1
+  }
+}

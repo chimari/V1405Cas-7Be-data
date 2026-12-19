@@ -1,0 +1,32 @@
+[
+  {
+    "before": "high-to-low $n_l/g_l$ ratios 1.6--3.5 above local-$T_e$ Boltzmann values.",
+    "after": "high-to-low $n_l/g_l$ ratios 1.6--3.5 times the local-$T_e$ Boltzmann values.",
+    "reason": "State the multiplicative comparison explicitly; leave the model values unchanged."
+  },
+  {
+    "before": "Component inferences do not determine the mass-weighted ejecta composition.",
+    "after": "These component-specific inferences alone do not determine the mass-weighted ejecta composition.",
+    "reason": "Qualify the present component inferences; do not rule out ejecta averaging with additional mass/geometry constraints."
+  },
+  {
+    "before": "For V1405 Cas's $-793$ km s$^{-1}$ absorber",
+    "after": "For the $-793$ km s$^{-1}$ absorber of V1405 Cas",
+    "reason": "Use a direct designation in the opening conclusion."
+  },
+  {
+    "before": "Their factor-of-1.30 proximity partly reflects compensating Fe/ionization corrections,",
+    "after": "Their factor-of-1.30 difference partly reflects compensating Fe/ionization corrections,",
+    "reason": "Use a neutral difference rather than proximity."
+  },
+  {
+    "before": "Without reliable Fe I columns, the comparison novae have no unique LTE/Saha abundance;",
+    "after": "The present diagnostics, lacking reliable Fe I columns, select no unique LTE/Saha abundance for the comparison novae;",
+    "reason": "Tie the LTE non-uniqueness to the available diagnostics rather than absence of Fe I in general."
+  },
+  {
+    "before": "Extending this implementation to broad or overlapping absorbers requires component-dependent diagnostics and evaluation of their ionization corrections;",
+    "after": "For broad or overlapping profiles, population and covering variations must be tested and ionization corrections assessed for each absorber;",
+    "reason": "Keep the conclusion consistent with Sec7: breadth alone need not imply a multi-component absorber."
+  }
+]

@@ -1,0 +1,10 @@
+--- before/tables/comparison_ratios.tex
++++ after/tables/comparison_ratios.tex
+@@ -18,6 +18,7 @@
+ \label{tab:comparison-ratios}
+ \usebox{\manuscripttable}
+ \begin{tabnote}
++\lefttablenote
+ Velocities are heliocentric. The CoG values use the indicated reference covering fractions and the tied $^{7}$Be II doublet fit. The optically thin comparison uses the rest-frame EWs of the isolated $^{7}$Be II 3131 profile and Ca II K. No ionization or decay corrections enter these ratios. The values depend on the adopted profile and background, particularly for saturated lines.
+ \end{tabnote}
+ \end{table}

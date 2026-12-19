@@ -1,0 +1,14 @@
+{
+  "pages": 44,
+  "changed_source_files": [
+    "main.tex"
+  ],
+  "abstract_unchanged": true,
+  "bibliography_unchanged": true,
+  "label_numbers_unchanged": true,
+  "figures_tables_unchanged": true,
+  "compile_passes": 3,
+  "undefined_overfull_rerun_warnings": false,
+  "scientific_numbers_unchanged": true,
+  "boltzmann_factor_source": "analysis_HeCNO_UV/completed_20261212/README_JA.md:14; tables/local_Boltzmann_tests.csv (1.61–3.52 times)"
+}

@@ -1,0 +1,18 @@
+{
+  "pages": 45,
+  "figures": 26,
+  "tables": 23,
+  "abstract_pdf_words": 267,
+  "same_label_numbers": true,
+  "all_26_figure_pdfs_byte_identical": true,
+  "all_table_data_unchanged": true,
+  "all_equations_unchanged": true,
+  "sections1_to4_6_7_and_appendices_unchanged": true,
+  "reference_list_unchanged": true,
+  "comparison_figures_preserved": true,
+  "alt_texts": 26,
+  "unresolved_or_overfull": false,
+  "raster_images": 0,
+  "new_Cloudy_runs_or_fits": false,
+  "public_data_commit": "aea3e97e29159bc03bdf1bb162749a8c6fa40926"
+}

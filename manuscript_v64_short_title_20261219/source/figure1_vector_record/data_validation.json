@@ -1,0 +1,33 @@
+{
+  "input_rows": 19703,
+  "selected_rows": 19703,
+  "daily_V_days": 782,
+  "close_optical_rows": 255,
+  "unclassified_transformed_rows_omitted_as_in_original": 1,
+  "swift_rows": 2,
+  "discovery_JD": 2459291.9236,
+  "hds_begin_phase_days": 100.14028888894245,
+  "hds_end_phase_days": 100.18126111105084,
+  "daily_V_aggregation": "median per observer per day, then median across observers",
+  "per_band_transformed_counts": {
+    "('Cousins I', False)": 30,
+    "('Cousins I', True)": 36,
+    "('Cousins R', False)": 8,
+    "('Johnson B', False)": 23,
+    "('Johnson B', True)": 38,
+    "('Johnson V', False)": 72,
+    "('Johnson V', True)": 48
+  },
+  "rasterized": false,
+  "pdf_fonttype": 42,
+  "pdf_size_points": [
+    298.79998779296875,
+    369.8399963378906
+  ],
+  "new_fit_or_measurement": false,
+  "input_sha256": {
+    "photometry.csv": "9fe88b064cce1a6bcc408ae5b242d48bce105a639b38eef019ca9e34880a8589",
+    "swift_uvw1.csv": "43a1ba548c7c14e8d64cf39468e456297a0f7b24f70660c55312fda98f84d8bb",
+    "hds_epochs.csv": "f9ec64a6000c6d23c0467fa23c1e217373a694c9ce909c94c0ece692ecac100e"
+  }
+}

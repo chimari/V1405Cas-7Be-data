@@ -1,0 +1,11 @@
+--- before/appendix_density_velocity.tex
++++ after/appendix_density_velocity.tex
+@@ -52,7 +52,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
+-\raggedright
++\lefttablenote
+ All four columns use the same local width and depth--velocity prescription. The paired changes are described in subsection~\ref{app:density-pairing}. The uniform control is the completed fine-grid 6 km s$^{-1}$ calculation, distinct from the abundance-adjusted UV025 B1 model with 10.3894 km s$^{-1}$ in table~\ref{tab:cloudy-grid}. Ratios and rms statistics use the three Fe I lines specified in the text. Conditional Be/Fe is relative to the uniform 6 km s$^{-1}$ control, holding the measured Be II ground-level column fixed; it is not a total abundance uncertainty.
+ \end{tabnote}
+ \end{table}

@@ -1,0 +1,87 @@
+[
+  {
+    "before": "Here we evaluate abundance conversions within the prescribed slabs using the observed lower-level and Fe/Balmer constraints. No abundance-converged model is demonstrated to reproduce the continuum, detailed profiles and sampled populations jointly.",
+    "after": "Here we evaluate conditional abundance conversions within the prescribed slabs using the lower-level and Fe/Balmer constraints (table~\\ref{tab:inference-scope}).",
+    "reason": "Replace repeated general non-adequacy statement by a pointer to the inference-scope table; retain all concrete population and profile checks."
+  },
+  {
+    "before": "\\FloatBarrier\n\\subsection{Model-dependent Be/Ca and daughter-lithium estimates}",
+    "after": "\\subsection{Model-dependent Be/Ca and daughter-lithium estimates}",
+    "reason": "Allow subsection5.3 to continue after5.2 instead of flushing figure12 and leaving the rest of p16 blank."
+  },
+  {
+    "before": "These are not model-selection statistics or evidence of thermal LTE. Both retain profile, background and covering uncertainties, so neither determines unique electron conditions or demonstrably more reliable elemental abundances.",
+    "after": "These rms values benchmark EW agreement; they do not select an ionization prescription or determine unique electron conditions. Profile, background and covering uncertainties affect both conversions.",
+    "reason": "Separate empirical EW performance from ionization inference without asserting equal reliability of the two prescriptions."
+  },
+  {
+    "before": "The two observing-epoch \\beiso/Fe estimates differ by only 1.30, partly through compensation between Fe normalization and ionization correction (subsection~\\ref{sec:abundance-pattern}). This correlated agreement does not constrain the total Fe column:",
+    "after": "The proximity of the observing-epoch \\beiso/Fe estimates partly reflects compensating Fe normalization and ionization corrections (subsection~\\ref{sec:abundance-pattern}). The total Fe column remains open:",
+    "reason": "Keep the interpretive link while leaving the numerical compensation accounting inSec5.2; remove only1.30 rhetoric."
+  },
+  {
+    "before": "For a direct view, the reference slab gives $V\\simeq3.5$ and $\\mathrm{UVW1}\\simeq3.9$ Vega mag",
+    "after": "Directly viewing the adopted reference source would give $V\\simeq3.5$ and $\\mathrm{UVW1}\\simeq3.9$ Vega mag",
+    "reason": "Identify the continuum prediction with the adopted source rather than the foreground slab."
+  },
+  {
+    "before": "UV025 B1 passes the integrated Fe/Balmer criteria but overpredicts the directly viewed optical continuum; the optically normalized constant-density compact trials retain Fe I core deficits.",
+    "after": "UV025 B1 passes the integrated Fe/Balmer criteria but requires the high source luminosity discussed in subsection~\\ref{sec:beca-context} and overpredicts the directly viewed optical continuum; the optically normalized constant-density compact trials retain Fe I core deficits.",
+    "reason": "Connect the Conclusion to the new energetics check, without repeating its numbers or introducing a luminosity measurement."
+  },
+  {
+    "before": "Figure~\\ref{ab} distinguishes column diagnostics (a), excitation-dependent total-ion ratios (b), Saha benchmarks (c), and conditional reference-slab abundances (d). The reference fit uses EW-inverted lower-level columns without CoG total-ion extrapolation (subsection~\\ref{sec:level-matching}), retaining the prescribed Fe normalization. The caption specifies the differences between series.",
+    "after": "Figure~\\ref{ab} compares column diagnostics, Saha benchmarks and reference-slab abundances. The latter use EW-inverted lower-level columns without CoG total-ion extrapolation, retaining the prescribed Fe normalization (subsection~\\ref{sec:level-matching}); the caption defines each series.",
+    "reason": "Avoid repeating the panel-by-panel caption in the main text."
+  },
+  {
+    "before": "The integrated ionic patterns in (b) have broadly similar trends, with offsets from excitation extrapolation, Fe normalization and the Na I target choice. Each evaluates equation~\\ref{eq:ionic-proxy} with its own total Fe II column; the Cloudy points are predictions, not additional fit targets. In the reference slab, Na I, Mg I and Ca II are minority stages with strongly depth-dependent fractions, making their elemental conversions sensitive to ionization balance. The thin endpoint curves use first/last-zone printed fractions at fixed abundances, including Mg I, and have correspondingly limited precision. They illustrate depth dependence rather than uncertainty bounds: before taking logarithms, the integrated ratio is a Fe II-column-weighted mean of local $n({\\rm X}^i)/n({\\rm Fe\\,II})$, not necessarily bracketed by the two endpoints.",
+    "after": "The broadly similar ionic trends in (b) retain offsets from excitation extrapolation, Fe normalization and the Na I target choice; Cloudy ionic columns are predictions rather than fit targets. Na I, Mg I and Ca II are minority stages with depth-dependent fractions, making their elemental conversions sensitive to ionization balance. The endpoint curves illustrate this depth dependence, not uncertainty bounds: before taking logarithms, an integrated ratio is a Fe II-column-weighted mean of local $n({\\rm X}^i)/n({\\rm Fe\\,II})$ and need not lie between the endpoints.",
+    "reason": "Leave endpoint extraction and series normalizations in the unchanged caption; preserve the weighted-mean qualification."
+  },
+  {
+    "before": "The two Saha series in panel (c) illustrate sensitivity to these electron-condition prescriptions rather than bounds on their allowed values; Na and Mg differ markedly. CoG-based Saha gives $[\\mathrm{Ca/Fe}]=-1.38$ and $[\\mathrm{Ti/Fe}]=+0.44$; panel (d) gives $+0.33$ and $-0.84$. The change to (d) includes both ion fractions and non-LTE excitation; table~\\ref{tab:model-constraint-status} summarizes the slab checks and limitations.",
+    "after": "Na and Mg differ markedly between the two Saha prescriptions in (c). CoG-based Saha gives $[\\mathrm{Ca/Fe}]=-1.38$ and $[\\mathrm{Ti/Fe}]=+0.44$; panel (d) gives $+0.33$ and $-0.84$. The change to (d) includes both ion fractions and non-LTE excitation (table~\\ref{tab:model-constraint-status}).",
+    "reason": "Remove a repeated sensitivity-not-bounds warning; retain the preceding mixed-prescription qualification."
+  },
+  {
+    "before": "Only UV025 B1 has documented full eight-element mean-offset convergence. These trials demonstrate possible large Ca-based corrections, chiefly from trace Ca II, but their extrema are not confidence limits or bounds excluding smaller corrections.",
+    "after": "These trials demonstrate possible large Ca-based corrections, chiefly from trace Ca II; their extrema neither give confidence limits nor exclude smaller corrections.",
+    "reason": "Full eight-element convergence is already specified inSec5 and the constraint-status table; retain the physical limitation."
+  },
+  {
+    "before": "Ca II is a trace ion whereas Be II dominates in UV025 B1 (subsection~\\ref{sec:ground-correction}). Matching Ca II by adjusting Ca/H does not test its predicted ion fraction: Ca III is unmeasured and the Ca I limit gives little leverage (subsection~\\ref{sec:absorber-origin}). The Fe/Balmer diagnostics constrain the correction only through the adopted slab.",
+    "after": "In UV025 B1, trace Ca II contrasts with dominant Be II (subsection~\\ref{sec:ground-correction}). Adjusting Ca/H to match Ca II leaves its ion fraction untested: Ca III is unmeasured and Ca I gives little leverage (subsection~\\ref{sec:absorber-origin}).",
+    "reason": "Remove repeated general slab-dependence warning while retaining the independent-diagnostic limitation."
+  },
+  {
+    "before": "For the adopted $T_{\\rm src}=10^{4.15}$ K parent blackbody, the reference $Q({\\rm H})$ corresponds to an isotropic bolometric luminosity $L_{\\rm BB}\\simeq3.6\\times10^{39}$ erg s$^{-1}$ ($9.5\\times10^5\\,L_\\odot$), compared with $1.1\\times10^{38}$ erg s$^{-1}$ for the optical normalization. These are parent-blackbody conversions, before the prescribed sub-Lyman attenuation, rather than measured bolometric luminosities. The electron-scattering scale $L_{\\rm Edd}=4\\pi GM_{\\rm WD}c/\\kappa_{\\rm e}$ is $1.47\\times10^{38}(M_{\\rm WD}/M_\\odot)$ erg s$^{-1}$ for fully ionized H-rich material with $\\kappa_{\\rm e}=0.34$ cm$^2$ g$^{-1}$. Thus $L_{\\rm BB}/L_{\\rm Edd}\\simeq25(M_\\odot/M_{\\rm WD})$, versus $0.74(M_\\odot/M_{\\rm WD})$ for optical normalization; the mass is a scaling parameter, not inferred here. Together with the optical excess below, this energetic requirement limits UV025 B1 to a high-flux diagnostic reference, rather than an established physical source model.",
+    "after": "At $T_{\\rm src}=10^{4.15}$ K, isotropic parent-blackbody conversions give $L_{\\rm BB}\\simeq3.6\\times10^{39}$ erg s$^{-1}$ ($9.5\\times10^5\\,L_\\odot$) for the reference $Q({\\rm H})$, versus $1.1\\times10^{38}$ erg s$^{-1}$ for optical normalization. These precede the sub-Lyman attenuation and are not measured luminosities. For fully ionized H-rich material with $\\kappa_{\\rm e}=0.34$ cm$^2$ g$^{-1}$, the electron-scattering scale is $L_{\\rm Edd}=4\\pi GM_{\\rm WD}c/\\kappa_{\\rm e}=1.47\\times10^{38}(M_{\\rm WD}/M_\\odot)$ erg s$^{-1}$. The corresponding $L_{\\rm BB}/L_{\\rm Edd}$ ratios are $25(M_\\odot/M_{\\rm WD})$ and $0.74(M_\\odot/M_{\\rm WD})$; mass is a scaling parameter, not inferred here. Together with the optical excess below, this requirement motivates using UV025 B1 as a high-flux diagnostic reference rather than an established physical source model.",
+    "reason": "Shorten energetics prose while preserving all luminosities, ratios, opacity and geometric assumptions; avoid implying an absolute Eddington exclusion."
+  },
+  {
+    "before": "The reference-luminosity, optically normalized compact and hydrogen-stopped iron-rich trials give different conditional Be/Ca values (table~\\ref{tab:empirical-be}). Their distinct absorption, continuum and abundance-convergence checks are summarized in table~\\ref{tab:model-constraint-status}; selection and adjustments are detailed in subsection~\\ref{sec:atomic-photoionization}. Simultaneous optical-normalization, shielding, covering and blue-wing changes remain untested.",
+    "after": "Table~\\ref{tab:model-constraint-status} separates the absorption, continuum and abundance-convergence checks for the trials in table~\\ref{tab:empirical-be}; subsection~\\ref{sec:atomic-photoionization} details their selection. Simultaneous optical-normalization, shielding, covering and blue-wing changes remain untested.",
+    "reason": "Avoid repeating model-family names and adjustments already documented in the adjacent table."
+  },
+  {
+    "before": "The Ni/Mn contrast is positive in all four tested prescriptions: $+0.80$ dex for CoG ionic columns, $+0.34$ for CoG-based Saha, $+0.20$ for Saha at Cloudy's mean conditions and $+1.60$ for non-LTE UV025 B1 (figure~\\ref{ab}b--d). These correlated estimates share spectra, $gf$ values and extraction assumptions; conditional noise bars do not establish the significance of an elemental excess. The 35 Ti II, 36 Cr II, four Mn II and five Ni II lines sample 24, 19, four and three levels (table~\\ref{tab:level-residuals}). In UV025 B1, Mn II and Ni II fractions exceed 99 per cent, contributing less than 0.01 dex to their contrast, but their excitation sampling is sparse. The Cr abundance is set by zero mean log-column residual; its 0.312 dex excitation-dependent dispersion limits interpretation of $[\\mathrm{Cr/Fe}]=+0.26$ as an enhancement.",
+    "after": "The Ni/Mn contrast is positive in all four tested prescriptions: $+0.80$ dex for CoG ionic columns, $+0.34$ for CoG-based Saha, $+0.20$ for Saha at Cloudy's mean conditions and $+1.60$ for non-LTE UV025 B1 (figure~\\ref{ab}b--d). These correlated estimates share spectra, $gf$ values and extraction assumptions; conditional noise bars do not establish the significance of an elemental excess. In UV025 B1, Mn II and Ni II fractions exceed 99 per cent, contributing less than 0.01 dex to their contrast, but only four and three levels are sampled (table~\\ref{tab:level-residuals}). The Cr excitation mismatch is discussed in subsection~\\ref{sec:abundance-pattern}.",
+    "reason": "Keep Ni/Mn interpretive information; referenceSec5 for the already-tabulated Ti/Cr level counts and Cr residual."
+  },
+  {
+    "before": "The non-LTE experiments test how the observed columns can translate into elemental abundances. No abundance-converged model",
+    "after": "No abundance-converged model",
+    "reason": "Remove a generic conclusion opening already supplied by the overview table andSec5; retain the joint-fit limitation."
+  },
+  {
+    "before": "The fixed-input He/CNO and smooth-UV trials show a small Be/Fe response at fixed Fe II normalization, without bounding total-column or untested-illumination uncertainty. Strongly structured UV fields remain untested, and quoted mass fractions retain a fixed mass per H nucleus despite He-composition freedom (subsection~\\ref{sec:comparison-revised-abundances}). Component measurements also leave solid-angle coverage and mass-weighted ejecta composition unknown, so the numerical yield scalings do not establish total lithium yields (subsection~\\ref{sec:comparison-li-yields}).",
+    "after": "Small Be/Fe responses to He/CNO and smooth-UV changes assume fixed Fe II normalization; total-column and structured-UV uncertainty remain open. Mass fractions also assume a fixed mass per H nucleus (subsection~\\ref{sec:comparison-revised-abundances}). Unknown solid-angle coverage and ejecta-average composition leave total lithium yields undetermined (subsection~\\ref{sec:comparison-li-yields}).",
+    "reason": "Condense overlapping uncertainty statements while retaining fixed-normalization and fixed-mass assumptions and the unknown global yield."
+  },
+  {
+    "before": "The iron-group pattern and geometry leave the absorber's origin, mixing fraction and white-dwarf composition open.",
+    "after": "The absorber's origin, mixing fraction and white-dwarf composition remain open.",
+    "reason": "Shorten the concluding limitation already explained inSec7."
+  }
+]

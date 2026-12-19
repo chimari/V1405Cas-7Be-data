@@ -1,0 +1,11 @@
+--- before/tables/model_constraint_status.tex
++++ after/tables/model_constraint_status.tex
+@@ -18,7 +18,7 @@
+ \hline
+ \end{tabular}
+ \par\smallskip
+-\parbox{.98\textwidth}{\footnotesize
++\parbox{.98\textwidth}{\footnotesize\raggedright
+ Fe I and Fe II give rms log-EW residuals; H gives the signed model-minus-observed log-column residual, all in dex. ``Pass'' or ``Fail'' replaces an unlisted numerical residual when the status is reported. Ellipses mean that no separate numerical result is tabulated, not that a test passed. $\ast$ marks passage of the two Fe thresholds (0.20 dex) and the adopted Balmer threshold (0.10 dex) only. The separate Fe I core column gives the mean model-minus-observed log-EW residual over $-810$ to $-780$ km s$^{-1}$ using the core-profile control; no formal core pass/fail threshold is assigned.\\
+ Source $V$ assumes a directly viewed continuum with $E(B{-}V)=0.53$ and $R_V=3.1$. ``Ref. norm.'' retains the UV025 reference-slab optical source shape and normalization at the same radius; it is not a new photometric fit. Values marked ``set'' are imposed by optical normalization, not independent validation. The UV025 optical-normalization control retains the reference-slab radius; the compact prescriptions use the smaller radius of subsection~\ref{sec:empirical-abundances}. UVW1 is only a qualitative check because its measurements are later and brighter than the calibration limit.\\
+ The abundance column records the operation actually performed. Only the UV025 reference slab documents the full eight-element mean-offset abundance convergence of subsection~\ref{sec:level-matching}. Here $n_{\rm H}$ is in cm$^{-3}$ and $N_{\rm H}$ in cm$^{-2}$. The compact 10.82 trial retains the Ca abundance adjusted at 10.74; its Ca and Mg target offsets are $+0.053$ and $+0.164$ dex. The H-stopped row has $[\mathrm{Fe/H}]=+0.30$, $\log N_{\rm H}=22.20$, and Be and Ca offsets of $+0.064$ and $+0.011$ dex. The observed targets adopt background B1 and $C_f=0.80$. Be/Ca uses each slab's $K_g$ at the common observed ground-level targets (ratio 0.591, rounded), not its unmatched own columns. Thus the stars do not identify equally validated eight-element solutions or a confidence set.}

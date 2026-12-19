@@ -1,0 +1,10 @@
+--- before/tables/excluded_lines.tex
++++ after/tables/excluded_lines.tex
+@@ -77,6 +77,6 @@
+ Fe II & 6516.077 & B & Absorption-feature blend.\\ % internal ID: L186
+ \end{longtable}
+ \par\smallskip
+-\footnotesize This table contains documented absorption features or blend regions omitted from quantitative analysis, including tentative transition assignments. It does not assert that every listed transition is independently detected. Non-detections and low-S/N records without a documented positive detection are retained only in the internal ledger. No blank EW is interpreted as zero or as an upper limit. B: absorption blend; b?: possible blend; C: uncertain background; CW: contaminated background window; UP: unresolved pair; S: inadequate measurement precision; M: profile/background mismatch; E?: possible emission contribution; R?: unexplained red extension; I? or V?: uncertain assignment or velocity. Candidate contaminants are not confirmed detections or measured contributions. The three unresolved pairs appear as their constituent transitions. No line is rejected merely because it lies off the fitted CoG.
++\footnotesize\raggedright This table contains documented absorption features or blend regions omitted from quantitative analysis, including tentative transition assignments. It does not assert that every listed transition is independently detected. Non-detections and low-S/N records without a documented positive detection are retained only in the internal ledger. No blank EW is interpreted as zero or as an upper limit. B: absorption blend; b?: possible blend; C: uncertain background; CW: contaminated background window; UP: unresolved pair; S: inadequate measurement precision; M: profile/background mismatch; E?: possible emission contribution; R?: unexplained red extension; I? or V?: uncertain assignment or velocity. Candidate contaminants are not confirmed detections or measured contributions. The three unresolved pairs appear as their constituent transitions. No line is rejected merely because it lies off the fitted CoG.
+ 
+ \endgroup

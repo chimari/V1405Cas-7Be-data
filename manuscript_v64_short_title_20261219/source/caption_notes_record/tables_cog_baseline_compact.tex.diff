@@ -1,0 +1,10 @@
+--- before/tables/cog_baseline_compact.tex
++++ after/tables/cog_baseline_compact.tex
+@@ -14,6 +14,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
++\lefttablenote
+ The common fitted excitation temperature is $T_{\rm ex}=12146$ K.
+ Columns sum the ionic levels using the adopted Boltzmann prescription.
+ The tabulated digits identify the numerical reference, not the physical accuracy;

@@ -1,0 +1,19 @@
+{
+  "temperature_K": 14125.375446227554,
+  "H_threshold_eV": 13.5984,
+  "Q_per_L_photons_per_erg": 165679311.8716782,
+  "electron_opacity_cm2_g": 0.34,
+  "L_Edd_1_Msun_erg_s": 1.4705385593922858e+38,
+  "reference": {
+    "Q_H_s-1": 6e+47,
+    "L_parent_BB_erg_s": 3.621453959590993e+39,
+    "L_parent_BB_Lsun": 946043.3541251287,
+    "L_over_L_Edd_1_Msun": 24.626718806255536
+  },
+  "optical_normalization": {
+    "Q_H_s-1": 1.8e+46,
+    "L_parent_BB_erg_s": 1.0864361878772977e+38,
+    "L_parent_BB_Lsun": 28381.300623753858,
+    "L_over_L_Edd_1_Msun": 0.738801564187666
+  }
+}

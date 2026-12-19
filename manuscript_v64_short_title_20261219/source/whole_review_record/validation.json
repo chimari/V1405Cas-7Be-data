@@ -1,0 +1,15 @@
+{
+  "pages": 44,
+  "changed_source_files": [
+    "main.tex"
+  ],
+  "wording_edits": 4,
+  "bibliography_unchanged": true,
+  "label_numbers_unchanged": true,
+  "figures_tables_unchanged": true,
+  "compile_passes": 3,
+  "undefined_overfull_rerun_warnings": false,
+  "scientific_values_unchanged": true,
+  "source_baseline_matches_attached_pdf_text": true,
+  "abstract_rough_word_count": 271
+}

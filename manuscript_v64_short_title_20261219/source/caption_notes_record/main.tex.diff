@@ -1,0 +1,75 @@
+--- before/main.tex
++++ after/main.tex
+@@ -32,6 +32,14 @@
+   \tableleftskip=\dimexpr(\linewidth-#1)/2\relax
+   \tablerightskip=\the\tableleftskip\space plus 1fil\relax
+ }
++% Keep PASJ table-note margins while preventing inherited centring/word stretching.
++\newcommand{\lefttablenote}{%
++  \raggedright
++  \leftskip=\tableleftskip
++  \rightskip=\tablerightskip
++  \advance\rightskip by 0pt plus 1fil
++  \parfillskip=0pt plus 1fil
++}
+ \begin{document}
+ \title{Excitation and ionization constraints on \textsuperscript{7}Be abundances in classical \mbox{novae:} New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae}
+ \author{Akito \textsc{Tajitsu}\altaffilmark{1}, Akira \textsc{Arai}\altaffilmark{2}, Kenta \textsc{Taguchi}\altaffilmark{3}, Hideyo \textsc{Kawakita}\altaffilmark{4}, Yoshiharu \textsc{Shinnaka}\altaffilmark{4}, and Wako \textsc{Aoki}\altaffilmark{5}}
+@@ -90,7 +98,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
+-\raggedright
++\lefttablenote
+ $\Delta t$ is measured from discovery on 2021 March 18.4236 UT using the representative MJD retained in each reduced header. The two June rows use their setting-specific MJDs. June supplies the abundance analysis; the other epochs are used for the descriptive comparison in appendix~\ref{app:absorption-evolution}. The June exposures are $7\times300$ s (Ub) and $2\times60$ s (Yb). For the auxiliary spectra, $t_{\rm exp}$ is the \texttt{EXPTIME} value recorded in the supplied merged product; individual exposure sequences are not reconstructed from those headers.
+ 
+ Ranges are approximate nonzero extents of the merged spectra and contain internal gaps and masks. The main CCD gaps are 5339--5448\,\AA\ (April Yd), 3750--3792\,\AA\ (June Ub), 5436--5519\,\AA\ (June Yb), 4827--4918\,\AA\ (August I2b) and 5431--5515\,\AA\ (November Yb). Output sampling intervals are 0.02370, 0.01784, 0.02420, 0.01038 and 0.04836\,\AA, respectively.
+@@ -112,6 +120,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
++\lefttablenote
+ $\sigma_\lambda$ is the internal rms wavelength-fit residual. For $n$ isolated lamp lines, $R_{50}$ is the median resolving power and $R_{16}$--$R_{84}$ describes the line-to-line spread.
+ \end{tabnote}
+ \end{table}
+@@ -468,6 +477,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
++\lefttablenote
+ $s_{\rm lev}$ is the sample dispersion over distinct lower levels (equation~\ref{eq:level-scatter}). Each ion meets the mean-residual convergence criterion $|\overline r|\leq0.001$ dex. The dispersion and maximum residual describe the remaining level-population mismatch.
+ \end{tabnote}
+ \end{table}
+@@ -563,7 +573,7 @@
+ \label{tab:empirical-be}
+ \usebox{\manuscripttable}
+ \par\smallskip
+-\parbox{\wd\manuscripttable}{\footnotesize
++\parbox{\wd\manuscripttable}{\footnotesize\raggedright
+ (a) The noise percentiles use the adopted background B1 and covering, and the elemental intervals propagate measurement noise through the local Cloudy response. The compact trials apply their own $K_g$ to the reference ground-level column ratio. The compact slabs share the optical flux normalization, Fe/H and the Fe II stopping column. Daughter Li uses the discovery-epoch Be inventory (100 d of decay with a 53.22 d half-life, followed by complete conversion to Li).
+ (b) Be/Ca is at the observing epoch. Ranges give the extrema of the stated trials. The first two rows vary the fitted ionic columns (subsections~\ref{sec:blue-opacity} and \ref{sec:background-systematics}). The first row includes the B0 blue-wing taper, which increases the blend residual. The covering reruns use the refitted ionic targets (table~\ref{tab:covering-cloudy}). The blend reruns use the endpoint ratios 0.440 and 0.638 from the combined profile and background tests (subsection~\ref{sec:blue-opacity}). The four fixed-Fe II slabs pass the Fe EW criteria and the adopted Balmer criterion. For these slabs and the Ca-adjusted $[\mathrm{Fe/H}]=+0.30$ trial at $\log_{10}(N_{\rm H}/{\rm cm}^{-2})=22.20$, we apply the model ion and level fractions to the reference observed columns (subsection~\ref{sec:atomic-photoionization}). Ellipses indicate quantities without a separate interval in a trial set.}
+ \end{table*}
+@@ -632,6 +642,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
++\lefttablenote
+ Be ratios are at the observing epoch. The daughter ratio assumes complete decay of the discovery-epoch \beiso\ inventory. The last row gives the extrema of the four listed reruns at fixed slab prescription, opacity template and Fe II stopping column.
+ \end{tabnote}
+ \end{table}
+@@ -684,6 +695,7 @@
+ \hline
+ \end{tabular}
+ \begin{tabnote}
++\lefttablenote
+ Fe columns give rms log-EW residuals and H gives the signed log-column residual for the adopted H15/H16 fit, all in dex. $^{\dagger}$ marks trials with Fe I and Fe II rms $\leq0.20$ dex and absolute Balmer residual $\leq0.10$ dex. This marker tests neither continuum consistency nor convergence of all elemental abundances. The last column gives observing-epoch Be/Ca from the target ground-level ionic ratio multiplied by $K_g$ from each listed slab (equation~\ref{eq:ground-correction}). The target ratio is 0.591 for the common reference columns. The profile trials use their own target ratios from the Be blend and Ca II H/K fits. The Fe-rich rows give the Be- and Ca-adjusted unfiltered models with $\Delta\log({\rm Fe/H})=+0.30$, $\Delta\log r=-0.15$ and $\Delta\log n_{\rm H}=0$ or $+0.20$. After adjustment, the absolute Be II column residuals are below $4\times10^{-6}$ dex and the Ca II residuals are $+0.0100$ and $+0.0098$ dex, respectively. $^{\ddagger}$ identifies selected rows from the new 14-case grid. Its reproduced reference agrees with the archived columns used in the correction to within 0.001 dex and gives target-normalized Be/Ca of $7.37\times10^{-5}$; the adopted reference value $7.35\times10^{-5}$ above is retained. Unless indicated, the He/H and common CNO multipliers are unity and $\tau_{\rm UV}=0.25$ in these new rows; other inputs are fixed as specified in the text.
+ \end{tabnote}
+ \end{table}
+@@ -999,6 +1011,7 @@
+ \label{tab:ca-fe-normalizations}
+ \usebox{\manuscripttable}
+ \begin{tabnote}
++\lefttablenote
+ Thin EW/Cloudy gives the mass-fraction ratios in table~\ref{tab:be-mass-comparison}; the constituent factors are rounded. The $^{7}{\rm Be/Ca}$ values are at the observing epochs. The slab and effective Ca/Fe ratios both use $A(\mathrm{Ca})_\odot=6.30$ and $A(\mathrm{Fe})_\odot=7.46$ \citep{asplund21}. The entries use UV025 B1, the 1.54 kpc V5668 Sgr model, the $\log n_{\rm H}=10.25$ V2944 Oph baseline, and the V339 Del $+47$ d STIS-shaped reference. For V2944 Oph, the slab [Ca/Fe] is an input to the trial, and Be/Ca and the effective [Ca/Fe] remain undetermined. See table~\ref{tab:comparison-model-checks} for the comparison model diagnostics.
+ \end{tabnote}
+ \end{table*}

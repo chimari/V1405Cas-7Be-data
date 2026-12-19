@@ -1,0 +1,24 @@
+\section{The UV-attenuated incident spectrum}
+\label{app:uv025}
+UV025 denotes a plateau attenuation optical depth of 0.25. This input in subsection~\ref{sec:cloudy-grid} multiplies a parent blackbody at $T_{\rm src}=10^{4.15}$ K by $\exp[-0.25w(E)]$, where $E=h\nu$ is in eV. For $x_a=(E-a)/(0.1\,{\rm eV})$, the prescribed window is
+\begin{equation}
+w(E)=\begin{cases}
+0, & E\leq10.0\ \text{or}\ E\geq13.59,\\
+[1-\cos(\pi x_{10.0})]/2, & 10.0<E<10.1,\\
+1, & 10.1\leq E\leq13.49,\\
+[1+\cos(\pi x_{13.49})]/2, & 13.49<E<13.59.
+\end{cases}
+\label{eq:uv025-window}
+\end{equation}
+The plateau transmission is $e^{-0.25}=0.779$, a 22.1 per cent flux reduction. The filter preserves the parent hydrogen-ionizing photon flux and does not renormalize the bolometric flux. It is an imposed incident-spectrum prescription, not a reconstructed source or shielding spectrum.
+
+The 10.0--13.59 eV band spans approximately 1240--912\,\AA. Ly$\alpha$ at 1215.67\,\AA\ (10.20 eV) cannot photoionize ground-state Ca II at its 11.87 eV threshold; Ly$\beta$ and several higher Lyman lines fall within the Ca-ionizing part of the band. The flat plateau and smooth edges are prescribed rather than derived from Lyman-line profiles; UV025 is not identified with Ly$\alpha$ absorption. A physical shielding model would need to calculate line scattering/re-emission and H I continuum absorption above 13.598 eV to determine the transmitted ionizing flux, which is held unchanged in UV025. UV025 modifies the radiation incident on the absorber, separately from Cloudy's internal Ly$\alpha$ transfer. No additional shielding layer is modeled; the possible physical origins are discussed in subsection~\ref{sec:beca-context}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig/UV025_incident_spectrum.pdf}
+\par\raggedright
+\caption{(a) Parent blackbody (dashed gray) and UV025 incident spectrum (blue). (b) Transmission relative to the parent. The spectra share the parent normalization at 10 eV; dots mark the tabulated input grid. Shading identifies the attenuated band. Ground-state ionization thresholds are marked for Ca II, H I and Be II (approximately 11.872, 13.598 and 18.211 eV; \citet{nist10}). The Ca II threshold lies inside the band, whereas the hydrogen-ionizing continuum and the input flux at the Be II threshold are unchanged. These curves specify the incident radiation, not Cloudy's predicted emergent continuum.
+\par Alt text: The blackbody and filtered spectrum differ only in a narrow ultraviolet band. The right panel shows a transmission plateau of 0.779; the calcium threshold lies within the band and the hydrogen and beryllium thresholds outside it.}
+\label{fig:uv025-spectrum}
+\end{figure}

@@ -1,0 +1,352 @@
+[
+  {
+    "page": 3,
+    "kind": "Table",
+    "number": 1,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 3,
+    "kind": "Table",
+    "number": 2,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 3,
+    "kind": "Table",
+    "number": 3,
+    "lines": 2,
+    "x_spread": 0.0
+  },
+  {
+    "page": 4,
+    "kind": "Fig.",
+    "number": 1,
+    "lines": 13,
+    "x_spread": 3.814697265625e-06
+  },
+  {
+    "page": 4,
+    "kind": "Table",
+    "number": 4,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 5,
+    "kind": "Fig.",
+    "number": 2,
+    "lines": 8,
+    "x_spread": 1.52587890625e-05
+  },
+  {
+    "page": 6,
+    "kind": "Fig.",
+    "number": 3,
+    "lines": 7,
+    "x_spread": 3.0517578125e-05
+  },
+  {
+    "page": 7,
+    "kind": "Fig.",
+    "number": 4,
+    "lines": 5,
+    "x_spread": 7.62939453125e-05
+  },
+  {
+    "page": 8,
+    "kind": "Fig.",
+    "number": 5,
+    "lines": 7,
+    "x_spread": 3.814697265625e-05
+  },
+  {
+    "page": 9,
+    "kind": "Fig.",
+    "number": 6,
+    "lines": 7,
+    "x_spread": 7.62939453125e-05
+  },
+  {
+    "page": 9,
+    "kind": "Fig.",
+    "number": 7,
+    "lines": 4,
+    "x_spread": 0.0
+  },
+  {
+    "page": 10,
+    "kind": "Fig.",
+    "number": 8,
+    "lines": 6,
+    "x_spread": 3.0517578125e-05
+  },
+  {
+    "page": 11,
+    "kind": "Table",
+    "number": 5,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 12,
+    "kind": "Fig.",
+    "number": 9,
+    "lines": 8,
+    "x_spread": 3.0517578125e-05
+  },
+  {
+    "page": 13,
+    "kind": "Table",
+    "number": 6,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 14,
+    "kind": "Fig.",
+    "number": 10,
+    "lines": 6,
+    "x_spread": 0.0
+  },
+  {
+    "page": 15,
+    "kind": "Fig.",
+    "number": 11,
+    "lines": 9,
+    "x_spread": 0.0
+  },
+  {
+    "page": 15,
+    "kind": "Table",
+    "number": 7,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 17,
+    "kind": "Fig.",
+    "number": 12,
+    "lines": 16,
+    "x_spread": 7.62939453125e-05
+  },
+  {
+    "page": 18,
+    "kind": "Table",
+    "number": 8,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 18,
+    "kind": "Fig.",
+    "number": 13,
+    "lines": 9,
+    "x_spread": 0.0
+  },
+  {
+    "page": 19,
+    "kind": "Fig.",
+    "number": 14,
+    "lines": 4,
+    "x_spread": 1.52587890625e-05
+  },
+  {
+    "page": 19,
+    "kind": "Table",
+    "number": 9,
+    "lines": 2,
+    "x_spread": 0.0
+  },
+  {
+    "page": 20,
+    "kind": "Fig.",
+    "number": 15,
+    "lines": 9,
+    "x_spread": 1.52587890625e-05
+  },
+  {
+    "page": 20,
+    "kind": "Table",
+    "number": 10,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 23,
+    "kind": "Table",
+    "number": 11,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 24,
+    "kind": "Fig.",
+    "number": 16,
+    "lines": 7,
+    "x_spread": 2.288818359375e-05
+  },
+  {
+    "page": 25,
+    "kind": "Fig.",
+    "number": 17,
+    "lines": 8,
+    "x_spread": 2.288818359375e-05
+  },
+  {
+    "page": 25,
+    "kind": "Table",
+    "number": 12,
+    "lines": 7,
+    "x_spread": 1.52587890625e-05
+  },
+  {
+    "page": 25,
+    "kind": "Table",
+    "number": 13,
+    "lines": 2,
+    "x_spread": 3.0517578125e-05
+  },
+  {
+    "page": 26,
+    "kind": "Fig.",
+    "number": 18,
+    "lines": 9,
+    "x_spread": 6.103515625e-05
+  },
+  {
+    "page": 27,
+    "kind": "Table",
+    "number": 14,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 27,
+    "kind": "Fig.",
+    "number": 19,
+    "lines": 8,
+    "x_spread": 1.52587890625e-05
+  },
+  {
+    "page": 29,
+    "kind": "Table",
+    "number": 15,
+    "lines": 3,
+    "x_spread": 0.0
+  },
+  {
+    "page": 30,
+    "kind": "Table",
+    "number": 16,
+    "lines": 2,
+    "x_spread": 0.0
+  },
+  {
+    "page": 30,
+    "kind": "Fig.",
+    "number": 20,
+    "lines": 18,
+    "x_spread": 0.0
+  },
+  {
+    "page": 31,
+    "kind": "Table",
+    "number": 17,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 32,
+    "kind": "Table",
+    "number": 18,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 32,
+    "kind": "Table",
+    "number": 19,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 34,
+    "kind": "Fig.",
+    "number": 21,
+    "lines": 6,
+    "x_spread": 2.288818359375e-05
+  },
+  {
+    "page": 35,
+    "kind": "Table",
+    "number": 20,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 36,
+    "kind": "Table",
+    "number": 21,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 38,
+    "kind": "Fig.",
+    "number": 22,
+    "lines": 5,
+    "x_spread": 6.866455078125e-05
+  },
+  {
+    "page": 38,
+    "kind": "Fig.",
+    "number": 23,
+    "lines": 7,
+    "x_spread": 0.0
+  },
+  {
+    "page": 40,
+    "kind": "Fig.",
+    "number": 24,
+    "lines": 10,
+    "x_spread": 6.103515625e-05
+  },
+  {
+    "page": 40,
+    "kind": "Table",
+    "number": 22,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 41,
+    "kind": "Fig.",
+    "number": 25,
+    "lines": 2,
+    "x_spread": 0.0
+  },
+  {
+    "page": 41,
+    "kind": "Table",
+    "number": 23,
+    "lines": 1,
+    "x_spread": 0.0
+  },
+  {
+    "page": 42,
+    "kind": "Fig.",
+    "number": 26,
+    "lines": 7,
+    "x_spread": 7.62939453125e-06
+  },
+  {
+    "page": 43,
+    "kind": "Table",
+    "number": 24,
+    "lines": 2,
+    "x_spread": 0.0
+  }
+]

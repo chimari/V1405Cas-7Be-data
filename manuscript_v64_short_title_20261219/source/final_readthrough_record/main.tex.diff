@@ -1,0 +1,45 @@
+--- before/main.tex
++++ after/main.tex
+@@ -770,7 +770,7 @@
+ 
+ An ONeMg interpretation from early N III/Al II emission and the neon-nova classification \citep{tag23} has been questioned \citep{tar24,habtie26}. From the slow evolution and narrow emission, \citet{habtie26} infer a low white-dwarf mass of about $0.7\,M_\odot$. Our absorption analysis lacks Al, Ne and CNO constraints, so its Mg/Fe and Ni/Fe cannot identify the core without the absorber's origin and mixing fraction.
+ 
+-Weak late-time forbidden oxygen emission is likewise inconclusive. \citet{perron23} found weak or absent [O I--III] in 2022 August despite higher-ionization lines; \citet{rudy23} reproduced weak low-ionization emission after two years with a matter-bounded solar model. These later, volume-integrated emission diagnostics need not sample the foreground gas selected by the $\Delta t\simeq100$ d absorption. They neither establish oxygen depletion nor independently constrain the density or validate the abundance corrections of that slab.
++\citet{perron23} found weak or absent [O I--III] in 2022 August despite higher-ionization lines; Rudy, Subasavage, and Mauerhan~\yearcite{rudy23} reproduced weak low-ionization emission after two years with a matter-bounded solar model. This later, volume-integrated emission need not sample the foreground absorber at $\Delta t\simeq100$ d. It therefore establishes neither oxygen depletion nor an independent density constraint or validation of that slab's abundance corrections.
+ 
+ \section{Comparison novae and implications for lithium yields}
+ \label{sec:comparison-novae}
+@@ -1082,9 +1082,7 @@
+ \input{atomic_data_appendix.tex}
+ \FloatBarrier
+ \input{covering_appendix.tex}
+-\FloatBarrier
+ \input{uv025_spectrum_appendix.tex}
+-\FloatBarrier
+ \input{appendix_density_velocity.tex}
+ \FloatBarrier
+ \input{v339del_38d_appendix.tex}
+@@ -1141,6 +1139,7 @@
+ \bibitem[Ou et al.(2025)]{ou25} Ou, Z.-W., Tam, P.-H. T., Wang, H.-H., Pei, S.-P., \& Huang, W.-J. 2025, Res. Astron. Astrophys., 25, 025022
+ \bibitem[Page et al.(2013)]{page13streak} Page, M. J., et al. 2013, MNRAS, 436, 1684
+ \bibitem[Pehlivan Rhodin et al.(2017)]{pr17} Pehlivan Rhodin, A., Hartman, H., Nilsson, H., \& J\"onsson, P. 2017, A\&A, 598, A102
++\bibitem[Perron et al.(2023)]{perron23} Perron, I., Woodward, C., Wagner, R. M., \& Starrfield, S. 2023, AAS Meeting, 241, 274.03
+ \bibitem[Pickering et al.(2001)]{ptp01} Pickering, J. C., Thorne, A. P., \& Perez, R. 2001, ApJS, 132, 403
+ \bibitem[Pickering et al.(2002)]{ptp02} Pickering, J. C., Thorne, A. P., \& Perez, R. 2002, ApJS, 138, 247 (erratum)
+ \bibitem[Placco et al.(2021)]{placco21} Placco, V. M., et al. 2021, Res. Notes AAS, 5, 92
+@@ -1148,6 +1147,7 @@
+ \bibitem[Ralchenko et al.(2010)]{nist10} Ralchenko, Yu., Kramida, A. E., Reader, J., \& NIST ASD Team 2010, NIST Atomic Spectra Database (ver. 4.0.0), National Institute of Standards and Technology
+ \bibitem[Rodrigo et al.(2024)]{rodrigo24} Rodrigo, C., et al. 2024, A\&A, 689, A93
+ \bibitem[Romano et al.(2021)]{romano21} Romano, D., et al. 2021, A\&A, 653, A72
++\bibitem[Rudy et al.(2023)]{rudy23} Rudy, R. J., Subasavage, J. P., \& Mauerhan, J. C. 2023, Res. Notes AAS, 7, 277
+ \bibitem[Ryabchikova et al.(1999)]{rya99} Ryabchikova, T. A., Piskunov, N. E., Stempels, H. C., Kupka, F., \& Weiss, W. W. 1999, Phys. Scr., T83, 162
+ \bibitem[Ryabchikova et al.(2015)]{rya15} Ryabchikova, T., et al. 2015, Phys. Scr., 90, 054005
+ \bibitem[Sansonetti \& Nave(2014)]{sn14} Sansonetti, C. J., \& Nave, G. 2014, ApJS, 213, 28
+@@ -1176,7 +1176,5 @@
+ \bibitem[Wood et al.(2013)]{wood13} Wood, M. P., Lawler, J. E., Sneden, C., \& Cowan, J. J. 2013, ApJS, 208, 27
+ \bibitem[Wood et al.(2014)]{wood14} Wood, M. P., Lawler, J. E., Den Hartog, E. A., Sneden, C., \& Cowan, J. J. 2014, ApJS, 214, 18
+ \bibitem[Yan et al.(1998)]{yan98} Yan, Z.-C., Tambasco, M., \& Drake, G. W. F. 1998, Phys. Rev. A, 57, 1652
+-\bibitem[Perron et al.(2023)]{perron23} Perron, I., Woodward, C., Wagner, R. M., \& Starrfield, S. 2023, AAS Meeting, 241, 274.03
+-\bibitem[Rudy et al.(2023)]{rudy23} Rudy, R. J., Subasavage, J. P., \& Mauerhan, J. C. 2023, Res. Notes AAS, 7, 277
+ \end{thebibliography}
+ \end{document}

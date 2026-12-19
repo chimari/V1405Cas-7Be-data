@@ -1,0 +1,10 @@
+--- before/tables/comparison_saha_density_trials.tex
++++ after/tables/comparison_saha_density_trials.tex
+@@ -19,6 +19,7 @@
+ \label{tab:comparison-saha-density}
+ \usebox{\manuscripttable}
+ \begin{tabnote}
++\lefttablenote
+ $T_e=T_{\rm ex}$, fixed CoG columns and covering fractions, and ion stages I--III are assumed. The Be II ground-to-total-ion correction is included. The densities are illustrative inputs, not an allowed range; no confidence interval or decay correction is implied. V339 Del at $+38$ d is omitted because its Be column is unresolved by saturation. A supplementary test prescribing $U_{\rm IV}/U_{\rm III}=0.1$--10 independently for Be and Fe changes these entries by $<0.01$ dex; this is not a full higher-stage calculation.
+ \end{tabnote}
+ \end{table}

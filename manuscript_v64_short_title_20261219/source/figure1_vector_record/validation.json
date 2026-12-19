@@ -1,0 +1,28 @@
+{
+  "independent_daily_V_max_abs_difference": 0.0,
+  "daily_V_days": 782,
+  "same_255_close_optical_points": true,
+  "unchanged_FJQ_V_median": 7.293,
+  "FJQ_points": 9,
+  "raster_images": 0,
+  "fonts": [
+    {
+      "name": "GCWXDV+DejaVuSans-Oblique",
+      "type": "Type0",
+      "embedded": true
+    },
+    {
+      "name": "BMQQDV+DejaVuSans",
+      "type": "Type0",
+      "embedded": true
+    }
+  ],
+  "pdf_parser_errors": false,
+  "all_epoch_labels_present": true,
+  "size_points": [
+    298.79998779296875,
+    369.8399963378906
+  ],
+  "sha256": "5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b",
+  "new_fit_or_measurement": false
+}

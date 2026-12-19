@@ -1,0 +1,15 @@
+{
+  "date_JST": "2026-12-19",
+  "previous_manuscript": "V1405Cas_v64_PASJ_checked_20261219",
+  "previous_public_commit": "dea4ed79f56b3561ba1f0d88f97d5565d4874403",
+  "original_renderer_path": "manuscript_v3/evidence/Fig1/build_figure1.py",
+  "original_renderer_sha256": "a22715f81c686af255b2d63c9ce70a148ac5db3b82f78e52913efde8cfa0daa6",
+  "original_figure_sha256": "e479304774743cc6ea591c23f6384f69302999b3be3209b4bacbdafa0a63374b",
+  "new_figure_sha256": "5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b",
+  "science_data_changed": false,
+  "input_files": {
+    "photometry.csv": "9fe88b064cce1a6bcc408ae5b242d48bce105a639b38eef019ca9e34880a8589",
+    "swift_uvw1.csv": "43a1ba548c7c14e8d64cf39468e456297a0f7b24f70660c55312fda98f84d8bb",
+    "hds_epochs.csv": "f9ec64a6000c6d23c0467fa23c1e217373a694c9ce909c94c0ece692ecac100e"
+  }
+}

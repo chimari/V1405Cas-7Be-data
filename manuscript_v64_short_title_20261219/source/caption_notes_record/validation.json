@@ -1,0 +1,33 @@
+{
+  "pages_local": 44,
+  "figures_audited": 26,
+  "tables_audited": 24,
+  "table_note_groups_audited": 19,
+  "all_50_caption_line_left_edges_agree_within_pt": 0.1,
+  "additional_centered_figure_fixed": 21,
+  "tabnote_blocks_using_shared_margin_preserving_alignment": 12,
+  "new_parbox_alignments": 2,
+  "longtable_postnotes_aligned": 2,
+  "longtable_footer_aligned": 1,
+  "changed_files": [
+    "main.tex",
+    "tables/cog_baseline_compact.tex",
+    "tables/diagnostic_lines.tex",
+    "tables/model_constraint_status.tex",
+    "tables/comparison_ratios.tex",
+    "tables/comparison_saha_density_trials.tex",
+    "tables/be_mass_fraction_comparison.tex",
+    "tables/fe_column_contrasts.tex",
+    "appendix_absorption_evolution.tex",
+    "tables/excluded_lines.tex",
+    "tables/primary_lines.tex",
+    "appendix_density_velocity.tex"
+  ],
+  "formatting_only_confirmed_by_TeX_normalization": true,
+  "all_figure_bytes_and_sizes_unchanged": true,
+  "all_numeric_values_and_wording_unchanged": true,
+  "labels_and_numbers_unchanged": true,
+  "previous_Data_Availability_layout_fix_preserved": true,
+  "undefined_refs_overfull_or_outside_page_text": false,
+  "Overleaf_server_compile_performed": false
+}

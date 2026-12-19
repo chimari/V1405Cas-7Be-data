@@ -1,0 +1,11 @@
+--- previous/main.tex
++++ short-title/main.tex
+@@ -41,7 +41,7 @@
+   \parfillskip=0pt plus 1fil
+ }
+ \begin{document}
+-\title{Excitation and ionization constraints on \textsuperscript{7}Be abundances in classical \mbox{novae:} New spectroscopy of V1405 Cassiopeiae and a reanalysis of three other novae}
++\title{Excitation and ionization constraints on \textsuperscript{7}Be abundances in classical \mbox{novae:} V1405 Cassiopeiae and three comparison novae}
+ \author{Akito \textsc{Tajitsu}\altaffilmark{1}, Akira \textsc{Arai}\altaffilmark{2}, Kenta \textsc{Taguchi}\altaffilmark{3}, Hideyo \textsc{Kawakita}\altaffilmark{4}, Yoshiharu \textsc{Shinnaka}\altaffilmark{4}, and Wako \textsc{Aoki}\altaffilmark{5}}
+ \email{akito.tajitsu@nao.ac.jp}
+ \altaffiltext{1}{Subaru Telescope Okayama Branch, National Astronomical Observatory of Japan, National Institutes of Natural Sciences, 3037-5 Honjo, Kamogatacho, Asakuchi, Okayama, 719-0232 Japan}
