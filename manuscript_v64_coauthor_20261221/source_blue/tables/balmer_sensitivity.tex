@@ -1,0 +1,35 @@
+\par\smallskip\noindent
+\begin{minipage}{\linewidth}
+\makeatletter
+\def\@captype{table}
+\@set@captionskip@for@table
+\makeatother
+\centering
+\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\hline
+& \multicolumn{4}{c}{UV025 B1 (Fe II stop)} & \multicolumn{4}{c}{Ca-adjusted $[\mathrm{Fe/H}]=+0.30$ (H stop)}\\
+\cline{2-5}\cline{6-9}
+Trial & $\Delta\log N_2$ & Fits & Fe I / Fe II & $\Delta K_g$ (\%)
+      & $\Delta\log N_2$ & Fits & Fe I / Fe II & $\Delta K_g$ (\%)\\
+\hline
+Control & $0$ & 54 & 0.194 / 0.190$^{\dagger}$ & $0$
+      & $0$ & 8 & 0.149 / 0.190$^{\dagger}$ & $0$\\
+$5$ km s$^{-1}$ & $-0.003$ & 54 & 0.107 / 0.249 & $+50$
+      & $+0.020$ & 17 & 0.077 / 0.163$^{\dagger}$ & $+52$\\
+$15$ km s$^{-1}$ & $-0.017$ & 50 & 0.300 / 0.160 & $-23$
+      & $-0.041$ & 0 & 0.281 / 0.216 & $-21$\\
+Lyman pumping off & $-0.067$ & 27 & 0.230 / 0.184 & $-11$
+      & $-0.076$ & 0 & 0.191 / 0.193 & $-10$\\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Sensitivity to the Cloudy turbulence input and external H I Lyman pumping.}
+\label{tab:balmer-sensitivity}
+\usebox{\manuscripttable}
+\begin{tabnote}
+$\Delta\log N_2$ and $\Delta K_g$ are changes relative to each control. For each slab, Fits counts how many of the 54 H15/H16 profile fits are within 0.10 dex of the predicted $\log N_2$. Fe entries give rms log-EW residuals in dex. $^{\dagger}$ indicates agreement with both Fe criteria and the adopted H15/H16 fit. The controls and the pumping-off trials use 10.39 km s$^{-1}$.
+\end{tabnote}
+\end{minipage}\par

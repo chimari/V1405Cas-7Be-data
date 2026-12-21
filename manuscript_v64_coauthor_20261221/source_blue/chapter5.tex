@@ -1,0 +1,70 @@
+\section{Depth dependence and the abundance pattern}
+\label{sec:abundance-results}
+\subsection{Depth overlap in the model slabs}
+\label{sec:depth-overlap}
+The reference slab predicts nearly all Be in Be II but only $1.92\times10^{-4}$ of Ca in Ca II. To determine whether this trace ion samples a different part of the slab, figure~\ref{depth} compares cumulative columns from the illuminated face. Half the Be II and Ca II ground-state columns accumulate by hydrogen columns of $0.871\times10^{22}$ and $0.886\times10^{22}$ cm$^{-2}$, respectively. Similar overlap is found in the two tested models at the extremes of the Be/Ca correction. The small Ca II fraction therefore does not, in these models, confine its ground-state column to a separate thin layer.
+
+The overlapping columns are consistent with the assumed common slab and show that a small Ca II ion fraction alone does not require a separate formation layer. Since both species are calculated within that same slab, this is not an independent test that the observed Be II and Ca II occupy the same gas or cover the same fraction of their respective background sources. The comparison weights column density; the equivalent width of a saturated line has a different weighting.
+\panel{depth_profiles.pdf}{Local hydrogen neutral fraction (top) and cumulative Be II ground-state, Ca II ground-state and total Fe II columns (bottom). Each cumulative curve is normalized to its final column. The reference slab and the two tested models at the extremes of the Be/Ca correction show overlapping accumulation depths for the Be II and Ca II ground-state columns. This is a model column-density comparison, not an equivalent-width contribution function.}{depth}
+
+\subsection{The inferred elemental pattern}
+Figure~\ref{ab} separates the measured ionic or ground-level ratios, the LTE-excitation and one-zone Saha comparisons, and the Cloudy-based abundance estimates. The upper panel contains different population measures: the Be II, Ca II and Na I resonance lines constrain ground-state columns, whereas the primary CoG gives excitation-dependent total-ionic proxies. These points are therefore not directly an elemental pattern. The middle panel illustrates the large ionization corrections for neutral Na and Mg and for Ca II. As defined in subsection~\ref{sec:lte-comparison}, the excitation prescription and the Saha electron conditions have different roles; the middle panel is a diagnostic comparison rather than a single-temperature LTE solution.
+
+The bottom panel uses the Cloudy level populations to infer abundances relative to Fe. Table~\ref{tab:abundances} lists the reference estimates, conditional observational offsets and sampled model endpoints separately. Their uncertainty definitions and excluded sensitivities are summarized in section~\ref{sec:uncertainties}. In BB\_062, $[\mathrm{Ti/Fe}]=-1.00$, $[\mathrm{Mn/Fe}]=-1.06$ and $[\mathrm{Ni/Fe}]=+0.62$. Their endpoints remain below, below and above the adopted solar ratios, respectively, throughout the accepted model set. These signs are stable within the sampled radiation fields and densities.
+
+Cr has a reference $[\mathrm{Cr/Fe}]=+0.21$, with accepted-model endpoints of approximately $+0.07$ and $+0.32$. Its excitation-dependent level residuals prevent interpreting this modest enhancement, or small Cr-to-metal differences, at the precision suggested by its observational interval alone. Ca gives $[\mathrm{Ca/Fe}]=+0.14$, but its model endpoints extend from $-0.26$ to $+0.31$, crossing the solar ratio. The present calculation therefore does not establish a Ca enhancement or deficiency. Its model dependence is consistent with Ca II being a trace ion whose population is sensitive to the radiation field.
+
+Na and Mg have reference ratios of $-0.90$ and $-0.58$ dex, respectively, and remain below solar within the accepted model set. Their inference nevertheless rests on different limitations: Na has the unresolved continuum/emission-covering ambiguity of subsection~\ref{sec:na-background}, while Mg relies on the single 5183\,\AA\ lower-level diagnostic and its excitation response. V is close to solar in the reference estimate, but its two-line, LTE-excitation-based treatment is distinct from the eight-element abundance-feedback calculation. Its single-line range is retained separately and is not a model interval equivalent to those of the other elements.
+
+\panel{composition_observational_errors.pdf}{Abundance pattern of the LVC. (a) Observed ionic or ground-level ratios relative to Fe II; the starred Be II, Na I and Ca II entries denote ground-state columns. (b) LTE-excitation proxies and the separate one-zone Saha comparison, using the excitation prescription and electron conditions defined in section~\ref{sec:ionization}. (c) Cloudy-based abundance estimates. Thin capped bars span the 28 accepted models, except at V where they span the individual-line estimates at fixed BB\_062. Displaced bars give conditional observational 16th--84th-percentile intervals. The two bar types represent different sources of variation and are not combined into total errors. The open triangle assigns the tentative red-side Be absorption to the main absorber. The lithium-equivalent convention is specified in subsection~\ref{sec:be-epoch}. The Na intervals exclude the separate He I emission-covering sensitivity (section~\ref{sec:uncertainties}).}{ab}
+
+\begin{table*}[t]
+\caption{Conditional abundance ratios of the LVC.}
+\label{tab:abundances}
+\centering\small
+\begin{tabular}{lrrr}
+\hline
+Quantity & Reference & Observational offsets & Accepted-model endpoints\\
+\hline
+\multicolumn{4}{l}{Observed-epoch elemental number ratio (linear scale)}\\
+$^{7}$Be/Ca & $6.22\times10^{-5}$ & $(-0.75,\ +0.82)\times10^{-5}$ & $4.2\times10^{-5},\ 1.5\times10^{-4}$\\
+\hline
+\multicolumn{4}{l}{Solar-normalized abundance ratios (logarithmic scale)}\\
+Element or isotope equivalent & Reference $[\mathrm{X/Fe}]$ & Observational offsets & Accepted-model endpoints\\
+ & (dex) & (dex) & (dex)\\
+\hline
+$^{7}$Li equivalent from $^{7}$Be & $+1.841$ & $-0.055,\ +0.055$ & $+1.831,\ +1.842$\\
+Na & $-0.903$ & $-0.008,\ +0.008$ & $-1.155,\ -0.745$\\
+Mg & $-0.581$ & $-0.045,\ +0.038$ & $-1.079,\ -0.288$\\
+Ca & $+0.141$ & $-0.007,\ +0.006$ & $-0.256,\ +0.308$\\
+Ti & $-0.999$ & $-0.008,\ +0.008$ & $-1.001,\ -0.960$\\
+V & $-0.022$ & $-0.018,\ +0.018$ & ---\\
+Cr & $+0.212$ & $-0.011,\ +0.008$ & $+0.070,\ +0.322$\\
+Mn & $-1.063$ & $-0.008,\ +0.007$ & $-1.125,\ -0.992$\\
+Ni & $+0.618$ & $-0.008,\ +0.007$ & $+0.462,\ +0.723$\\
+\hline
+\end{tabular}
+\begin{tabnote}
+Reference values use BB\_062 and $C_f=0.9$. The upper block gives the observed-epoch elemental $^{7}$Be/Ca number ratio on a linear scale, without decay correction or solar normalization. Its observational entries are linear offsets from the reference at the 16th and 84th percentiles of the paired Be/Ca realizations, including the evaluated Fe II stopping-depth response. The saved fractional perturbations are recentered on the current reference ratio; Be and Ca are paired before forming the ratio, rather than combining their marginal errors as independent. The lower block gives logarithmic solar-normalized ratios. Observational entries in the lower block are offsets from the reference at the 16th and 84th percentiles of the saved 512 paired EW realizations, including the evaluated Fe II stopping-depth response. Model entries are absolute endpoints across the 28 accepted models, not additional observational errors or confidence limits. The two interval types are kept separate. The $^{7}$Li equivalent is extrapolated to discovery and normalized to solar photospheric Li/Fe; the remaining entries refer to elemental ratios at observation. Fe defines the reference zero. The excluded sensitivities are summarized in section~\ref{sec:uncertainties}. For V there is no 28-model non-LTE interval: its individual-line estimates at fixed BB\_062 span $-0.061$ to $+0.058$ dex, and three ionization trials give $-0.028$ to $-0.022$ dex. The Na entries exclude the He I emission-covering sensitivity. Printed digits retain the numerical estimates, not their total accuracy.
+\end{tabnote}
+\end{table*}
+
+\subsection{Observed-epoch beryllium and the lithium equivalent}
+\label{sec:be-epoch}
+Applying the ground-state correction defined in subsection~\ref{sec:ground-correction} to the measured column ratio of 0.401 gives an observed-epoch elemental $^{7}\mathrm{Be/Ca}=6.22\times10^{-5}$ in BB\_062. The conditional observational offsets are $(-0.75,+0.82)\times10^{-5}$, obtained from the saved 512 paired Be and Ca realizations. The accepted-model range is separately $4.2\times10^{-5}$ to $1.5\times10^{-4}$ (table~\ref{tab:abundances}), a factor of about 3.6 between its endpoints. This range describes the dependence on the sampled slab conditions at observation, separately from the time extrapolation introduced below. The depth overlap in subsection~\ref{sec:depth-overlap} is therefore compatible with a substantial correction and does not imply that the observed column ratio is an elemental ratio.
+
+For comparison with a lithium abundance scale, we express the measured surviving $^{7}$Be as a daughter-lithium equivalent and extrapolate it to the discovery epoch with a fixed half-life of 53.22 days. For a chosen interval $\Delta t$, this convention is
+\begin{equation}
+\begin{split}
+[^{7}\mathrm{Li/Fe}]_{\rm equiv}
+&=\log_{10}(^{7}\mathrm{Be/Fe})_{\rm obs}\\
+&\quad
++\frac{\Delta t}{53.22\,{\rm d}}\log_{10}2
+-\log_{10}(\mathrm{Li/Fe})_\odot.
+\end{split}
+\label{eq:li-equivalent}
+\end{equation}
+Here the solar denominator is the adopted photospheric elemental Li/Fe ratio; the ordinate is not a ratio to solar Be or a direct measurement of Li I. With discovery as the time origin, BB\_062 gives $[^{7}\mathrm{Li/Fe}]_{\rm equiv}=+1.841$. The saved 28-model endpoints are $+1.831$ and $+1.842$ dex. This narrow span is conditional on the fixed Fe II stopping column and the near-dominance of Be II in these slabs, and does not establish a correspondingly precise lithium yield. Its observational interval is approximately $\pm0.055$ dex, while assigning the tentative red-side absorption to the main Be component gives a separate upward shift of 0.136 dex.
+
+The extrapolation assumes that the relevant decay interval begins at discovery and that the adopted half-life applies throughout it. Its dependence on the chosen time origin is $\partial[^{7}\mathrm{Li/Fe}]_{\rm equiv}/\partial\Delta t=0.00566$ dex d$^{-1}$: a 10-day change shifts the value by 0.057 dex. This is a sensitivity, not an assigned uncertainty on the synthesis time. The radius scale used for irradiation and the time interval used for decay are distinct assumptions; an ejection date does not by itself determine when the nuclei were synthesized. The observed-epoch Be/Ca ratio above requires no such extrapolation. All these ratios characterize the sampled velocity component and line of sight; a total ejected lithium mass would additionally require the absorber's mass and spatial distribution.
+

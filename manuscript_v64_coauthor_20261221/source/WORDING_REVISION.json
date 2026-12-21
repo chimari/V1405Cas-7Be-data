@@ -1,0 +1,13 @@
+{
+  "date_JST": "2026-12-11",
+  "scope": "Reorder the abstract: observational benchmark and ionic comparison, then elemental prescription sensitivity and model/yield limitations.",
+  "scientific_values_changed": false,
+  "edits_confined_to_abstract": true,
+  "abstract_whitespace_words_before": 236,
+  "abstract_whitespace_words_after": 247,
+  "updates": [
+    "Report decay-scaled shared-level contrasts before model-derived abundances, retaining covering/profile/background/atomic dependencies",
+    "Label the elemental Be/Fe range as observing epoch and conditional on adopted Fe normalizations",
+    "Describe continuum and Fe I core mismatches explicitly, without compact/reference shorthand alone"
+  ]
+}

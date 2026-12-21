@@ -2,13 +2,13 @@
 
 Data and figure reproduction for *Excitation and ionization constraints on ⁷Be abundances in classical novae: V1405 Cassiopeiae and three comparison novae*.
 
-## Current version: V64, 19 December 2026
+## Current version: V64, 21 December 2026
 
-The latest manuscript is the **44-page V64 draft with 26 figures and 24 tables, using the shortened title and incorporating the final wording/layout reviews**: [PDF](manuscript_v64_short_title_20261219/V1405Cas_v64_short_title_20261219.pdf), [complete source ZIP](manuscript_v64_short_title_20261219/V1405Cas_v64_short_title_source_20261219.zip), [browsable TeX and review record](manuscript_v64_short_title_20261219/README.md). [LATEST_MANUSCRIPT.json](LATEST_MANUSCRIPT.json) records the current version and hashes. The earlier frozen scientific snapshot remains unchanged. The gallery now includes a [full-vector Figure1 reconstructed from frozen optical/Swift data](plotting_v64/figure1_vector_record/README.md); its former raster-resolution caveat is resolved, with unchanged photometric values. Quantitative results focus on the V1405 Cas low-velocity component at approximately 100 days; the additional epochs and comparison novae have the distinct roles described in the paper.
+The latest manuscript is the **44-page V64 coauthor revision with 26 figures and 24 tables**: [clean PDF](manuscript_v64_coauthor_20261221/V1405Cas_Overleaf_layoutfix_20261221.pdf), [clean Overleaf source ZIP](manuscript_v64_coauthor_20261221/V1405Cas_Overleaf_layoutfix_20261221.zip), [blue-change PDF](manuscript_v64_coauthor_20261221/V1405Cas_changes_blue_20261221.pdf), and [blue-change source ZIP](manuscript_v64_coauthor_20261221/V1405Cas_changes_blue_source_20261221.zip). [Revision notes and browsable source](manuscript_v64_coauthor_20261221/README.md) describe the density interpretation, shock/time-scale caveats, citation and wavelength-label corrections, and Overleaf layout fixes. [LATEST_MANUSCRIPT.json](LATEST_MANUSCRIPT.json) records file hashes and main-document names. These are editorial revisions with no new model calculation or numerical abundance change. The immutable scientific snapshot remains unchanged. Quantitative results focus on the V1405 Cas low-velocity absorber at approximately 100 days after discovery; the additional epochs and comparison novae retain their distinct roles. The gallery's full-vector Figure1 and frozen scientific inputs remain available. Corrected Fe I/Mg I display labels are included in the new manuscript source trees.
 
 | Purpose | Start here |
 |---|---|
-| Read or build the latest 44-page manuscript | [PDF,source and validation](manuscript_v64_short_title_20261219/README.md) |
+| Read or build the latest 44-page manuscript | [Clean/blue PDFs, sources and validation](manuscript_v64_coauthor_20261221/README.md) |
 | View the current 26 figures | [Figure gallery and numbered PDF links](figures_v64/README.md) |
 | Locate inputs and earlier renderers | [Figure/source index with PDF hashes](figures_v64/FIGURE_INDEX.csv) |
 | Redraw the current revised figures | [Directly browsable scripts, frozen inputs and instructions](plotting_v64/README.md) |
@@ -28,7 +28,7 @@ The snapshot includes canonical EW/CoG inputs, composition/UV and Fe-rate contro
 
 The four diagnostic renderers and the current full-vector Figure1 have been checked from frozen inputs. This publication update adds no Cloudy run, abundance fit or uncertainty simulation. The selected-output archive omits intermediate thickness-search trials and large radiation/line-blend dumps; Cloudy executables/runtime data are supplied externally. Some historical figures and the archived 512-draw uncertainty calculation use the baseline packages below. Figure numbers in those older records are historical.
 
-The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. The current manuscript cites scientific commit `aea3e97e29159bc03bdf1bb162749a8c6fa40926`, which includes the additive snapshot and the reconstructed full-vector Figure1. The latest editorial manuscript is archived separately in [manuscript_v64_short_title_20261219](manuscript_v64_short_title_20261219/README.md).
+The earlier public baseline is commit `ac8b86b6e50c0920a237eaa077ab1fd736341bec`. Its data archives and December 10 EW update are retained. The manuscript source inside the frozen V64 snapshot still cites that historical baseline; the snapshot notes distinguish later additions rather than altering the archived paper in place. The current manuscript cites scientific commit `aea3e97e29159bc03bdf1bb162749a8c6fa40926`, which includes the additive snapshot and the reconstructed full-vector Figure1. The latest editorial manuscript is archived separately in [manuscript_v64_coauthor_20261221](manuscript_v64_coauthor_20261221/README.md); the 19 December shortened-title draft is retained in [manuscript_v64_short_title_20261219](manuscript_v64_short_title_20261219/README.md).
 
 ## Single-EW reproduction update — 10 December 2026
 
@@ -53,5 +53,6 @@ The supplementary plots can also be viewed directly for [V339 Del](supplementary
 Raw Subaru/HDS frames are available from [SMOKA](https://smoka.nao.ac.jp/). The observation log gives the dates and instrumental settings.
 
 Verify the three downloaded ZIP files against [SHA256SUMS](SHA256SUMS).
+
 
 

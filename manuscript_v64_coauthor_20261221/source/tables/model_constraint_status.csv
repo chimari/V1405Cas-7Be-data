@@ -1,0 +1,8 @@
+model,FeI_rms_dex,FeII_rms_dex,Balmer_residual_dex_or_status,FeI_core_mean_residual_dex,source_V_mag_or_reference,abundance_operation,BeCa_at_common_targets,integrated_Fe_Balmer_pass,source
+UV025 B1,0.1939524029870382,0.190374894812607,0.0064213258097503,,3.502,Eight fitted,7.348533878893836e-05,True,photoionization_trials.csv; synthetic_photometry.csv
+"Unfiltered, reference Ca/H",0.1537095775583059,0.1958350742472812,0.0692929183116284,,Ref. norm.,Held,8.560607429787804e-05,True,photoionization_trials.csv; synthetic_photometry.csv
+"Unfiltered, adjusted Ca/H",0.1537001788323991,0.1958250984868998,0.06924021825143,,Ref. norm.,Ca step,8.426098503717205e-05,True,photoionization_trials.csv; synthetic_photometry.csv
+"UV025, observed-$V$ normalization",fail,fail,fail,,7.293,Held,,False,reported_controls.json; synthetic_photometry.csv
+"Compact, $\log n_{\rm H}=10.74$",0.24,0.158,not_tabulated,-0.25,7.293,Ca step,0.0001259,,reported_controls.json; reference_and_compact.csv; synthetic_photometry.csv
+"Compact, $\log n_{\rm H}=10.82$",0.191,0.17,pass,-0.19,7.293,Ca held,0.0001448,True,reported_controls.json; reference_and_compact.csv; synthetic_photometry.csv
+"Fe-rich, H-stopped, adjusted Ca/H",0.1491118412662408,0.1900132552862952,-0.0975281876869846,,Ref. norm.,Ca step,3.878907555350756e-05,True,FeH_Ca_step.csv

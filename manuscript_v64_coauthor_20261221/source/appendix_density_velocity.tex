@@ -1,0 +1,133 @@
+\section{Staged tests of density structure and velocity consistency}
+\label{app:density-velocity}
+
+\subsection{Uniform-density control with a depth--velocity assignment}
+We assign bulk velocities to depth populations at the archived elemental pattern/GASS offsets, without abundance readjustment.
+
+Controls retain incident shape and Fe/H, with $u_{\rm turb}=6$ km s$^{-1}$, $b_i^2=2k_{\rm B}T/m_i+u_{\rm turb}^2$ and 250 K bins. Uniform/peaked comparisons share local broadening; comparison with the main 10.3894 km s$^{-1}$ calculation also changes that width.
+
+A smooth bulk distribution from same-level Fe II 4515/4576 is mapped to cumulative reference-level column, increasing velocity inward (illuminated face blue). Each slab recomputes $v(z)$; other populations include thermal/instrumental widths (table~\ref{tab:thar}). This kinematic mapping solves neither hydrodynamics nor arbitrary-gradient transfer and differs from radial homology (subsection~\ref{sec:absorber-origin}).
+
+Profiles retain Cloudy columns and $C_f=0.8$, without line-specific rescaling or velocity shifts. Core rms uses $\pm12$ km s$^{-1}$ about $-793$; wide EWs use $[-57,+28]$ km s$^{-1}$. Fe I 3581/3820/4045 summarize the results; width controls add two Fe I and 12 weak Fe II lines, including anchors.
+
+For three preselected Fe II levels (4583/4520, 4508/4491, 6238/6147; model levels 32/35/49, about 2.8--3.9 eV), we invert fixed-profile EW responses and form $d_l=\mathrm{median}\log_{10}(N_{l,\rm required}/N_{l,\rm model})$. The equal-level diagnostic $F_{\rm FeII}=10^{\langle d_l\rangle}$ tests sampled populations, not total Fe abundance.
+
+\subsection{Adding density structure at fixed local broadening}
+The uniform and peaked controls share $\log_{10}(\overline n_{\rm H}/\mathrm{cm}^{-3})=10.40$, $\log_{10}[\Phi(\mathrm H)/(\mathrm{cm}^{-2}\,\mathrm{s}^{-1})]=17.006295$, composition, covering fraction and the same assigned bulk-velocity distribution. Writing $x=z/L$ for depth from the illuminated face, we prescribe
+\begin{equation}
+ n_{\rm H}(x)=\overline n_{\rm H}
+ \frac{\exp[-a\cos(2\pi x)]}
+ {\int_0^1\exp[-a\cos(2\pi t)]\,dt},
+ \qquad a=\tfrac12\ln C,
+ \label{eq:prescribed-density}
+\end{equation}
+so that $\overline n_{\rm H}$ is the depth average and $C$ the centre-to-edge contrast. Preliminary $C=1,3,10$ tests motivated $C=10$. The numerical table is normalized with its log--log interpolation. Peaked thickness searches preserve the full density law and target $\log_{10}[N(\mathrm{Fe\ II})/\mathrm{cm}^{-2}]=17.59420992$ within $5\times10^{-4}$ dex, with mean-density error below 0.001 dex. Uniform controls use a native Fe II stop. Both use a $0.002L$ maximum zone thickness and eight iterations.
+
+\begin{figure*}[!p]
+\centering\includegraphics[width=\textwidth]{fig/prescribed_density_profiles.pdf}
+\par\raggedright
+\caption{Density prescription and absolute velocity-profile comparisons for the uniform and peaked 6 km s$^{-1}$ controls. (a) Adopted density relative to its depth average, as a function of fractional slab depth; the illuminated face is at $z/L=0$. (b) Fe II 4515, an anchor for the common bulk-velocity distribution, and (c) Fe II 6238, a check from a different lower level. (d)--(f) Fe I 3581, 3820 and 4045. Grey steps show the archived observations; dashed blue and solid orange curves show uniform and peaked predictions with thermal and instrumental broadening. The same colours identify the density laws in (a). The uniform curve uses the spatially refined control. Both models have $C_f=0.8$ and use their actual Cloudy lower-level columns, without individual amplitude or velocity adjustment. The velocity origin is $-793$ km s$^{-1}$. The Fe I and Fe II panels use different flux ranges. Fe I core agreement improves, while the Fe II absolute absorption remains too weak.
+\par Alt text: Input uniform and peaked density laws are shown alongside five observed and absolute synthetic absorption profiles. The peaked model deepens Fe I cores toward observations, while both models retain weaker than observed Fe II absorption and miss the Fe I 3581 blue contribution. Fe II 4515 is an anchor, 6238 a separate-level check.}
+\label{fig:prescribed-density-profiles}
+\end{figure*}
+
+\begin{table}[!p]
+\caption{Supplementary comparison models at $u_{\rm turb}=6$ km s$^{-1}$ and fixed composition.}
+\label{tab:prescribed-density}
+\centering\small
+\begin{tabular}{lrrrr}
+\hline
+Quantity & Uniform & Peaked & Mild pairing & Stronger pairing\\
+\hline
+Centre-to-edge density contrast $C$ & 1 & 10 & 10 & 10\\
+$\log_{10}(\overline n_{\rm H}/\mathrm{cm}^{-3})$ & 10.40 & 10.40 & 10.25 & 10.10\\
+$\Delta\log_{10}\Phi(\mathrm H)$ & 0 & 0 & +0.15 & +0.30\\
+$L$ ($10^{11}$ cm) & 5.440 & 5.457 & 7.761 & 11.115\\
+$F_{\rm FeII}$ & 1.741 & 1.794 & 1.598 & 1.446\\
+Median Fe I wide-window model/observed EW & 0.801 & 0.995 & 0.976 & 0.931\\
+Mean Fe I core rms (per cent of continuum) & 0.907 & 0.577 & 0.588 & 0.594\\
+$\log_{10}[N(\mathrm{H\ I},n=2)/\mathrm{cm}^{-2}]$ & 15.5668 & 15.5331 & 15.6233 & 15.6867\\
+$\langle T_e\rangle$ (K) & 6830 & 6978 & 7176 & 7380\\
+Conditional Be/Fe change (per cent) & 0 & $-0.23$ & $-0.72$ & $-1.54$\\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+All four columns use the same local width and depth--velocity prescription. The paired changes are described in subsection~\ref{app:density-pairing}. The uniform control is the completed fine-grid 6 km s$^{-1}$ calculation, distinct from the abundance-adjusted UV025 B1 model with 10.3894 km s$^{-1}$ in table~\ref{tab:cloudy-grid}. Ratios and rms statistics use the three Fe I lines specified in the text. Conditional Be/Fe is relative to the uniform 6 km s$^{-1}$ control, holding the measured Be II ground-level column fixed; it is not a total abundance uncertainty.
+\end{tabnote}
+\end{table}
+
+The peak reduces Fe I core rms by 36 per cent, brings median EW ratio near unity and increases thickness by 0.31 per cent (table~\ref{tab:prescribed-density}).
+
+Figure~\ref{fig:prescribed-density-profiles} retains the Fe II deficits and 3581 blue excess. Subsequent core-EW rescaling tests shape separately from absolute agreement.
+
+
+
+The Fe II deficit slightly increases: $F_{\rm FeII}=1.741$ to 1.794.
+
+\subsection{Numerical and observational robustness}
+\label{app:density-robustness}
+The uniform $0.002L$ control uses 709 zones/eight iterations, with Fe II error $8.5\times10^{-7}$ dex. Relative to the $0.0443L$ cap, Fe I and H I $n=2$ columns change by 0.00026 and 0.00092 dex, respectively and Fe I rms by 0.903 to 0.907 per cent, versus peaked 0.577. This is a resolution check, not full convergence.
+
+Core-EW rescaling gives rms 0.513/0.488 per cent (uniform/peaked). Reversing the mapping raises peaked absolute rms to 1.039 per cent with little wide-EW change; orientation preference is prescription dependent.
+
+Constant/linear continuum fits use iterative $3(1.4826\,\mathrm{MAD})$ clipping and sidebands $[-77,-57]/[33,53]$ km s$^{-1}$ (3581), $[-57,-37]/[33,53]$ (3820/4045), or $[-85,-60]/[38,60]$ and $[-85,-65]/[45,65]$ (all three). Peaked absolute rms remains lower in all six treatments: 0.577--0.716 versus 0.867--0.934 per cent; core-EW-matched improvement is only 1--5 per cent (figure~\ref{fig:density-robustness}). These are archived-spectrum sideband controls, not confidence limits.
+
+The 3581 blue excess over $[-50,-20]$ km s$^{-1}$ remains 1.74--2.34 m\AA; same-level 3820 can show negative absorption with distant windows. The limited transition lists identify no contaminant but are not a complete blend inventory. We leave the residual unidentified.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=\textwidth]{fig/density_robustness_controls.pdf}
+\par\raggedright
+\caption{Continuum, local-width and Fe II error-scale controls. (a)--(c) Native Fe I spectra with registered/two distant linear continua and unscaled 6 km s$^{-1}$ uniform (dashed blue) and peaked (orange) predictions. (d) Three-line absolute core rms at widths of 5--7 km s$^{-1}$: solid connectors fix the 6 km s$^{-1}$ bulk distribution; dashed connectors refit the Fe II anchors at each width. (e) Core-EW-rescaled shapes; this rescaling applies only in (e). Colours in (d,e) identify density structure. (f) Required log $gf$ or lower-column shifts for six Fe II diagnostics in peaked, mild and stronger models. Coloured bars give conditional EW noise; black bars at zero give registered $gf$ scales for 4583/4508 only. Connected trials imply neither confidence bounds nor a unique preferred width.
+\par Alt text: Three Fe I panels show continuum-window alternatives and absolute uniform and peaked predictions. Two lower panels compare absolute and EW-normalized core residuals over local widths of 5--7 km s$^{-1}$. The peaked model improves absolute absorption at every tested width, while normalized-shape preference changes with width. A sixth panel shows Fe II required population or oscillator-strength shifts exceeding conditional EW-noise bars, with registered oscillator-strength scales available for two lines only.}
+\label{fig:density-robustness}
+\end{figure*}
+
+\subsection{Sensitivity to local turbulent width}
+Four uniform/peaked slabs at 5/7 km s$^{-1}$ retain density, spectrum, composition, Fe II target and $0.002L$ cap, with peaked thickness solved again: 709--773 zones/eight iterations, Fe II errors below $6\times10^{-6}$ dex. Bulk distributions are fixed at 6 km s$^{-1}$ or refitted only to Fe II 4515/4576, with common amplitude and fixed relative strengths, then shared between density models. Absolute synthesis uses unscaled Cloudy columns.
+
+\begin{table}[!t]
+\centering\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{lrrrrr}
+\hline
+Bulk mapping & $u_{\rm turb}$ & \multicolumn{2}{c}{Absolute prediction} & \multicolumn{2}{c}{Core-EW-matched diagnostic}\\
+ & (km s$^{-1}$) & Uniform & Peaked & Uniform & Peaked\\
+\hline
+Fixed at 6 km s$^{-1}$ & 5 & 0.797 & 0.625 & 0.462 & 0.521\\
+ & 6 & 0.907 & 0.577 & 0.513 & 0.488\\
+ & 7 & 1.024 & 0.585 & 0.581 & 0.504\\
+Refitted at each width & 5 & 0.849 & 0.619 & 0.504 & 0.522\\
+ & 6 & 0.907 & 0.577 & 0.513 & 0.488\\
+ & 7 & 0.951 & 0.553 & 0.530 & 0.464\\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Fe I core rms in the local-width controls (per cent of continuum).}
+\label{tab:density-width-controls}
+\usebox{\manuscripttable}
+\par\smallskip
+\parbox{\wd\manuscripttable}{\tabnotefont\raggedright
+Means use Fe I 3581, 3820 and 4045 over $\pm12$ km s$^{-1}$ and place the illuminated face on the blue side. The 6 km s$^{-1}$ entries use the completed fine-grid control and archived peaked model. Absolute predictions retain physical lower-level columns and fixed $C_f=0.8$. The last two columns use absorption-area rescaling for shape diagnosis only.
+\par}
+\end{table}
+
+Peaked absolute Fe I improves at every width: rms reductions 22--43 per cent (fixed bulk), 27--42 per cent (refitted); EW ratios 0.97--1.02 versus 0.77--0.83 (table~\ref{tab:density-width-controls}). Continuum controls are separate. Shape preference changes, favouring uniform at 5. Anchor fits reach the 0.4 km s$^{-1}$ dispersion bound at 7 and the blue-centroid boundary at 5/6; these objectives do not select a unique width.
+
+Ten nonanchor Fe II lines below 35 m\AA\ retain median EW ratios 0.55--0.59 in peaked refitted controls. Within each family over 5--7 km s$^{-1}$, fixed-target Be/Fe varies by less than 0.02 per cent; $K_g$ changes $+7/-6$ per cent (peaked), $+9/-8$ per cent (uniform) relative to 6. These conditional tests supply neither blind validation nor total uncertainty.
+
+\subsection{Paired density and illumination changes}
+\label{app:density-pairing}
+At $C=10$, paired $\Delta\log\overline n_{\rm H}=-0.15/-0.30$ and $\Delta\log\Phi(\mathrm H)=+0.15/+0.30$ preserve spectral shape, raising $U$ twofold/fourfold rather than isolating pumping at fixed $U$.
+
+Mild/stronger pairing gives $F_{\rm FeII}=1.598/1.446$, Fe I rms near 0.59 per cent and H I $n=2$ at 1.159/1.341 times observed. Mild lies within the Balmer control range; stronger exceeds it by 0.026 dex (subsection~\ref{sec:cloudy-grid}). This trade-off supplies no new abundance solution.
+
+\subsection{Residuals and uncertainty scales}
+Uncertainty checks use registered line-specific EW/continuum windows, with local linear continua, rather than the common wide windows. Correlated noise excludes full continuum, blend, $gf$ and model systematics.
+
+Mild pairing predicts Fe I 3820/4045 EWs of 5.65/5.29 m\AA\ versus $5.80\pm0.95$/$5.36\pm0.81$ m\AA\ (conditional noise). For 3581, the full-window prediction is 9.53 m\AA\ versus $12.17\pm0.91$ m\AA, retaining the observed blue excess. Core and wide-window agreement are distinct.
+
+For Fe II 4508/4583, mild-pairing predictions are 41.07/115.27 m\AA\ versus $64.07\pm0.45$/$163.36\pm0.82$ m\AA. At fixed populations, equivalent $\log gf$ shifts of +0.206/+0.184 dex exceed the registered 0.06/0.05 dex experimental scales \citep{dh19} (figure~\ref{fig:density-robustness}f). This is not a combined rejection significance: only two of six lines have registered numeric $gf$ scales, and covariances are incomplete. We assign no default errors or independent-error averaging to the others. Changing synthesis $gf$ also differs from recalculating Cloudy populations with altered rates.
+
+The 0.2 dex Fe II deficit remains unexplained. Across eight density/flux tests plus paired extensions, Be/Fe changes by about 1.6 per cent at fixed composition, shape and Fe II/Be II columns; Ca responds more strongly.

@@ -1,0 +1,12 @@
+code,bibkey,reference,DOI,method,n_lines
+MB09L,mb09,"Melendez & Barbuy 2009, A&A, 497, 611",10.1051/0004-6361/200811508,laboratory-normalized multiplet,14
+MB09S,mb09,"Melendez & Barbuy 2009, A&A, 497, 611",10.1051/0004-6361/200811508,solar-normalized multiplet,3
+DH19,dh19,"Den Hartog et al. 2019, ApJS, 243, 33",10.3847/1538-4365/ab322e,experimental,11
+W13,wood13,"Wood et al. 2013, ApJS, 208, 27",10.1088/0067-0049/208/2/27,experimental; VALD code WLSC,28
+PTP01,ptp01,"Pickering, Thorne & Perez 2001, ApJS, 132, 403",10.1086/318958,experimental; VALD code PTP,4
+L17,law17,"Lawler et al. 2017, ApJS, 228, 10",10.3847/1538-4365/228/1/10,experimental; VALD code LSNE,29
+DH11,dh11,"Den Hartog et al. 2011, ApJS, 194, 35",10.1088/0067-0049/194/2/35,recommended total gf,3
+C26,clear26,"Clear, Uylings & Raassen 2026, A&A, 706, A120",10.1051/0004-6361/202557443,semi-empirical theory,5
+RU98,ru98,"Raassen & Uylings 1998, A&A, 340, 300",,VALD reference RU; calculated; includes Cr II attribution through database,10
+KK87,kk87,"Kroll & Kock 1987, A&AS, 67, 225",,VALD reference KK; experimental,1
+T83av,rya99,"Ryabchikova et al. 1999, Physica Scripta, T83, 162",10.1238/Physica.Topical.083a00162,VALD averaged Fe II compilation,1

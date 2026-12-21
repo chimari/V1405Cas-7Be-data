@@ -1,0 +1,25 @@
+\begin{table*}[!t]
+\raggedright\small
+\setlength{\tabcolsep}{4pt}
+\caption{Distinct constraint checks for the principal V1405 Cas slab prescriptions.}
+\label{tab:model-constraint-status}
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.23\textwidth}rrr>{\raggedright\arraybackslash}p{.09\textwidth}>{\raggedright\arraybackslash}p{.11\textwidth}>{\raggedright\arraybackslash}p{.13\textwidth}r@{}}
+\hline
+Model & Fe I & Fe II & H $n=2$ & Fe I core & \shortstack{Source $V$\\(mag)} & Abundance step & $10^5$ Be/Ca\\
+\hline
+UV025 B1$^{\ast}$ & 0.194 & 0.190 & $+0.006$ & \ldots & 3.502 & Eight fitted & 7.35\\
+Unfiltered, reference Ca/H$^{\ast}$ & 0.154 & 0.196 & $+0.069$ & \ldots & Ref. norm. & Held & 8.56\\
+Unfiltered, adjusted Ca/H$^{\ast}$ & 0.154 & 0.196 & $+0.069$ & \ldots & Ref. norm. & Ca step & 8.43\\
+UV025, observed-$V$ normalization & Fail & Fail & Fail & \ldots & 7.293 (set) & Held & \ldots\\
+Compact, $\log n_{\rm H}=10.74$ & 0.240 & 0.158 & \ldots & $-0.25$ & 7.293 (set) & Ca step & 12.59\\
+Compact, $\log n_{\rm H}=10.82$$^{\ast}$ & 0.191 & 0.170 & Pass & $-0.19$ & 7.293 (set) & Ca held & 14.48\\
+Fe-rich, H-stopped, adjusted Ca/H$^{\ast}$ & 0.149 & 0.190 & $-0.098$ & \ldots & Ref. norm. & Ca step & 3.88\\
+\hline
+\end{tabular}
+\par\smallskip
+\parbox{.98\textwidth}{\footnotesize\raggedright
+Fe I and Fe II give rms log-EW residuals; H gives the signed model-minus-observed log-column residual, all in dex. ``Pass'' or ``Fail'' replaces an unlisted numerical residual when the status is reported. Ellipses mean that no separate numerical result is tabulated, not that a test passed. $\ast$ marks passage of the two Fe thresholds (0.20 dex) and the adopted Balmer threshold (0.10 dex) only. The separate Fe I core column gives the mean model-minus-observed log-EW residual over $-810$ to $-780$ km s$^{-1}$ using the core-profile control; no formal core pass/fail threshold is assigned.\\
+Source $V$ assumes a directly viewed continuum with $E(B{-}V)=0.53$ and $R_V=3.1$. ``Ref. norm.'' retains the UV025 reference-slab optical source shape and normalization at the same radius; it is not a new photometric fit. Values marked ``set'' are imposed by optical normalization, not independent validation. The UV025 optical-normalization control retains the reference-slab radius; the compact prescriptions use the smaller radius of subsection~\ref{sec:empirical-abundances}. UVW1 is only a qualitative check because its measurements are later and brighter than the calibration limit.\\
+The abundance column records the operation actually performed. Only the UV025 reference slab documents the full eight-element mean-offset abundance convergence of subsection~\ref{sec:level-matching}. Here $n_{\rm H}$ is in cm$^{-3}$ and $N_{\rm H}$ in cm$^{-2}$. The compact 10.82 trial retains the Ca abundance adjusted at 10.74; its Ca and Mg target offsets are $+0.053$ and $+0.164$ dex. The H-stopped row has $[\mathrm{Fe/H}]=+0.30$, $\log N_{\rm H}=22.20$, and Be and Ca offsets of $+0.064$ and $+0.011$ dex. The observed targets adopt background B1 and $C_f=0.80$. Be/Ca uses each slab's $K_g$ at the common observed ground-level targets (ratio 0.591, rounded), not its unmatched own columns. Thus the stars do not identify equally validated eight-element solutions or a confidence set.}
+\end{table*}

@@ -7,8 +7,8 @@
       "sha256": "db79fddd13848a0748e8165b81aef798773115b2e9d3b2e91dfc064cb73219b5"
     },
     "README.md": {
-      "bytes": 7843,
-      "sha256": "8bd3f04991039b651d4d8173f42c827976064a9d228aadfbe2659b871a1bde20"
+      "bytes": 8281,
+      "sha256": "1357bb39abf58850855a228b4a87b24354362c31b69d637fad5898680fa6b8c8"
     },
     "figures_v64/FIGURE_INDEX.csv": {
       "bytes": 6506,
@@ -303,8 +303,8 @@
       "sha256": "e85beca86f6caaefdbb9aecf81d672572f255bf558b30a42bbf74a5d04068923"
     },
     "LATEST_MANUSCRIPT.json": {
-      "bytes": 973,
-      "sha256": "3f690ae59d4c9edbc66f8e240050a602f59ea74f84160d3e594dc0aa6238d38f"
+      "bytes": 1456,
+      "sha256": "ab292f177e8dbf29431420bb90f342f1e1c3108a80b15e16ec5e3294170c5954"
     },
     "manuscript_v64_44p_20261219/README.md": {
       "bytes": 2249,
@@ -1249,6 +1249,922 @@
     "manuscript_v64_short_title_20261219/source/whole_review_record/validation.json": {
       "bytes": 390,
       "sha256": "536c7ab17aff6196105d6d00377373e1a1fe477ac22f4c2447b55bc1903a43f4"
+    },
+    "manuscript_v64_coauthor_20261221/README.md": {
+      "bytes": 2887,
+      "sha256": "669d6662c9a14c66ce08c983f7f742f45a35ee7dc9c9b46cfb0a9df0d6fb7d18"
+    },
+    "manuscript_v64_coauthor_20261221/SHA256SUMS": {
+      "bytes": 23423,
+      "sha256": "e9b266dc8cb15860038c0390bedf882d2c85e7efac52e2e3290ec737198044f8"
+    },
+    "manuscript_v64_coauthor_20261221/V1405Cas_Overleaf_layoutfix_20261221.pdf": {
+      "bytes": 3349759,
+      "sha256": "de175dcb3fd801bf9ea8243beeb6d6e2f041daa7ce660d1ca519078d0a900553"
+    },
+    "manuscript_v64_coauthor_20261221/V1405Cas_Overleaf_layoutfix_20261221.zip": {
+      "bytes": 3665424,
+      "sha256": "1e677462cd410e5f49c372814de7f35577b3603e86462a2daf4fc4f16ac3751a"
+    },
+    "manuscript_v64_coauthor_20261221/V1405Cas_changes_blue_20261221.pdf": {
+      "bytes": 3350213,
+      "sha256": "2fd58a5e823afe91e3ce0bf9b79f8cbbc4ef2035d03987e48e86fc4ac20fb3f4"
+    },
+    "manuscript_v64_coauthor_20261221/V1405Cas_changes_blue_source_20261221.zip": {
+      "bytes": 3665096,
+      "sha256": "352bfef84c36c2a64939f56b96a59a967f60545216290b73bccd43530a432d37"
+    },
+    "manuscript_v64_coauthor_20261221/source/Be_background_source.csv": {
+      "bytes": 576,
+      "sha256": "f3451ddb904876cdafdb920854e2c6be4c2adb6482399773d6159890345bbb80"
+    },
+    "manuscript_v64_coauthor_20261221/source/EW_master.csv": {
+      "bytes": 47961,
+      "sha256": "87e4cdc380b8e2378af52aaa6124530a5cb2a0111383f4b00a1e3e5233c5ff09"
+    },
+    "manuscript_v64_coauthor_20261221/source/LAYOUTFIX_MANIFEST.json": {
+      "bytes": 375,
+      "sha256": "a220fe3d2f4261f676c4eaa559f65497a4f7b6eea363f13c9a7a487d09ccb8ac"
+    },
+    "manuscript_v64_coauthor_20261221/source/LAYOUTFIX_VALIDATION.json": {
+      "bytes": 271,
+      "sha256": "978d49b51357a424b00331b5a4c7e5939289c5ed12ce63550acb52335b63d7ae"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_4panel_JA.md": {
+      "bytes": 16656,
+      "sha256": "cc745f6c15880beb4163e01800ff4df0f976612900179c8232fbbfe299d7b39e"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_BE_CONSISTENCY_JA.txt": {
+      "bytes": 425,
+      "sha256": "1df43a0eea95497d051b5c9df485f803eec304e7e60807fb3a5419584955c94a"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_DIAGNOSTIC_REVIEW_JA.txt": {
+      "bytes": 970,
+      "sha256": "26bb259626d3cdb0083e77f341782e1fd2ecc3f8d8a2aa87c190ec0b93b237bd"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_EMPIRICAL_DOUBLETS_JA.txt": {
+      "bytes": 387,
+      "sha256": "b5f6116a590225b5a3d68346dba3709ba086e20e7917aea5522cd1d7440c2013"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_EMPIRICAL_RESIDUALS_JA.txt": {
+      "bytes": 255,
+      "sha256": "5eb1a5de2f80187e269a118683fa7037bdae97e9787c1a872c14d8cd01df8f0b"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_FIGURE_ORDER_JA.txt": {
+      "bytes": 581,
+      "sha256": "2becb123612806ae26e8c2e6848647827ad8ef4c394c59a077646054853002ed"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_JA.md": {
+      "bytes": 2207,
+      "sha256": "b3a92090d25d49febfca31ee67da083332550cd6ee76f052d19ec7afa913f6a5"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_JA.txt": {
+      "bytes": 2622,
+      "sha256": "f1e6f51b5683033043b1e742fb0200a0c6422c1eb98edbe56f2eb8a7e810b524"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_LAYOUTFIX.txt": {
+      "bytes": 1189,
+      "sha256": "c62e580ca8f127d46e8a022e9ebae7053802e5c5cf5160cebad0c4de1e7db836"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_MERGED_JA.txt": {
+      "bytes": 2448,
+      "sha256": "d949c5ebbdcb664d26fbe2c84df191dd941e4e1022bb3ca168d6bd45e4dd5195"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_REVISED_UV025_JA.txt": {
+      "bytes": 636,
+      "sha256": "8e4b409bd50259e710ae015276f21b7f013dd9ea573e6f0ca4a416b46ec4e174"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_UPDATE_JA.txt": {
+      "bytes": 915,
+      "sha256": "4fc057758313fb190b5cd701fac01a5b1a598cbbc34c19d4b9d2c70079a75848"
+    },
+    "manuscript_v64_coauthor_20261221/source/README_UPLOAD_JA.txt": {
+      "bytes": 2841,
+      "sha256": "a46fe84ea29aa85d79f1b90f38bf714a0fb4fb0729fbd2418e52b7adf922fe8f"
+    },
+    "manuscript_v64_coauthor_20261221/source/REVISION_MANIFEST.json": {
+      "bytes": 9915,
+      "sha256": "6a0ea2ec0261ecb3b9b75226d410affe2f6a1ab6b87bd667e61059f921850ee1"
+    },
+    "manuscript_v64_coauthor_20261221/source/SHA256SUMS": {
+      "bytes": 10292,
+      "sha256": "9f2134bc71f9980e1c6db5f1de0512fead164e6470b9fd70c8819902649fc75e"
+    },
+    "manuscript_v64_coauthor_20261221/source/ThAr_resolution_summary.csv": {
+      "bytes": 386,
+      "sha256": "9c79f0613962a96306e1da1e18e03ca7a6a48d1223e319ee5000f70968e36e37"
+    },
+    "manuscript_v64_coauthor_20261221/source/V1405Cas_layoutfix.tex": {
+      "bytes": 179558,
+      "sha256": "ec8e676dac8804ca585a1f5759c2343f62636d516c8a14917c793b5ef323df6b"
+    },
+    "manuscript_v64_coauthor_20261221/source/VALIDATION.json": {
+      "bytes": 43099,
+      "sha256": "8a75d6017890dfdbff442d74b2e44e40df2fbf9ac2d2f893a7583ef3ce285ad8"
+    },
+    "manuscript_v64_coauthor_20261221/source/WORDING_REVISION.json": {
+      "bytes": 711,
+      "sha256": "7bbcd88b8b9cf0b6e41e48d20089816a0001111a693f0694185e09ea853b5b65"
+    },
+    "manuscript_v64_coauthor_20261221/source/abstract.tex": {
+      "bytes": 1687,
+      "sha256": "0905055364eb0d3d4353a1d5e304db8f4565513c8b01187174f05f00fd587116"
+    },
+    "manuscript_v64_coauthor_20261221/source/abundance_uncertainties.tex": {
+      "bytes": 6552,
+      "sha256": "2a01c583e561b4d9ef3e05176b2346de3b885810ec833a14c6f1131f71553975"
+    },
+    "manuscript_v64_coauthor_20261221/source/appendix_absorption_evolution.tex": {
+      "bytes": 2698,
+      "sha256": "068272c819117a70819a66a1f68fbed74b3744eccbe1b82344cd56cc2f8bdf68"
+    },
+    "manuscript_v64_coauthor_20261221/source/appendix_density_velocity.tex": {
+      "bytes": 13527,
+      "sha256": "3c15a85d9209f5113e58c6a5b67dd093a78f816baf66b065b2f21f1621589d1d"
+    },
+    "manuscript_v64_coauthor_20261221/source/atomic_data_appendix.tex": {
+      "bytes": 3551,
+      "sha256": "b4b5de0d46b854d14f2accf2073f9a301dfae7af66d45bd04f2840914b959a05"
+    },
+    "manuscript_v64_coauthor_20261221/source/atomic_reference_map.csv": {
+      "bytes": 1223,
+      "sha256": "b480fc373c3eb30e5d97acf6cdcf8dccdb6206a3eb518a1c89cf54af5801c17e"
+    },
+    "manuscript_v64_coauthor_20261221/source/build.sh": {
+      "bytes": 234,
+      "sha256": "d7c82c77ee83917e021e183fdef45226fad0654620abf7ed8aaaf687ea78487d"
+    },
+    "manuscript_v64_coauthor_20261221/source/chapter4.tex": {
+      "bytes": 19006,
+      "sha256": "3ec431aaedd210ea6c0b1b2f8ea26bc9d0c9a9637fdec340e797d1ccc3fc07c6"
+    },
+    "manuscript_v64_coauthor_20261221/source/chapter5.tex": {
+      "bytes": 11078,
+      "sha256": "59b35608922eb3b96378f42100a61187edff9401f314d0d230821d40aabcf29b"
+    },
+    "manuscript_v64_coauthor_20261221/source/cog_parameter_comparison.csv": {
+      "bytes": 951,
+      "sha256": "3757588cf52fa8978f8761dffcbebe530b329a7b6082584b591ca488de47cf8e"
+    },
+    "manuscript_v64_coauthor_20261221/source/comparison_ew_appendix.tex": {
+      "bytes": 1281,
+      "sha256": "321a47a746ab3bfa066ddb4db24cce3b09575a80dd595ebf2d10a7ed807cf0d2"
+    },
+    "manuscript_v64_coauthor_20261221/source/conclusions.tex": {
+      "bytes": 3312,
+      "sha256": "5195aad27952f7ce8d6af83e2b53b0dd56f3af8782227a6e10267744a02c7bb1"
+    },
+    "manuscript_v64_coauthor_20261221/source/covering_appendix.tex": {
+      "bytes": 2480,
+      "sha256": "a5cf74f7cd1b482c6b43bac1c14feeaf03a660fa48a6edba75acbcc05a496dfd"
+    },
+    "manuscript_v64_coauthor_20261221/source/diagnostic_lines.tex": {
+      "bytes": 36,
+      "sha256": "a829b209d17718bd2659d144165880049548d3eb7708786e0a61f08eb201c83e"
+    },
+    "manuscript_v64_coauthor_20261221/source/diagnostic_measurements.csv": {
+      "bytes": 1481,
+      "sha256": "a403f23b124eaf118732a7f22edfdaecc0cb2db4490cf5a10f2174ca5dbcbb13"
+    },
+    "manuscript_v64_coauthor_20261221/source/diagnostic_noise_source.csv": {
+      "bytes": 459,
+      "sha256": "9f2bb0afd76c16001479d49d7cc4d214cc29445fb081eaa17d441412eaef877c"
+    },
+    "manuscript_v64_coauthor_20261221/source/discussion.tex": {
+      "bytes": 8721,
+      "sha256": "4de7982ef5a0f0870829647ad7ad79ac37441503de9977800beab274fa371800"
+    },
+    "manuscript_v64_coauthor_20261221/source/excluded_lines.tex": {
+      "bytes": 422,
+      "sha256": "7c07a97867b486eb25cb8716944c811c8d75a63cb1ecfe43295196b4c948094b"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/FeII_model_residuals.pdf": {
+      "bytes": 18007,
+      "sha256": "353ae19e0d22304b8976e005304555630d8f8cc040aa5e265940f0391f42c2a8"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/Fig13_empirical_composition.pdf": {
+      "bytes": 26175,
+      "sha256": "6062b5eb1729ee821e33fae776a33c79946d14469f6a906325fda3261344f6f9"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/UV025_B1_Ca_rate_budget.pdf": {
+      "bytes": 21543,
+      "sha256": "b4bfe0a451590bd37f617668f67ee034d09ec3147d71510e95865aab0df3ae3f"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/UV025_B1_depth_profiles.pdf": {
+      "bytes": 18160,
+      "sha256": "7e3e46e874ac9f6e1e62f6b80e2e30eb2cfe4c7c78df3e66cef6094af9a01280"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/UV025_B1_total_rates.pdf": {
+      "bytes": 20172,
+      "sha256": "ffca26972e856b54f72a0d245f660dab257a19dabaf0c54383674fa6404985d2"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/UV025_incident_spectrum.pdf": {
+      "bytes": 30666,
+      "sha256": "100e1d746003adb11999cf36cf8593bb1bbf4ad05db96ef2ae53bc18ea7a1a23"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V1405Cas_AAVSO_lightcurve.pdf": {
+      "bytes": 35785,
+      "sha256": "5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V1405Cas_FeH_Balmer_diagnostic.pdf": {
+      "bytes": 36176,
+      "sha256": "5dd1ebe12bbd1fa54d30986c1c315819664783864fd03a0daab2010f1f64f452"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V1405Cas_HVC_Be_profile_comparison.pdf": {
+      "bytes": 95363,
+      "sha256": "3a4f57d5de693f071a96741303c9020bd2e3e5c4638fcc55988bb0c05a89b4e6"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V1405Cas_spectrum_overview.pdf": {
+      "bytes": 408319,
+      "sha256": "d5548450d57fb9bb3f8dba76480093ad01e5239460eea9ce6e3271547b5077e8"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V2944Oph_profiles_Be_CoG.pdf": {
+      "bytes": 478399,
+      "sha256": "636427b5a095ebbb4417df865d909c694e23a0c9c6021680a9c9296085cbf040"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V339Del_38d_profiles_Be_CoG.pdf": {
+      "bytes": 100297,
+      "sha256": "9aab5a95389c89ac8ca57ebeb0912b49d04ad9d74324096d1e15af556967fddf"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V339Del_profiles_Be_CoG.pdf": {
+      "bytes": 124383,
+      "sha256": "fc64b83ba8706783a330ba3521269c9db29bfe662bac88f9e1618881f8be8738"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/V5668Sgr_profiles_Be_CoG.pdf": {
+      "bytes": 519522,
+      "sha256": "d5bed2aa28721af951a0eca2b2138e7758b44a0b6451db5c1b7be1258bdb0f96"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/absorption_four_epochs.pdf": {
+      "bytes": 82419,
+      "sha256": "0a58216ddb1e003c633efccc6d1ecf1049b247b2b12ed29eebe47f5404dfbdd1"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/be.pdf": {
+      "bytes": 33317,
+      "sha256": "62988b88e2dcdadb051ca2a0194aa0354fa2946ff217d6d24ca16ccbedef4010"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/be_empirical_B1.pdf": {
+      "bytes": 20007,
+      "sha256": "1942ca486bd367a71e3038adad58ead8c0345848aac24102fec544711663becf"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/cloudy_ionization.pdf": {
+      "bytes": 26075,
+      "sha256": "c536a6141960278b7771785de3b98793be59660931db085c2ee371e944082ec3"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/cog.pdf": {
+      "bytes": 27533,
+      "sha256": "17148aa3aadd7592da01be9bb2d23a406d7228299eb2221293c4efbee89c8b22"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/cog_empirical_CaHK_MgI.pdf": {
+      "bytes": 42399,
+      "sha256": "ce5692211d222f4566d7ace7d804548238e5b5d742f5b13a05271b3a276f0dfd"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/cog_residual_diagnostics.pdf": {
+      "bytes": 33430,
+      "sha256": "088400105840ec223690074cb464e6c87d7e2cb17c5218e950d1cb33fa2bc3ea"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/common_FeII_level_comparison.pdf": {
+      "bytes": 26781,
+      "sha256": "8e2fd44d7dd387a995520076cff963658eb732eaeed5f6584259893c98ebb89b"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/comparison_novae_abundance_patterns.pdf": {
+      "bytes": 29223,
+      "sha256": "bac201646d8a8e540b74b7fc014373ffd0afaba8f2082065e1c95f8895d80750"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/composition_empirical_UV025.pdf": {
+      "bytes": 18190,
+      "sha256": "2d3ce7746042acc1163efef4ef7383795f02c6e9212f8ff95ff5c235a12941e1"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/composition_observational_errors.pdf": {
+      "bytes": 29075,
+      "sha256": "7fc6884e09d3239722b7862b69b276431739254c3097664ee97ed194ff8a8b98"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/covering_profiles.pdf": {
+      "bytes": 23035,
+      "sha256": "1d72574e4ca02d2d235a95ffb2bcf68e200c36363eeda60d7088b7bee425fef2"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/covering_sensitivity.pdf": {
+      "bytes": 21332,
+      "sha256": "1988c36d0033f05b44734cfd8c68855d3756cdaa31735d1e250e0ed020014a81"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/density_robustness_controls.pdf": {
+      "bytes": 46761,
+      "sha256": "b8a1857488ed40df1bb9fc035793238a36e261e6c1e7e31b013a6f72eebae4b6"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/depth_profiles.pdf": {
+      "bytes": 21877,
+      "sha256": "9335d86d09a8b5b373d514942e748a60e68bf65d70d8a1b0f3512769ca506f15"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/diagnostic_overlay.pdf": {
+      "bytes": 312360,
+      "sha256": "3358c523ccb409c7eecf90f92e0fe177ea87f7e9537a4983c786424eb1b909e2"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/doublet_width_sensitivity.pdf": {
+      "bytes": 31188,
+      "sha256": "b08b9d731bf4f143b0ee1579efd74ce831ad3d79e2c1832d0b3343e1a7da7a81"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/empirical_abundance_pattern.pdf": {
+      "bytes": 31695,
+      "sha256": "9e606ecbbd6b4c0b45cc0bd4eb4abf6690e712161dd9bfd4e630958cf49b42d5"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/empirical_abundance_pattern.png": {
+      "bytes": 329902,
+      "sha256": "df9fe23982a7a2943fa45ec5dea1901499b4620bfc02cbf56a47776c1000e657"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/empirical_cog_residual_diagnostics.pdf": {
+      "bytes": 28567,
+      "sha256": "f198a01f29ca51b2f9138ce9d0b029e89511c721aad068fd44726531faf09bc2"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/empirical_doublet_ew_comparison.pdf": {
+      "bytes": 18425,
+      "sha256": "3426dcafd2456420a01bda1a53576c580a23f75b18c54140245a57d3bc7fe11e"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/empirical_uncertainty_propagation.pdf": {
+      "bytes": 19223,
+      "sha256": "903f74509fcb6e8dae29e4bfe431800f87c955e75c71f90b0f779367795a39c4"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/metal_overlay.pdf": {
+      "bytes": 234180,
+      "sha256": "9f45487697133cbe323cda6778ce3894bb3af4ff1298e3104a31c56b5278f5d6"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/prescribed_density_profiles.pdf": {
+      "bytes": 41000,
+      "sha256": "e707351b3077ccc6a129ffc4c97f9d76ea025c692ae30a283f80a7cf6206a33b"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/saha_ionization.pdf": {
+      "bytes": 30246,
+      "sha256": "3009b144f8a0c3e8858fc0406f748d15d849c40f18054d27bf9546f7c8a856c1"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/uv025_b1_ionization_correction.pdf": {
+      "bytes": 21119,
+      "sha256": "82891ac1470030d8be3cde74b4eeb02f5f1454da7eabde79a979600c6603e31c"
+    },
+    "manuscript_v64_coauthor_20261221/source/fig/velocity.pdf": {
+      "bytes": 143142,
+      "sha256": "097cbc0d348a0268206fe82e4f77eafdc6338141b8005bcd498b4dbea663c504"
+    },
+    "manuscript_v64_coauthor_20261221/source/main_changes.diff": {
+      "bytes": 3511,
+      "sha256": "81ff13bed0263c5090aeb37782d0d1422f6d60f0116dba8e9f4589032dda8bc4"
+    },
+    "manuscript_v64_coauthor_20261221/source/pasj02.cls": {
+      "bytes": 177827,
+      "sha256": "3bd3be598b26eada88aae3543e6f29579f06efb986a02436340c0474b2195d4c"
+    },
+    "manuscript_v64_coauthor_20261221/source/pdflatex32.fls": {
+      "bytes": 204,
+      "sha256": "1d75557f0ff2efb365c1b098c40eaedb3268b932e85bbd5220388bed836e3b32"
+    },
+    "manuscript_v64_coauthor_20261221/source/primary109_measurements_references.csv": {
+      "bytes": 83363,
+      "sha256": "0f83558d15b448441a9f9b31d6cf6a14bf860d99ba0245acfd5a74f4f13d323e"
+    },
+    "manuscript_v64_coauthor_20261221/source/primary_lines.tex": {
+      "bytes": 309,
+      "sha256": "97cb420927519a0a1ff5d16db22549fe09fe4f0d3dcc76308cbcacefe8d9bf08"
+    },
+    "manuscript_v64_coauthor_20261221/source/references.bib": {
+      "bytes": 15642,
+      "sha256": "873c771ad0869dab9be1964435bd889b253fb812d9b05d77f10286bb2ea6f3ee"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/Three_nova_EW_measurements.csv": {
+      "bytes": 13638,
+      "sha256": "87130a5f16b91be6f45a45e0b59f952dcf8ad775ae5b1f75241454bf20f17f43"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/abundance_results118.tex": {
+      "bytes": 1910,
+      "sha256": "2ebb9e43168b95143a79f99766438206c7b680a41473e56cf1f917105f06db60"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/balmer_sensitivity.tex": {
+      "bytes": 1572,
+      "sha256": "6582d54645972385e351a8166e36d7d898e2f1b99cc061044341cae1afff0c88"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/be_mass_fraction_comparison.tex": {
+      "bytes": 4716,
+      "sha256": "8daa706ac965cd9383f1aa51e0454e585a8ea1d5467b5fef1906bb0ad2a92c3a"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/cog_baseline_compact.tex": {
+      "bytes": 650,
+      "sha256": "eb4b89c63c187030f7214ec14fadc1c7f971144a762f7337a9d217a3ed583a27"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/common_fe_levels.csv": {
+      "bytes": 1232,
+      "sha256": "465f04658d0224845dd43646ebcb02105a028f0702667512e177def9535b5750"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/common_fe_levels.tex": {
+      "bytes": 1826,
+      "sha256": "669beb8f7d520066e8f63301b5bd35f25599a02125aa4a958eb3950a3f2fa20f"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/comparison_ew.tex": {
+      "bytes": 8123,
+      "sha256": "3acc357ebec21c35becdb46818cda412ac629e6d695a589210501515b0322915"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/comparison_ratios.tex": {
+      "bytes": 1063,
+      "sha256": "69184a4de4ae0e886ba88138c08f7f21d0f51f6cc4f8e2b98b16f1b849a94ecf"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/comparison_saha_density_trials.tex": {
+      "bytes": 1260,
+      "sha256": "33d9b4380acc6e064f1845707ee3373ed93197b06c57bb2d35b26ca9fb96e597"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/diagnostic_lines.csv": {
+      "bytes": 9705,
+      "sha256": "7255cd7dd4a97794a8acba055d55174a8076b3145ab6f6c67506dd66986fe7fe"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/diagnostic_lines.tex": {
+      "bytes": 2925,
+      "sha256": "e9418c4b88b80e6734f9f46cb190597bdab1f5784b7b2851749b63d07779e8d5"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/excluded_lines.csv": {
+      "bytes": 99519,
+      "sha256": "1a0152534b0b93e5ce4dc79d0fe025b38238ec396e361bde038e061d88dfd4c2"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/excluded_lines.tex": {
+      "bytes": 6790,
+      "sha256": "95568666c392a9a29ca391d0bc434899128f3ec3c84b91f546f3d716aa820e1f"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/fe_column_contrasts.tex": {
+      "bytes": 1196,
+      "sha256": "5b4819af53f981f6201f5bd5c98432a0283ff5be0081fdc97b9b49a833bdc09a"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/fixed_column_controls.csv": {
+      "bytes": 3056,
+      "sha256": "00aef513baad56178abbaa3fbb936ca2d241157238ab9d2a2f524eee83d8d286"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/inference_scope.tex": {
+      "bytes": 1402,
+      "sha256": "751abffc816fe632f8be3f4c7ae485cb695445548d3c7b35fae92e985f224178"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/model_constraint_status.csv": {
+      "bytes": 1332,
+      "sha256": "aec8b227d1ca3a80f7b91a8a4b9f0d170e1e622047ff065ec202d298cf4ecd02"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/model_constraint_status.tex": {
+      "bytes": 3320,
+      "sha256": "b36d63932848d003ae4b8e80cb4e2458983a8c74edd82d69565bc18c27f0259b"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/primary_lines.csv": {
+      "bytes": 109194,
+      "sha256": "0dc03ace1a84ca72356f3e55b6a9e22ebdd3eb23021b38bbf73f20d1ca79cbfd"
+    },
+    "manuscript_v64_coauthor_20261221/source/tables/primary_lines.tex": {
+      "bytes": 13760,
+      "sha256": "e3e02ed8e7d29b90e005322654bcc53c94a3f6b93752a14b54c552674d227712"
+    },
+    "manuscript_v64_coauthor_20261221/source/uv025_spectrum_appendix.tex": {
+      "bytes": 2713,
+      "sha256": "a27f99ee1de738c46f499872fbbb2891b725fb37d86e72a83208343988e6cdd4"
+    },
+    "manuscript_v64_coauthor_20261221/source/v339del_38d_appendix.tex": {
+      "bytes": 1866,
+      "sha256": "eb59a1f14bc19d784770cd5b3a5bc1c0c1fcb023b18cfc8b98028e55f1e85f52"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/BLUE_CHANGE_MANIFEST.json": {
+      "bytes": 74,
+      "sha256": "0efad084eb3fc767e1659fb40925331e00d56ebbc81053ef2e61c73da68643e6"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/BLUE_VALIDATION.json": {
+      "bytes": 201,
+      "sha256": "22b55c86127f7b5adee7ba53a32c0190fef1850073e22e7908437d3cd419a9ba"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/Be_background_source.csv": {
+      "bytes": 576,
+      "sha256": "f3451ddb904876cdafdb920854e2c6be4c2adb6482399773d6159890345bbb80"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/EW_master.csv": {
+      "bytes": 47961,
+      "sha256": "87e4cdc380b8e2378af52aaa6124530a5cb2a0111383f4b00a1e3e5233c5ff09"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_4panel_JA.md": {
+      "bytes": 16656,
+      "sha256": "cc745f6c15880beb4163e01800ff4df0f976612900179c8232fbbfe299d7b39e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_BE_CONSISTENCY_JA.txt": {
+      "bytes": 425,
+      "sha256": "1df43a0eea95497d051b5c9df485f803eec304e7e60807fb3a5419584955c94a"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_BLUE.txt": {
+      "bytes": 620,
+      "sha256": "fa46d0c822a9cbcb8e147746884ad557b4bbca2c79e690b6e3d43de32cb67bf1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_DIAGNOSTIC_REVIEW_JA.txt": {
+      "bytes": 970,
+      "sha256": "26bb259626d3cdb0083e77f341782e1fd2ecc3f8d8a2aa87c190ec0b93b237bd"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_EMPIRICAL_DOUBLETS_JA.txt": {
+      "bytes": 387,
+      "sha256": "b5f6116a590225b5a3d68346dba3709ba086e20e7917aea5522cd1d7440c2013"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_EMPIRICAL_RESIDUALS_JA.txt": {
+      "bytes": 255,
+      "sha256": "5eb1a5de2f80187e269a118683fa7037bdae97e9787c1a872c14d8cd01df8f0b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_FIGURE_ORDER_JA.txt": {
+      "bytes": 581,
+      "sha256": "2becb123612806ae26e8c2e6848647827ad8ef4c394c59a077646054853002ed"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_JA.md": {
+      "bytes": 2207,
+      "sha256": "b3a92090d25d49febfca31ee67da083332550cd6ee76f052d19ec7afa913f6a5"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_JA.txt": {
+      "bytes": 2622,
+      "sha256": "f1e6f51b5683033043b1e742fb0200a0c6422c1eb98edbe56f2eb8a7e810b524"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_MERGED_JA.txt": {
+      "bytes": 2448,
+      "sha256": "d949c5ebbdcb664d26fbe2c84df191dd941e4e1022bb3ca168d6bd45e4dd5195"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_REVISED_UV025_JA.txt": {
+      "bytes": 636,
+      "sha256": "8e4b409bd50259e710ae015276f21b7f013dd9ea573e6f0ca4a416b46ec4e174"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_UPDATE_JA.txt": {
+      "bytes": 915,
+      "sha256": "4fc057758313fb190b5cd701fac01a5b1a598cbbc34c19d4b9d2c70079a75848"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/README_UPLOAD_JA.txt": {
+      "bytes": 2841,
+      "sha256": "a46fe84ea29aa85d79f1b90f38bf714a0fb4fb0729fbd2418e52b7adf922fe8f"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/REVISION_MANIFEST.json": {
+      "bytes": 9915,
+      "sha256": "6a0ea2ec0261ecb3b9b75226d410affe2f6a1ab6b87bd667e61059f921850ee1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/SHA256SUMS": {
+      "bytes": 10287,
+      "sha256": "1b81b630e7eb2394312ff166129a3ae99f332b2c5d80067e9dd9faf987232c7d"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/ThAr_resolution_summary.csv": {
+      "bytes": 386,
+      "sha256": "9c79f0613962a96306e1da1e18e03ca7a6a48d1223e319ee5000f70968e36e37"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/V1405Cas_changes_blue.tex": {
+      "bytes": 179994,
+      "sha256": "567fe575fd2f6b372344a21593c1765a9e5bb1f2607e7d3665f9082127fe1d51"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/VALIDATION.json": {
+      "bytes": 43099,
+      "sha256": "8a75d6017890dfdbff442d74b2e44e40df2fbf9ac2d2f893a7583ef3ce285ad8"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/WORDING_REVISION.json": {
+      "bytes": 711,
+      "sha256": "7bbcd88b8b9cf0b6e41e48d20089816a0001111a693f0694185e09ea853b5b65"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/abstract.tex": {
+      "bytes": 1687,
+      "sha256": "0905055364eb0d3d4353a1d5e304db8f4565513c8b01187174f05f00fd587116"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/abundance_uncertainties.tex": {
+      "bytes": 6552,
+      "sha256": "2a01c583e561b4d9ef3e05176b2346de3b885810ec833a14c6f1131f71553975"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/appendix_absorption_evolution.tex": {
+      "bytes": 2698,
+      "sha256": "068272c819117a70819a66a1f68fbed74b3744eccbe1b82344cd56cc2f8bdf68"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/appendix_density_velocity.tex": {
+      "bytes": 13527,
+      "sha256": "3c15a85d9209f5113e58c6a5b67dd093a78f816baf66b065b2f21f1621589d1d"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/atomic_data_appendix.tex": {
+      "bytes": 3596,
+      "sha256": "cc0d401ac4d1189dbf518cc050a9ed5d2f78719262bdc4758da04af4b6b7cbe0"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/atomic_reference_map.csv": {
+      "bytes": 1223,
+      "sha256": "b480fc373c3eb30e5d97acf6cdcf8dccdb6206a3eb518a1c89cf54af5801c17e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/build.sh": {
+      "bytes": 243,
+      "sha256": "6d7a10d577309b9fee6a44cd0389379222673596ced7831dd41c678ff4c73312"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/chapter4.tex": {
+      "bytes": 19006,
+      "sha256": "3ec431aaedd210ea6c0b1b2f8ea26bc9d0c9a9637fdec340e797d1ccc3fc07c6"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/chapter5.tex": {
+      "bytes": 11078,
+      "sha256": "59b35608922eb3b96378f42100a61187edff9401f314d0d230821d40aabcf29b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/cog_parameter_comparison.csv": {
+      "bytes": 951,
+      "sha256": "3757588cf52fa8978f8761dffcbebe530b329a7b6082584b591ca488de47cf8e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/comparison_ew_appendix.tex": {
+      "bytes": 1281,
+      "sha256": "321a47a746ab3bfa066ddb4db24cce3b09575a80dd595ebf2d10a7ed807cf0d2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/conclusions.tex": {
+      "bytes": 3312,
+      "sha256": "5195aad27952f7ce8d6af83e2b53b0dd56f3af8782227a6e10267744a02c7bb1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/covering_appendix.tex": {
+      "bytes": 2480,
+      "sha256": "a5cf74f7cd1b482c6b43bac1c14feeaf03a660fa48a6edba75acbcc05a496dfd"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/diagnostic_lines.tex": {
+      "bytes": 36,
+      "sha256": "a829b209d17718bd2659d144165880049548d3eb7708786e0a61f08eb201c83e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/diagnostic_measurements.csv": {
+      "bytes": 1481,
+      "sha256": "a403f23b124eaf118732a7f22edfdaecc0cb2db4490cf5a10f2174ca5dbcbb13"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/diagnostic_noise_source.csv": {
+      "bytes": 459,
+      "sha256": "9f2bb0afd76c16001479d49d7cc4d214cc29445fb081eaa17d441412eaef877c"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/discussion.tex": {
+      "bytes": 8721,
+      "sha256": "4de7982ef5a0f0870829647ad7ad79ac37441503de9977800beab274fa371800"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/excluded_lines.tex": {
+      "bytes": 422,
+      "sha256": "7c07a97867b486eb25cb8716944c811c8d75a63cb1ecfe43295196b4c948094b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/FeII_model_residuals.pdf": {
+      "bytes": 18007,
+      "sha256": "353ae19e0d22304b8976e005304555630d8f8cc040aa5e265940f0391f42c2a8"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/Fig13_empirical_composition.pdf": {
+      "bytes": 26175,
+      "sha256": "6062b5eb1729ee821e33fae776a33c79946d14469f6a906325fda3261344f6f9"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/UV025_B1_Ca_rate_budget.pdf": {
+      "bytes": 21543,
+      "sha256": "b4bfe0a451590bd37f617668f67ee034d09ec3147d71510e95865aab0df3ae3f"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/UV025_B1_depth_profiles.pdf": {
+      "bytes": 18160,
+      "sha256": "7e3e46e874ac9f6e1e62f6b80e2e30eb2cfe4c7c78df3e66cef6094af9a01280"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/UV025_B1_total_rates.pdf": {
+      "bytes": 20172,
+      "sha256": "ffca26972e856b54f72a0d245f660dab257a19dabaf0c54383674fa6404985d2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/UV025_incident_spectrum.pdf": {
+      "bytes": 30666,
+      "sha256": "100e1d746003adb11999cf36cf8593bb1bbf4ad05db96ef2ae53bc18ea7a1a23"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V1405Cas_AAVSO_lightcurve.pdf": {
+      "bytes": 35785,
+      "sha256": "5d0ce780304014153358a920d51e949fb236f07ccaa511d622084e3285a70e8b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V1405Cas_FeH_Balmer_diagnostic.pdf": {
+      "bytes": 36176,
+      "sha256": "5dd1ebe12bbd1fa54d30986c1c315819664783864fd03a0daab2010f1f64f452"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V1405Cas_HVC_Be_profile_comparison.pdf": {
+      "bytes": 95363,
+      "sha256": "3a4f57d5de693f071a96741303c9020bd2e3e5c4638fcc55988bb0c05a89b4e6"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V1405Cas_spectrum_overview.pdf": {
+      "bytes": 408319,
+      "sha256": "d5548450d57fb9bb3f8dba76480093ad01e5239460eea9ce6e3271547b5077e8"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V2944Oph_profiles_Be_CoG.pdf": {
+      "bytes": 478399,
+      "sha256": "636427b5a095ebbb4417df865d909c694e23a0c9c6021680a9c9296085cbf040"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V339Del_38d_profiles_Be_CoG.pdf": {
+      "bytes": 100297,
+      "sha256": "9aab5a95389c89ac8ca57ebeb0912b49d04ad9d74324096d1e15af556967fddf"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V339Del_profiles_Be_CoG.pdf": {
+      "bytes": 124383,
+      "sha256": "fc64b83ba8706783a330ba3521269c9db29bfe662bac88f9e1618881f8be8738"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/V5668Sgr_profiles_Be_CoG.pdf": {
+      "bytes": 519522,
+      "sha256": "d5bed2aa28721af951a0eca2b2138e7758b44a0b6451db5c1b7be1258bdb0f96"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/absorption_four_epochs.pdf": {
+      "bytes": 82419,
+      "sha256": "0a58216ddb1e003c633efccc6d1ecf1049b247b2b12ed29eebe47f5404dfbdd1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/be.pdf": {
+      "bytes": 33317,
+      "sha256": "62988b88e2dcdadb051ca2a0194aa0354fa2946ff217d6d24ca16ccbedef4010"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/be_empirical_B1.pdf": {
+      "bytes": 20007,
+      "sha256": "1942ca486bd367a71e3038adad58ead8c0345848aac24102fec544711663becf"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/cloudy_ionization.pdf": {
+      "bytes": 26075,
+      "sha256": "c536a6141960278b7771785de3b98793be59660931db085c2ee371e944082ec3"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/cog.pdf": {
+      "bytes": 27533,
+      "sha256": "17148aa3aadd7592da01be9bb2d23a406d7228299eb2221293c4efbee89c8b22"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/cog_empirical_CaHK_MgI.pdf": {
+      "bytes": 42399,
+      "sha256": "ce5692211d222f4566d7ace7d804548238e5b5d742f5b13a05271b3a276f0dfd"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/cog_residual_diagnostics.pdf": {
+      "bytes": 33430,
+      "sha256": "088400105840ec223690074cb464e6c87d7e2cb17c5218e950d1cb33fa2bc3ea"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/common_FeII_level_comparison.pdf": {
+      "bytes": 26781,
+      "sha256": "8e2fd44d7dd387a995520076cff963658eb732eaeed5f6584259893c98ebb89b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/comparison_novae_abundance_patterns.pdf": {
+      "bytes": 29223,
+      "sha256": "bac201646d8a8e540b74b7fc014373ffd0afaba8f2082065e1c95f8895d80750"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/composition_empirical_UV025.pdf": {
+      "bytes": 18190,
+      "sha256": "2d3ce7746042acc1163efef4ef7383795f02c6e9212f8ff95ff5c235a12941e1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/composition_observational_errors.pdf": {
+      "bytes": 29075,
+      "sha256": "7fc6884e09d3239722b7862b69b276431739254c3097664ee97ed194ff8a8b98"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/covering_profiles.pdf": {
+      "bytes": 23035,
+      "sha256": "1d72574e4ca02d2d235a95ffb2bcf68e200c36363eeda60d7088b7bee425fef2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/covering_sensitivity.pdf": {
+      "bytes": 21332,
+      "sha256": "1988c36d0033f05b44734cfd8c68855d3756cdaa31735d1e250e0ed020014a81"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/density_robustness_controls.pdf": {
+      "bytes": 46761,
+      "sha256": "b8a1857488ed40df1bb9fc035793238a36e261e6c1e7e31b013a6f72eebae4b6"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/depth_profiles.pdf": {
+      "bytes": 21877,
+      "sha256": "9335d86d09a8b5b373d514942e748a60e68bf65d70d8a1b0f3512769ca506f15"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/diagnostic_overlay.pdf": {
+      "bytes": 312360,
+      "sha256": "3358c523ccb409c7eecf90f92e0fe177ea87f7e9537a4983c786424eb1b909e2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/doublet_width_sensitivity.pdf": {
+      "bytes": 31188,
+      "sha256": "b08b9d731bf4f143b0ee1579efd74ce831ad3d79e2c1832d0b3343e1a7da7a81"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/empirical_abundance_pattern.pdf": {
+      "bytes": 31695,
+      "sha256": "9e606ecbbd6b4c0b45cc0bd4eb4abf6690e712161dd9bfd4e630958cf49b42d5"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/empirical_abundance_pattern.png": {
+      "bytes": 329902,
+      "sha256": "df9fe23982a7a2943fa45ec5dea1901499b4620bfc02cbf56a47776c1000e657"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/empirical_cog_residual_diagnostics.pdf": {
+      "bytes": 28567,
+      "sha256": "f198a01f29ca51b2f9138ce9d0b029e89511c721aad068fd44726531faf09bc2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/empirical_doublet_ew_comparison.pdf": {
+      "bytes": 18425,
+      "sha256": "3426dcafd2456420a01bda1a53576c580a23f75b18c54140245a57d3bc7fe11e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/empirical_uncertainty_propagation.pdf": {
+      "bytes": 19223,
+      "sha256": "903f74509fcb6e8dae29e4bfe431800f87c955e75c71f90b0f779367795a39c4"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/metal_overlay.pdf": {
+      "bytes": 234180,
+      "sha256": "9f45487697133cbe323cda6778ce3894bb3af4ff1298e3104a31c56b5278f5d6"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/prescribed_density_profiles.pdf": {
+      "bytes": 41000,
+      "sha256": "e707351b3077ccc6a129ffc4c97f9d76ea025c692ae30a283f80a7cf6206a33b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/saha_ionization.pdf": {
+      "bytes": 30246,
+      "sha256": "3009b144f8a0c3e8858fc0406f748d15d849c40f18054d27bf9546f7c8a856c1"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/uv025_b1_ionization_correction.pdf": {
+      "bytes": 21119,
+      "sha256": "82891ac1470030d8be3cde74b4eeb02f5f1454da7eabde79a979600c6603e31c"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/fig/velocity.pdf": {
+      "bytes": 143142,
+      "sha256": "097cbc0d348a0268206fe82e4f77eafdc6338141b8005bcd498b4dbea663c504"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/main_changes.diff": {
+      "bytes": 3511,
+      "sha256": "81ff13bed0263c5090aeb37782d0d1422f6d60f0116dba8e9f4589032dda8bc4"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/pasj02.cls": {
+      "bytes": 177827,
+      "sha256": "3bd3be598b26eada88aae3543e6f29579f06efb986a02436340c0474b2195d4c"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/pdflatex32.fls": {
+      "bytes": 204,
+      "sha256": "1d75557f0ff2efb365c1b098c40eaedb3268b932e85bbd5220388bed836e3b32"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/primary109_measurements_references.csv": {
+      "bytes": 83363,
+      "sha256": "0f83558d15b448441a9f9b31d6cf6a14bf860d99ba0245acfd5a74f4f13d323e"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/primary_lines.tex": {
+      "bytes": 309,
+      "sha256": "97cb420927519a0a1ff5d16db22549fe09fe4f0d3dcc76308cbcacefe8d9bf08"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/references.bib": {
+      "bytes": 15642,
+      "sha256": "873c771ad0869dab9be1964435bd889b253fb812d9b05d77f10286bb2ea6f3ee"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/Three_nova_EW_measurements.csv": {
+      "bytes": 13638,
+      "sha256": "87130a5f16b91be6f45a45e0b59f952dcf8ad775ae5b1f75241454bf20f17f43"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/abundance_results118.tex": {
+      "bytes": 1910,
+      "sha256": "2ebb9e43168b95143a79f99766438206c7b680a41473e56cf1f917105f06db60"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/balmer_sensitivity.tex": {
+      "bytes": 1572,
+      "sha256": "6582d54645972385e351a8166e36d7d898e2f1b99cc061044341cae1afff0c88"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/be_mass_fraction_comparison.tex": {
+      "bytes": 4716,
+      "sha256": "8daa706ac965cd9383f1aa51e0454e585a8ea1d5467b5fef1906bb0ad2a92c3a"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/cog_baseline_compact.tex": {
+      "bytes": 650,
+      "sha256": "eb4b89c63c187030f7214ec14fadc1c7f971144a762f7337a9d217a3ed583a27"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/common_fe_levels.csv": {
+      "bytes": 1232,
+      "sha256": "465f04658d0224845dd43646ebcb02105a028f0702667512e177def9535b5750"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/common_fe_levels.tex": {
+      "bytes": 1826,
+      "sha256": "669beb8f7d520066e8f63301b5bd35f25599a02125aa4a958eb3950a3f2fa20f"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/comparison_ew.tex": {
+      "bytes": 8123,
+      "sha256": "3acc357ebec21c35becdb46818cda412ac629e6d695a589210501515b0322915"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/comparison_ratios.tex": {
+      "bytes": 1063,
+      "sha256": "69184a4de4ae0e886ba88138c08f7f21d0f51f6cc4f8e2b98b16f1b849a94ecf"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/comparison_saha_density_trials.tex": {
+      "bytes": 1260,
+      "sha256": "33d9b4380acc6e064f1845707ee3373ed93197b06c57bb2d35b26ca9fb96e597"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/diagnostic_lines.csv": {
+      "bytes": 9705,
+      "sha256": "7255cd7dd4a97794a8acba055d55174a8076b3145ab6f6c67506dd66986fe7fe"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/diagnostic_lines.tex": {
+      "bytes": 2940,
+      "sha256": "949813a01ffca0052dd7cb5370c22f4161dc145108e026ddbb082dd7b092ec3f"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/excluded_lines.csv": {
+      "bytes": 99519,
+      "sha256": "1a0152534b0b93e5ce4dc79d0fe025b38238ec396e361bde038e061d88dfd4c2"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/excluded_lines.tex": {
+      "bytes": 6790,
+      "sha256": "95568666c392a9a29ca391d0bc434899128f3ec3c84b91f546f3d716aa820e1f"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/fe_column_contrasts.tex": {
+      "bytes": 1196,
+      "sha256": "5b4819af53f981f6201f5bd5c98432a0283ff5be0081fdc97b9b49a833bdc09a"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/fixed_column_controls.csv": {
+      "bytes": 3056,
+      "sha256": "00aef513baad56178abbaa3fbb936ca2d241157238ab9d2a2f524eee83d8d286"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/inference_scope.tex": {
+      "bytes": 1402,
+      "sha256": "751abffc816fe632f8be3f4c7ae485cb695445548d3c7b35fae92e985f224178"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/model_constraint_status.csv": {
+      "bytes": 1332,
+      "sha256": "aec8b227d1ca3a80f7b91a8a4b9f0d170e1e622047ff065ec202d298cf4ecd02"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/model_constraint_status.tex": {
+      "bytes": 3320,
+      "sha256": "b36d63932848d003ae4b8e80cb4e2458983a8c74edd82d69565bc18c27f0259b"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/primary_lines.csv": {
+      "bytes": 109194,
+      "sha256": "0dc03ace1a84ca72356f3e55b6a9e22ebdd3eb23021b38bbf73f20d1ca79cbfd"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/tables/primary_lines.tex": {
+      "bytes": 13760,
+      "sha256": "e3e02ed8e7d29b90e005322654bcc53c94a3f6b93752a14b54c552674d227712"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/uv025_spectrum_appendix.tex": {
+      "bytes": 2713,
+      "sha256": "a27f99ee1de738c46f499872fbbb2891b725fb37d86e72a83208343988e6cdd4"
+    },
+    "manuscript_v64_coauthor_20261221/source_blue/v339del_38d_appendix.tex": {
+      "bytes": 1866,
+      "sha256": "eb59a1f14bc19d784770cd5b3a5bc1c0c1fcb023b18cfc8b98028e55f1e85f52"
+    },
+    "manuscript_v64_coauthor_20261221/validation.json": {
+      "bytes": 256,
+      "sha256": "01a13c8bcc65a0877cda738ae1849e9f3869aee6673b97b54fc6a7b871e3d6bd"
     }
   },
   "current_scientific_figure_commit": "aea3e97e29159bc03bdf1bb162749a8c6fa40926",
@@ -1269,5 +2185,7 @@
     "review": "manuscript_v64_short_title_20261219/source/whole_review_record/README.txt",
     "title": "Excitation and ionization constraints on ⁷Be abundances in classical novae: V1405 Cassiopeiae and three comparison novae",
     "revision": "shortened title and full-manuscript review"
-  }
+  },
+  "current_manuscript": "manuscript_v64_coauthor_20261221",
+  "current_manuscript_date": "2026-12-21"
 }

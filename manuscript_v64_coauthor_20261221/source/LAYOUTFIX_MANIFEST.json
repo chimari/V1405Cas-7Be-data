@@ -1,0 +1,12 @@
+{
+  "revision": "2026-12-21-P34fix",
+  "main_document": "V1405Cas_layoutfix.tex",
+  "base_attachment": "V1405_Cas__PASJ (3).zip",
+  "main_sha256": "ec8e676dac8804ca585a1f5759c2343f62636d516c8a14917c793b5ef323df6b",
+  "corrected_assets": [
+    "fig/velocity.pdf",
+    "fig/cog_empirical_CaHK_MgI.pdf",
+    "fig/diagnostic_overlay.pdf",
+    "tables/diagnostic_lines.tex"
+  ]
+}

@@ -1,0 +1,1199 @@
+% Overleaf layout revision: 2026-12-21-P34fix
+\documentclass{pasj02}
+% Use the maintained tabular implementation with the PASJ class.
+\usepackage{array}
+% Remove a non-register float entry left by the legacy PASJ insert allocator
+% with modern LaTeX, then provide space for the diagnostic figures/catalogues.
+\makeatletter
+\def\pasj@validfreelist{}
+\begingroup
+\def\@elt#1{\ifdefined#1\ifx#1\relax\else\@cons\pasj@validfreelist#1\fi\fi}
+\@freelist
+\global\let\@freelist\pasj@validfreelist
+\endgroup
+\makeatother
+\extrafloats{32}
+\usepackage{placeins}
+\usepackage{amsmath}
+\usepackage{url}
+% Use a standard scalable typewriter font for portable compilation.
+\usepackage{courier}
+\usepackage[switch,mathlines]{lineno}
+\jyear{2026}\Received{}\Accepted{}
+\newcommand{\beiso}{\ensuremath{{}^{7}{\rm Be}}}
+\newcommand{\liiso}{\ensuremath{{}^{7}{\rm Li}}}
+\newcommand{\panel}[3]{\begin{figure*}[tp]\centering\includegraphics[width=0.91\linewidth,height=.65\textheight,keepaspectratio]{fig/#1}\par\raggedright\caption{#2}\label{#3}\end{figure*}}
+
+\newcommand{\singlepanel}[3]{\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig/#1}\par\raggedright\caption{#2}\label{#3}\end{figure}}
+\newcommand{\largepanel}[4][.78]{\begin{figure*}[!tp]\centering\includegraphics[width=\textwidth,height=#1\textheight,keepaspectratio]{fig/#2}\par\raggedright\caption{#3}\label{#4}\end{figure*}}
+\newcommand{\comparisonpanel}[4][.78]{\begin{figure*}[!tp]\centering\includegraphics[width=\textwidth,height=#1\textheight,keepaspectratio]{fig/#2}\par\raggedright\caption{#3}\label{#4}\end{figure*}}
+% Use the PASJ caption margins to align the caption with the table rules.
+\newsavebox{\manuscripttable}
+\newcommand{\aligntablecaption}[1]{%
+  \tableleftskip=\dimexpr(\linewidth-#1)/2\relax
+  \tablerightskip=\the\tableleftskip\space plus 1fil\relax
+}
+% Keep PASJ table-note margins while preventing inherited centring/word stretching.
+\newcommand{\lefttablenote}{%
+  \raggedright
+  \leftskip=\tableleftskip
+  \rightskip=\tablerightskip
+  \advance\rightskip by 0pt plus 1fil
+  \parfillskip=0pt plus 1fil
+}
+\begin{document}
+\title{Excitation and ionization constraints on \textsuperscript{7}Be abundances in classical \mbox{novae:} V1405 Cassiopeiae and three comparison novae}
+\author{Akito \textsc{Tajitsu}\altaffilmark{1}, Akira \textsc{Arai}\altaffilmark{2}, Kenta \textsc{Taguchi}\altaffilmark{3}, Hideyo \textsc{Kawakita}\altaffilmark{4}, Yoshiharu \textsc{Shinnaka}\altaffilmark{4}, and Wako \textsc{Aoki}\altaffilmark{5}}
+\email{akito.tajitsu@nao.ac.jp}
+\altaffiltext{1}{Subaru Telescope Okayama Branch, National Astronomical Observatory of Japan, National Institutes of Natural Sciences, 3037-5 Honjo, Kamogatacho, Asakuchi, Okayama, 719-0232 Japan}
+\altaffiltext{2}{Subaru Telescope, National Astronomical Observatory of Japan, National Institutes of Natural Sciences, 650 North A\' ohoku Place, Hilo, HI, 96720, U.S.A.}
+\altaffiltext{3}{Okayama Observatory, Kyoto University, 3037-5 Honjo, Kamogatacho, Asakuchi, Okayama 719-0232, Japan}
+\altaffiltext{4}{Koyama Space Science Institute, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan}
+\altaffiltext{5}{National Astronomical Observatory of Japan, National Institutes of Natural Sciences, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan}
+\KeyWords{novae, cataclysmic variables --- stars: abundances --- line: profiles}
+\maketitle
+\begin{abstract}
+We analyse Subaru/HDS spectra of V1405 Cas at $\Delta t\simeq100$ d after discovery. A joint curve of growth (CoG) for 118 metal lines provides an empirical excitation benchmark for the $-793$ km s$^{-1}$ absorber. Separate \beiso\ II and Ca II fits give a ground-level column ratio of 0.591 at covering fraction $C_f=0.80$. In V5668 Sgr, V2944 Oph and V339 Del, \beiso\ II relative to every shared measured Fe II lower level exceeds the V1405 Cas value, without extrapolating unmeasured Fe II populations. Scaling only Be back to discovery for decay gives contrasts of 16--60, 26--34 and 11--49, respectively. These ratios remain conditional on profiles, covering, backgrounds and atomic data. We then examine their conversion to elemental abundances. No abundance-converged model is demonstrated to reproduce the continuum, detailed absorption profiles and sampled level populations simultaneously. The Cloudy UV025 reference meets integrated Fe/Balmer criteria but overpredicts the directly viewed optical continuum; optically normalized constant-density trials underpredict Fe I cores. Fixed-composition peaked-density controls improve absolute Fe I cores but retain Fe II deficits. Within the prescribed populations, illumination and Fe normalization, CoG-based Saha and UV025 non-LTE conversions give observing-epoch \beiso/Fe of $1.41\times10^{-5}$ and $1.09\times10^{-5}$, with ground-level-to-total Be factors of 1.48 and 1.00, respectively. Their factor-of-1.30 difference partly reflects compensating corrections and does not bound abundance uncertainty. Trace Ca II permits large Be/Ca corrections whose value for the actual absorber remains undetermined. The comparison novae lack reliable Fe I density constraints, and their tested non-LTE slabs fail Fe II excitation. The present diagnostics select no unique LTE abundance, and no revised non-LTE abundance is established. Component measurements leave total ejecta lithium yields undetermined.
+\end{abstract}
+\pagewiselinenumbers
+\section{Introduction}
+Classical novae synthesize radioactive \beiso\ through $^{3}{\rm He}(\alpha,\gamma)\beiso$, followed by electron-capture decay to \liiso, making them potential contributors to Galactic lithium \citep{h96}. Blueshifted \beiso\ II absorption near 3130\,\AA\ first established this production channel in V339 Del \citep{t15}. Further reports include V5668 Sgr and V2944 Oph \citep{t16,m16}, V407 Lup \citep{izzo18}, V838 Her \citep{selvelli18}, Nova Mus 2018 and ASASSN-18fv \citep{molaro20}, V5669 Sgr \citep{arai21}, V6595 Sgr \citep{m22}, two Small Magellanic Cloud novae \citep{izzo22smc}, and the recurrent nova RS Oph \citep{molaro23rs}. Quantifying their contribution requires reliable abundances as well as secure identifications.
+
+Many abundance estimates use Ca II K as a reference for the \beiso\ II doublet in the same velocity component. Converting equivalent widths into elemental abundances requires accounting for blends, saturation, partial covering, and the fractions of Be and Ca in the observed ions and lower levels. Some published abundances exceed nucleosynthesis predictions \citep{m16,c20}, making these corrections consequential.
+
+\citet{c20} showed that preferential ionization of Ca II could reduce the Be abundance inferred for V5668 Sgr. \citet{m22} found that this correction depends strongly on density and the incident radiation field and questioned whether the conditions needed for a large correction applied to that absorber. PHOENIX calculations also highlight the effects of departures from local thermodynamic equilibrium (LTE), blending, and saturation on Li I and Be II line formation in expanding ejecta \citep{s20}. Narrow absorption systems with many low-ionization metal lines provide a way to test excitation and ionization within a selected velocity component \citep{williams08}.
+
+Proposed origins for narrow nova absorbers include pre-existing circumbinary gas \citep{williams08}, nova outflows \citep{aydi20}, and shocked shells \citep{hk22}. V1405 Cas (Nova Cas 2021) showed a prolonged photometric plateau and evolving absorption systems \citep{v23}. Interferometric observations suggest delayed ejection of the bulk of the envelope \citep{a26}. Subaru/HDS spectra obtained about 100 days after discovery reveal a narrow low-velocity component (LVC) at $-793$ km s$^{-1}$ and broader absorption at more negative velocities. Similar kinematic distinctions occur in V2659 Cyg \citep{arai16} and V1452 Tau \citep{taj26tau}. We focus the excitation, ionization and abundance analyses on this LVC at $\Delta t\simeq100$ d.
+
+The numerous metal lines in this LVC permit a joint curve-of-growth (CoG) analysis using an empirical optical-depth template, extending the method used for Y and Zr in V1452 Tau \citep{taj26tau}. We compare this excitation benchmark and its conditional LTE/Saha conversion with non-LTE fits to observed lower-level columns. Weak Fe I and high-order Balmer lines, analysed separately from the joint CoG, provide additional population tests alongside Fe II. Section~\ref{sec:observations} describes the spectra and absorption measurements, and section~\ref{sec:cog} presents the CoG and diagnostic-line analyses. Section~\ref{sec:ionization} specifies the photoionization models and abundance-fitting procedure; section~\ref{sec:abundance-results} presents their depth structure and abundance comparisons. Section~\ref{sec:uncertainties} assesses shared observational uncertainties and method-dependent sensitivities, while section~\ref{sec:discussion} discusses the ionization corrections, illumination and absorber origin.
+
+We also reanalyse selected absorbers in V5668 Sgr, V2944 Oph and V339 Del \citep{t15,t16}. Section~\ref{sec:comparison-novae} compares \beiso\ II with shared measured Fe II lower levels before considering total-ion extrapolations and conditional elemental conversions. Only Be columns are decay-scaled back to discovery. Section~\ref{sec:conclusions} summarizes the results and remaining limitations.
+
+Table~\ref{tab:inference-scope} distinguishes the observational constraints, conditional conversions and quantities left open in this analysis.
+
+\input{tables/inference_scope.tex}
+
+\section{Observations and absorption-line measurements}
+\label{sec:observations}
+\subsection{Pre-eruption counterpart}
+The quiescent counterpart is the variable CzeV3217 (Gaia DR3 2015451512907540480; $V\simeq15.6$) \citep{a26}. \citet{tag23} report $G=15.36$ and Pan-STARRS1 $g,r,i,z,y=15.67,15.46,15.44,15.36,15.32$, respectively. The colour and luminosity at the Gaia-based distance of $1.73^{+0.08}_{-0.07}$ kpc favour a nova-like accreting binary. Archival TESS photometry gives a period of $0.1883907\pm0.0000048$ d (4.52 h) \citep{tag23}.
+
+\subsection{HDS spectra and photometric context}
+We observed V1405 Cas on 2021 June 26 UT with Subaru/HDS \citep{nog02}, at $\Delta t\simeq100$ d, where $\Delta t$ is measured from discovery on 2021 March 18.4236 UT. The quantitative excitation, ionization and abundance analyses of V1405 Cas below use this observation. Table~\ref{tab:obs} lists the observing epochs, exposures and instrument settings. The two June settings supply the near-UV and optical metal lines for the joint CoG; Ub covers \beiso\ II and Ca II H/K, and Yb covers Na I and Mg I 5183. Auxiliary HDS spectra at $\Delta t=36.2$, 148.0 and 255.9 d (Yd, I2b and Yb, respectively) are used only for the descriptive profile comparison in appendix~\ref{app:absorption-evolution}.
+
+\citet{habtie26} report $t_2\simeq165$ d (a two-magnitude decline from optical maximum), Balmer P Cygni profiles through day 339 and coronal emission by day 371. The $\Delta t\simeq100$ d spectrum thus samples the prolonged absorption phase, before the later supersoft X-ray phase \citep{ou25}.
+
+\begin{table*}[t]
+\caption{Subaru/HDS observations of V1405 Cas used for the abundance analysis and profile comparisons.}
+\label{tab:obs}
+\centering\small
+\begin{tabular}{lccrccc}
+\hline
+Date (UT) & $\Delta t$ (d) & Setting & $t_{\rm exp}$ (s) & Slit (arcsec) & Binning & Range (\AA)\\
+\hline
+2021 Apr 23 & 36.2  & Yd  & 120  & $0.45\times4.40$ & $2\times2$ & 4025--6781\\
+2021 Jun 26 & 100.2 & Ub  & 2100 & $0.60\times4.40$ & $2\times2$ & 3017--4632\\
+2021 Jun 26 & 100.1 & Yb  & 120  & $0.60\times4.40$ & $2\times2$ & 4111--6865\\
+2021 Aug 13 & 148.0 & I2b & 600  & $0.30\times3.60$ & $1\times1$ & 3520--6238\\
+2021 Nov 29 & 255.9 & Yb  & 150  & $1.00\times4.40$ & $4\times4$ & 4107--6859\\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+$\Delta t$ is measured from discovery on 2021 March 18.4236 UT using the representative MJD retained in each reduced header. The two June rows use their setting-specific MJDs. June supplies the abundance analysis; the other epochs are used for the descriptive comparison in appendix~\ref{app:absorption-evolution}. The June exposures are $7\times300$ s (Ub) and $2\times60$ s (Yb). For the auxiliary spectra, $t_{\rm exp}$ is the \texttt{EXPTIME} value recorded in the supplied merged product; individual exposure sequences are not reconstructed from those headers.
+
+Ranges are approximate nonzero extents of the merged spectra and contain internal gaps and masks. The main CCD gaps are 5339--5448\,\AA\ (April Yd), 3750--3792\,\AA\ (June Ub), 5436--5519\,\AA\ (June Yb), 4827--4918\,\AA\ (August I2b) and 5431--5515\,\AA\ (November Yb). Output sampling intervals are 0.02370, 0.01784, 0.02420, 0.01038 and 0.04836\,\AA, respectively.
+\end{tabnote}
+\end{table*}
+
+\begin{table}[t]
+\caption{Internal wavelength calibration and ThAr resolving power for the 2021 June 26 spectra.}
+\label{tab:thar}
+\centering\small
+\begin{tabular}{lrrr}
+\hline
+Detector & $\sigma_\lambda$ (\AA) & $n$ & $R_{50}$ [$R_{16}$--$R_{84}$]\\
+\hline
+Ub-blue & 0.0017 & 78 & 62700 [59300--64600]\\
+Ub-red  & 0.0016 & 131 & 61500 [57400--64100]\\
+Yb-blue & 0.0012 & 117 & 62000 [57600--65200]\\
+Yb-red  & 0.0026 & 84 & 61900 [57100--64600]\\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+$\sigma_\lambda$ is the internal rms wavelength-fit residual. For $n$ isolated lamp lines, $R_{50}$ is the median resolving power and $R_{16}$--$R_{84}$ describes the line-to-line spread.
+\end{tabnote}
+\end{table}
+
+We reduced the June spectra with standard IRAF echelle procedures, subtracting a two-dimensional fit to inter-order scattered light before extraction. The residual inter-order background was consistent with zero. We corrected detector nonlinearity following \citet{taj10}. We used HD 176871 in both settings to identify telluric absorption and to correct the instrumental response of the merged spectra. The response correction approximates the standard-star spectrum with a single-temperature blackbody appropriate to its spectral type, giving a relative flux scale. The approximation introduces uncertainty in the continuum shape across and shortward of the Balmer jump.
+
+We checked the broad continuum shape at wavelengths longer than about 3500\,\AA\ using Gaia DR3 XP spectra of the nearby standards HD 217943 for Ub and HD 217086 for Yb. We measured equivalent widths from the original merged spectra using local backgrounds (subsection~\ref{sec:ew}). The photometrically normalized slab models use independent $V$-band photometry (subsection~\ref{sec:cloudy-grid}).
+
+For the June spectra, the rms about a linear background gives S/N per output sample of about 85, 430 and 370 in Ub at 3133--3135, 3929--3931 and 4491--4493\,\AA, and 210 and 310 in Yb at 4491--4493 and 5904--5906\,\AA. These estimates include weak unresolved structure and correlations from resampling.
+
+For the June spectra, Gaussian widths of isolated, moderate-intensity ThAr lines give median FWHMs of 4.8--4.9 km s$^{-1}$ and $R\simeq62000$ (table~\ref{tab:thar}). The lamp and nova can illuminate the slit differently. The narrow Ca II H/K (Ub) and Na I D (Yb) absorptions have heliocentric centroids near $-13$ km s$^{-1}$ (figure~\ref{vel}d,e). We fit linear backgrounds over $[-40,-30]$ and $[+5,+14]$ km s$^{-1}$ and weight the centroids by positive absorption deficits over $[-25,0]$ km s$^{-1}$. Their agreement supports a common interstellar absorber and provides a relative check between settings. An absolute zero point requires an independent velocity reference.
+
+Figure~\ref{lc} marks all four HDS epochs and shows the June observations (100.14--100.18 d after discovery) in detail. For the compact slabs (subsection~\ref{sec:cloudy-grid}), we use $V=7.293$, the median of nine transformed AAVSO measurements taken by FJQ at 10:14--10:18 UT on June 26. These data precede the first HDS exposure at 13:32 UT by about three hours. The later Swift UVW1 points provide a qualitative check given the epoch difference and bright limit. Figure~\ref{overview} shows the HDS spectra.
+\singlepanel{V1405Cas_AAVSO_lightcurve.pdf}{Photometry since discovery on 2021 March 18.4236 UT. (a) Daily AAVSO $V$, taking the median of each observer's daily median. Shading marks the interval in (b). Coloured vertical markers locate April 23, June 26, August 13 and November 29 UT, with the colours used in figure~\ref{fig:absorption-four-epochs}. The June marker is the midpoint of the HDS interval in (b). (b) AAVSO $BVRI$ and the HDS observing window (vertical band). Filled optical points are transformed to the standard system. Crosses are Swift UVW1 readout-streak values four days after HDS \citep{a26}, brighter than the calibration limit of 8.86 Vega mag \citep{page13streak}.
+\par Alt text: The visual light curve fluctuates for about 200 days before a sustained decline. Coloured markers locate four HDS epochs in 2021. A close-up shows optical brightening around the June spectroscopy and two ultraviolet measurements four days later.}{lc}
+\begin{figure*}[!t]\centering\makebox[\textwidth][c]{\includegraphics[width=1.075\textwidth,trim=0 20 0 20,clip]{fig/V1405Cas_spectrum_overview.pdf}}\par\raggedright\caption{Subaru/HDS spectra from 2021 June 26 UT in heliocentric air wavelengths, scaled by the median positive flux of each setting (Ub in a,b and Yb in c,d). Blue marks the 118 transitions entering the joint CoG fit (primary sample), red marks 16 additional features analysed separately (diagnostic sample), and gray marks 63 excluded transitions at $-793$ km s$^{-1}$ (subsection~\ref{sec:line-samples}). The excluded transitions represent the 60 documented feature groups in appendix~\ref{app:excluded}. Green marks locate He I near $-1100$ km s$^{-1}$. Black and green bars span $\pm793$ km s$^{-1}$ around Balmer and He I rest wavelengths, respectively. Ticks labelled H16 and H15 in (a) mark the LVC positions used for the joint $N(n=2)$ fit (subsection~\ref{sec:cloudy-grid}). The H$\alpha$ peak lies above the plotted flux range in panel (d).
+\par Alt text: Four stacked wavelength strips show a dense forest of narrow absorptions in the near ultraviolet and strong Balmer and helium emission farther to the red. H16 and H15 are marked in the top strip.}\label{overview}\end{figure*}
+
+\subsection{Velocity components and profile comparison}
+\label{sec:velocity-components}
+A sharp core near $-793$ km s$^{-1}$ defines the low-velocity component (LVC; figure~\ref{vel}), the focus of the abundance analysis. Fe II 5018 shows broad absorption from about $-1500$ to $-1000$ km s$^{-1}$, with counterparts in other Fe II lines, H I and Ca II K. We refer to this broad absorption as the high-velocity component (HVC). The Ca II K minimum is near $-1175$ km s$^{-1}$. He I shows a distinct absorption minimum near $-1125$ km s$^{-1}$. 
+
+The auxiliary spectra show a broad Fe II trough near $-1000$ km s$^{-1}$ at $\Delta t=36.2$ d. By $\Delta t=148.0$ d, the $-793$ km s$^{-1}$ absorption has weakened while narrow minima remain near $-823$ km s$^{-1}$; the latter feature is no longer clearly discernible at $\Delta t=255.9$ d (appendix~\ref{app:absorption-evolution}).
+\largepanel{velocity.pdf}{Heliocentric profiles of H I (a), He I (b), Fe II (c), Ca II (d), Na I (e), Fe I (f), V II 3093 and 3102 (g), and \beiso\ II (h), with blends retained. Gray horizontal lines mark the offset unit-flux levels. The Fe I panel uses an expanded intensity scale. The dotted and gray dashed vertical lines mark the LVC at $-793$ km s$^{-1}$ and zero velocity. The pale band ($-1500$ to $-1000$ km s$^{-1}$) marks broad absorption in Fe II 5018, with counterparts in other Fe II lines, H I and Ca II K. Green dashed lines mark the He I and Ca II K minima at $-1125$ and $-1175$ km s$^{-1}$, respectively. Purple ticks indicate expected LVC positions of neighbouring doublet members, H$\epsilon$ and Cr II.
+\par Alt text: Eight velocity panels show a narrow absorption near minus 793 kilometres per second in multiple species. Hydrogen, singly ionized iron and calcium also show broad absorption farther to the blue.}{vel}
+We model the LVC gas projected against the nova pseudo-photosphere with a line-of-sight slab (subsection~\ref{sec:cloudy-grid}).
+
+The depth-scaled metal profiles are compared in figure~\ref{metalshape}; figure~\ref{diagshape} compares Ca II, Na I, Fe I and V II with the metal mean.
+\largepanel[.76]{metal_overlay.pdf}{LVC profiles of the 118 metal lines used in the joint CoG fit (primary sample). Panels (a)--(e) show Fe II (38), Ti II (35), Cr II (36), Mn II (4) and Ni II (5), and (f) compares the ion means. Profiles are locally normalized and scaled to unit maximum absorption depth over $-810$ to $-780$ km s$^{-1}$, then interpolated to a 0.5 km s$^{-1}$ grid without realignment or smoothing. Thin curves show individual lines, coloured dashed curves in (a)--(e) and solid curves in (f) show ion means, and black shows the equal-weight mean of all 118 lines. The gray band is the 16th--84th percentile line-to-line spread. Highlighted lines are Fe II 4923.927, 5018.440 and 5169.033\,\AA\ in (a), and Cr II 3120.359 and 3124.973\,\AA\ in (c). The blue band marks $-850$ to $-825$ km s$^{-1}$ (subsection~\ref{sec:blue-opacity}); the dotted line marks $-793$ km s$^{-1}$. Blends are retained. Panel (g) shows the unit-integral opacity template in the LVC frame, derived from 48 unscaled weak-line profiles at $C_f=0.8$ (subsection~\ref{sec:empirical-cog}).
+\par Alt text: Five metal ions have sharply aligned absorption cores. Their profiles differ in the blue wing. The bottom panel shows the weak-line opacity template with a longer blue tail.}{metalshape}
+\begin{figure*}[!t]\centering\includegraphics[width=\textwidth,height=.68\textheight,keepaspectratio]{fig/diagnostic_overlay.pdf}\par\raggedright\caption{Selected profiles from the additional diagnostic sample, excluded from the joint CoG fit. Scaling, the metal-line mean (black), percentile band (gray) and blue-wing interval follow figure~\ref{metalshape}. Panels (a)--(d) show Ca II K and H and Na I D2 and D1; see subsection~\ref{sec:na-background} for the He I emission background. Panel (e) shows three individual Fe I lines. Panel (f) shows the observed and Cr-corrected V II 3093 profiles (solid and dashed blue, respectively; subsection~\ref{sec:diagnostic-transitions}), 3102 (orange) and 3517 (green). The adopted background A for 3517 uses LVC-relative windows $[-100,-80]$ and $[40,60]$ km s$^{-1}$; background B samples neighbouring blue-side absorption. Depth scaling amplifies noise and background errors in weak lines.
+\par Alt text: Six panels compare diagnostic lines to the mean metal profile. Calcium and sodium show blue shoulders, while the neutral iron profiles have little absorption in the same wing interval.}\label{diagshape}\end{figure*}
+
+\subsection{Local backgrounds and equivalent widths}
+\label{sec:ew}
+We fit a linear local background $F_{\rm bg}$ in inspected intervals on either side of each line, including broad emission where present. With $I(\lambda)=F(\lambda)/F_{\rm bg}(\lambda)$, the signed heliocentric EW is
+\begin{equation}
+ W_{\rm hel}=\int_{\lambda_1}^{\lambda_2}[1-I(\lambda)]\,d\lambda .
+\end{equation}
+The tabulated rest-frame width removes the bulk LVC Doppler factor: $W_\lambda=W_{\rm hel}/D_{\rm LVC}$, where $D_{\rm LVC}=[(1+v_{\rm LVC}/c)/(1-v_{\rm LVC}/c)]^{1/2}$ and $c$ is the speed of light. Rest wavelengths and the measured spectrum are both expressed in air wavelengths. The velocity displays use $v_{\rm helio}=c(q^2-1)/(q^2+1)$, with $q=\lambda/\lambda_0$ for a transition of rest wavelength $\lambda_0$.
+Pixels above the fitted background contribute negatively to the integral.
+
+We determine the integration windows from strong, relatively isolated lines and use fixed windows for weaker lines to avoid tracking noise. With $u=v_{\rm helio}-v_{\rm LVC}$ and $v_{\rm LVC}=-793$ km s$^{-1}$, the 118 primary transitions use two windows: 93 lines are integrated over $-57\leq u\leq+28$ km s$^{-1}$ and 25 over $-60\leq u\leq+35$ km s$^{-1}$. The primary subset of the canonical electronic EW table (\texttt{EW\_master.csv}, appendix~\ref{app:primary}) lists the adopted blue and red background windows and the EW integration limits for each transition. We retain alternative backgrounds for sensitivity tests. We measure EWs before the depth scaling used for display in figures~\ref{metalshape} and \ref{diagshape}. For the 118 primary transitions, the CoG calculation uses the same background and integration windows as the EW measurements. The \beiso\ II EWs come from the individual line profiles recovered by fitting the Be--Cr blend (subsection~\ref{sec:be-ca-columns}). For the primary lines, appendix~\ref{app:primary} gives conditional EW noise including sample correlations and local-background fitting, alongside an independent-sample control. Section~\ref{sec:uncertainties} discusses additional systematic uncertainties.
+
+\section{Curve-of-growth diagnostics and LTE abundance estimates}
+\label{sec:cog}
+\subsection{Line samples and atomic data}
+\label{sec:line-samples}
+We use the term \emph{primary sample} for the transitions whose EWs determine the common excitation temperature and five ionic normalizations in the joint CoG fit. The \emph{diagnostic sample} consists of 16 additional measured features analysed separately, with zero weight in that six-parameter fit. These are working labels for this analysis: they describe fit membership, not atomic transition types, a line-strength threshold or a ranking of astrophysical importance.
+
+The primary sample comprises 118 transitions: 38 Fe II, 35 Ti II, 36 Cr II, four Mn II and five Ni II (figure~\ref{metalshape}; appendix~\ref{app:primary}). Each must have identifiable LVC absorption, a usable local background and an EW attributable to a single transition, which may include multiple velocity subcomponents. Selection uses the spectra and blend assessment independently of the fitted CoG. Strong resonance lines, neutral-species diagnostics and features requiring explicit blend decomposition are treated separately.
+
+Appendix~\ref{app:excluded} lists excluded absorption features and distinguishes tentative identifications and candidate contaminants. Non-detections and low-S/N records without evidence of absorption are retained only in the selection ledger.
+
+The transition registry draws on VALD \citep{rya15} and linemake \citep{placco21}; appendix~\ref{app:primary} identifies the oscillator-strength sources. Appendix~\ref{app:atomic-repro} documents checks against the original Ti II and Cr II tables and the current RU calculations. The adopted Mn II 3488 strength uses the experimental value carried by VALD, while the other three use the recommended values of \citet{dh11}. The Ni II strengths are semi-empirical \citep{clear26}.
+% Table integration 2026-11-04: 118 primary, 16 diagnostic, 63 excluded transition records.
+% Downstream reference updated to 118 lines / 26 reclosed accepted models, 2026-11-09.
+% Historical109 audit: 29 L17 Cr II values checked; current table contains 31 L17 entries.
+% The 10 RU transitions in archived109 match current author SRON distributions;
+% historical VALD-version identity remains unproven. All 28 W13 Ti II gf values pass original
+% electronic Table 4 checks, including the 6 previously pending additions.
+% Ward2023 supplies independently verified alternatives for 3 RU Cr II lines;
+% their adopted values and the reference solution are unchanged.
+
+\subsection{Empirical opacity template and joint curve of growth}
+\label{sec:empirical-cog}
+
+Transitions sharing a lower level constrain a common level column without specifying the populations of other levels. To connect different lower levels in the joint CoG, we use an effective Boltzmann excitation distribution. The joint CoG supplies an observational excitation benchmark and quantifies saturation within the adopted profile prescription. Its total-ion columns additionally require extrapolation to unmeasured levels; no LTE ionization balance is assumed.
+
+We select 48 weak lines (17 Fe II, 18 Ti II and 13 Cr II) with $1-\min I(v)\leq0.15$ over heliocentric velocities of $-810$ to $-780$ km s$^{-1}$. Using locally normalized profiles before display scaling and $C_f=0.8$ (appendix~\ref{app:covering}), we compute $\tau_{\rm app}(v)=-\ln[(I(v)-1+C_f)/C_f]$. Each profile is divided by its optical-depth integral over $-60$ to $+40$ km s$^{-1}$ relative to the LVC. We average these profiles, zero negative values and values outside the interval, and normalize the template $\phi(v)$ to unit integral (figure~\ref{metalshape}g).
+
+The optical depth of transition $i$ is $S_i\phi_i(v)$ and its normalized intensity is $1-C_f+C_f\exp[-S_i\phi_i(v)]$. Here $\phi_i=\phi$ for a single transition; for the four Mn II lines we sum shifted templates weighted by the normalized relative hyperfine strengths. The velocity-integrated optical depth is
+\begin{equation}
+ S_i=1.497\times10^{-15}\sqrt{\pi}\,
+ \lambda_i(gf)_i\frac{N_j}{U_j(T_{\rm ex})}
+ \exp\!\left[-\frac{\chi_i}{k_{\rm B}T_{\rm ex}}\right],
+\end{equation}
+where $S_i$ is in km s$^{-1}$, $\lambda_i$ in \AA, and $\chi_i$ and $k_{\rm B}T_{\rm ex}$ in eV. For ion $j$, $N_j$ is the total ionic column in cm$^{-2}$ and $U_j$ its partition function. For each predicted EW, we fit a linear baseline to the model flux in the observed sideband windows, normalize the model flux by that baseline, and integrate over the adopted EW window, retaining the Mn II hyperfine components. The CoG objective compares these model EWs with the fixed measured EWs.
+
+The six fitted parameters are one common excitation temperature and five ionic amplitudes $A_j=N_j/U_j(T_{\rm ex})$. We minimize
+\begin{equation}
+Q(T_{\rm ex},\{A_j\})=\sum_{i=1}^{118}
+\left[\log_{10}\frac{W_{i,\rm model}(T_{\rm ex},A_{j(i)})}{W_{i,\rm obs}}\right]^2,
+\label{eq:cog-objective}
+\end{equation}
+where $j(i)$ identifies the ion of transition $i$. Each line has equal weight in log EW; $Q$ is not an error-normalized $\chi^2$. The same objective follows from residuals in $\log_{10}(W_\lambda/\lambda)$ because the wavelength cancels for each model-to-observation ratio. Temperature and amplitudes are fitted simultaneously, without imposing ionic or solar abundance ratios.
+
+We retain $C_f=0.80$ as a fixed empirical baseline for comparison with the existing line fits and model responses. At $C_f=0.80$, the fit gives $T_{\rm ex}=12146$ K. We interpolate the adopted Korg partition functions in $\ln U$ versus $\ln T$ with PCHIP and convert each fitted amplitude through $N_j=A_jU_j(T_{\rm ex})$ (appendix~\ref{app:atomic-repro}). Table~\ref{tab:cog-baseline} summarizes the resulting ionic columns. The excitation temperature describes the fitted level distribution and is not by itself a measurement of the electron kinetic temperature.
+
+The adopted covering fraction does not reproduce every line core: Fe II 5018 formally requires $C_f\geq0.82$, and the multiplet core-depth ordering also conflicts with the common-covering model (appendix~\ref{app:covering}). The tests below assess EW-fit sensitivity; they do not resolve these profile inconsistencies.
+
+\input{tables/cog_baseline_compact.tex}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=\textwidth]{fig/cog_empirical_CaHK_MgI.pdf}
+\par\raggedright\caption{Empirical CoG for 118 primary lines entering the joint fit (left) and 16 additional diagnostic features excluded from that fit (right) at $C_f=0.8$ and $T_{\rm ex}=12146$ K. The black curve uses the full template support; coloured ticks use each feature's measurement windows. Lower panels show observed minus predicted $\log_{10}(W_\lambda/\lambda)$. White-filled symbols mark diagnostic measurements. The \beiso\ II EWs come from the tied blend fit using background B1 and consequently have zero residual by construction. Ca II uses a joint H/K fit; Na I uses a joint D1/D2 fit for display. Mg I uses a joint fit for display, with 3838\,\AA\ treated as a blend of three transitions.
+\par Alt text: The primary metal lines trace the rising and flattening curve of growth on the left. Diagnostic lines are plotted separately on the right with their own residuals.}
+\label{cog}
+\end{figure*}
+
+\subsection{Residuals of the joint CoG fit}
+\label{sec:cog-consistency}
+The rms of $r_i=\log_{10}(W_{i,\rm obs}/W_{i,\rm model})$ is 0.0853 dex overall and 0.104, 0.090, 0.065, 0.019 and 0.046 dex for Fe II, Ti II, Cr II, Mn II and Ni II, respectively. These empirical-fit residuals are observed minus modeled in logarithmic units.
+
+For Fe II, Ti II and Cr II, the Spearman coefficients are $-0.13$, $+0.07$ and $+0.27$ versus lower-level energy, and $+0.03$, $-0.43$ and $-0.60$ versus model reduced EW (figure~\ref{cogres}). Stronger predicted Ti II and Cr II lines tend to have more negative residuals. Since the model EW also enters $r_i$, the ranks describe the fitted sample. Backgrounds, atomic data and opacity-profile differences can contribute to these trends. Rebuilding the same 48-weak-line template at $C_f=0.82$--1.00 and refitting the CoG gives rms 0.0858--0.0902 dex. A free-$C_f$ fit constrained to this interval reaches its lower boundary. At 0.82, the Ti II and Cr II strength correlations remain $-0.44$ and $-0.61$; a larger common covering fraction does not remove them.
+
+Fitting only the 48 template-forming weak Fe II, Ti II and Cr II lines gives $T_{\rm ex}=12178$ K and predicts the remaining 61 EWs with rms 0.087 dex. Five tests excluding whole lower-level groups from both the template and fit give a pooled prediction rms of 0.091 dex, compared with 0.088 dex when fitting all 109 lines of these three ions. The weak-line fit still overpredicts the stronger Ti II and Cr II EWs by 0.072 and 0.050 dex on average. These conditional prediction checks support an effective Boltzmann distribution as an observational benchmark; thermal LTE and the populations of unmeasured levels require separate assessment.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.88\textwidth]{fig/empirical_cog_residual_diagnostics.pdf}
+\par\raggedright\caption{Log-EW residuals for the primary Fe II, Ti II and Cr II lines versus lower-level energy (top) and model reduced EW (bottom). Dashed lines are unweighted linear fits; $\rho_{\rm S}$ is the within-ion Spearman coefficient.
+\par Alt text: Six scatter plots show little residual trend with excitation energy. Stronger predicted titanium and chromium lines tend to have smaller observed equivalent widths than the fit predicts.}
+\label{cogres}
+\end{figure*}
+
+\subsection{Additional diagnostic features}
+\label{sec:diagnostic-transitions}
+At fixed joint-fit parameters, we analyse the 16 diagnostic features separately (table~\ref{tab:diagnostics}). Figure~\ref{cog}b displays one normalization per species. Features can contain multiple transitions or share one fitted column. The Be II EWs derive from the tied blend fit (subsection~\ref{sec:be-ca-columns}); their zero residuals are by construction, not an independent excitation test.
+
+Be II, Ca II, Na I and Mg I supply observed ground- or lower-level columns for abundance inference. Fe I supplies the neutral-iron column for the LTE/Saha comparison and, together with the primary Fe II lines, tests the photoionization models. V II supplies provisional ionic and Saha comparisons. Thus diagnostic features provide quantitative constraints as well as consistency checks. The Balmer $n=2$ constraint is additional to this 16-feature sample.
+
+For Na I, the joint D1/D2 fit supplies the display normalization and the reference-slab target, while D1 alone supplies the ionic comparison (subsection~\ref{sec:doublet-check}). For Mg I, the joint 3838/5183 fit is used for display; the abundance target is the lower-level column inferred from 5183.604\,\AA\ alone.
+
+For V II we adopt background A at 3517 and the Cr-corrected EW at 3093 (54.0 m\AA, versus 63.1 m\AA\ from the uncorrected spectrum). Using only 3102 and 3517 with equal log-EW weights raises $\log[N(\mathrm{V~II})/U(T_{\rm ex})]$ by 0.028 dex.
+
+For the LTE comparison, we determine the Fe I normalization from a signed linear-EW fit to the five weak Fe I diagnostics, weighted by their measured EW variances, with the opacity shape, measurement windows, $C_f$ and $T_{\rm ex}$ fixed. It gives $\log_{10}[N({\rm Fe\,I})/U_{\rm FeI}]=11.0485$ and $\log_{10}[N({\rm Fe\,I})/{\rm cm}^{-2}]=12.984$ under the same excitation prescription. These lines remain outside the primary joint fit.
+
+\input{diagnostic_lines.tex}
+% V II precision audit: +0.572/+0.452 occur verbatim in user v2new.xy and round
+% to Wood2014 +0.57/+0.45. Working values retained; third-decimal accuracy unclaimed.
+% Other source mappings and comparison values are archived in the atomic audit.
+
+\subsection{Strong-doublet consistency}
+\label{sec:doublet-check}
+We fit a common ground-state column to each Ca II and Na I doublet with equal log-EW weights. Observed minus predicted EWs are $-10.1$ and $+5.1$ m\AA\ for Ca II K and H, and $-7.7$ and $+4.1$ m\AA\ for Na I D2 and D1. These residuals exceed the conditional measurement noise in table~\ref{tab:diagnostics}. We adopt the joint H/K column. For the Na I ionic comparison we use the weaker member, D1 alone. The joint D1/D2 result ($\log N_g=11.8764$ in cm$^{-2}$) supplies the reference slab target.
+
+\subsection{Na I on the He I emission background}
+\label{sec:na-background}
+The Na I LVC doublet lies on broad He I 5876 emission. A linear continuum fitted over 5810--5840 and 5910--5940\,\AA\ gives an emission excess of 38--39 per cent of the local background at D2 and 39 per cent at D1. Three continuum choices give similar excesses; the fraction behind the absorber remains uncertain.
+
+To examine the associated sensitivity, write the unabsorbed local background as $B=C+E$, where $C$ is the estimated continuum and $E$ is the emission excess. If the covered parts of both sources experience the same Na optical depth, the flux before instrumental convolution is
+\begin{equation}
+F=C+E-(C_c C+C_e E)(1-e^{-\tau}),
+\label{eq:na-background}
+\end{equation}
+where $C_c$ and $C_e$ are effective covering factors for the continuum and emission backgrounds. The effective covering of the combined background is $(C_c C+C_e E)/(C+E)$. Here $C_e$ summarizes both projected coverage and the fraction of emission behind the absorber; its value cannot be inferred from the emission strength alone. Under this shared-optical-depth prescription, the reference $C_f=0.80$ for Na I is an effective covering of the combined background, not a separate measurement of $C_c$ or $C_e$.
+
+\subsection{Be II and Ca II ground-state columns}
+\label{sec:be-ca-columns}
+The adopted \beiso\ II air wavelengths (3130.58356 and 3131.22811\,\AA) are hyperfine centres of gravity from \citet[table I, run I]{noer15}, converted using \citet{edlen66}. The fit uses those centres without resolving hyperfine structure. The adopted $\log gf=-0.178$ and $-0.479$ use the $^{9}$Be proxy of \citet{t15} and agree with \citet{fw10} and \citet{yan98} at the tabulated precision.
+
+We fit both \beiso\ II lines and Cr II 3132.05663\,\AA\ with shifted copies of the weak-line template at the LVC velocity. The optical depths sum before applying partial covering. We tie the velocity-integrated optical depths of the \beiso\ II doublet by their $gf\lambda$ ratio and fit one amplitude per ion. The resulting Be equivalent-width ratio depends on saturation. We minimize squared normalized-flux residuals with equal weights for 140 samples over 3121.655--3124.135\,\AA\ in heliocentric air wavelength.
+
+Background prescription B0 interpolates six 85th-percentile flux anchors. The adopted background B1 omits 3122.65--3122.76\,\AA\ between the Be lines, where absorption is possible. The fit overpredicts absorption on the Cr II red flank, where the data-minus-model residual reaches $+0.20$ (figure~\ref{be}c). Subsection~\ref{sec:blue-opacity} tests the Cr II amplitude and profile. The isolated rest-frame Be EWs over the template support are 85.00 and 45.69 m\AA\ (blue and red). For 512 paired noise draws at fixed background B1 and $C_f=0.8$, the 16th--84th percentiles are 83.16--86.38 and 44.69--46.45 m\AA.
+
+\singlepanel{be_empirical_B1.pdf}{\beiso\ II--Cr II fit at $C_f=0.8$ with five-anchor background B1. (a) Spectrum and combined fit. (b) Isolated profiles of \beiso\ II 3130 (blue), \beiso\ II 3131 (red), and Cr II (brown). (c) Data minus model.
+\par Alt text: Three panels show a fit to the blended near-ultraviolet absorption, two shallower beryllium components beside a deeper chromium component, and a prominent positive residual on the chromium red flank.}{be}
+
+For Ca II K and H, the total electronic strengths are derived from the measured reduced dipole matrix elements $D=4.115(13)\,ea_0$ \citep{meir20} and $2.8928(43)\,ea_0$ \citep{het15}, respectively. In atomic units the conversion is $gf=(2/3)\Delta E D^2$. The wavelength and isotope/HFS data follow \citet{murphy14}, with an assumed terrestrial isotope mixture. Historical wavelengths used to define the EW measurements are retained.
+
+At $C_f=0.80$, the blend fit using background B1 and the joint Ca II H/K fit give $\log N(\beiso\,{\rm II},g)=12.6312$ and $\log N({\rm Ca~II},g)=12.8599$, respectively ($N$ in cm$^{-2}$). These are the adopted columns for the reference photoionization calculation and give a ground-state \beiso\ II/Ca II ratio of 0.591. The tested background and profile prescriptions give ratios of 0.411--0.638 at fixed $C_f=0.80$ (subsection~\ref{sec:blue-opacity}). Background B0 with the reference template gives $\log N(\beiso\,{\rm II},g)=12.5516$, or $-0.0796$ dex relative to background B1. Subsection~\ref{sec:background-systematics} discusses covering-fraction sensitivity, H/K residuals and possible emission filling.
+
+\subsection{The high-velocity component}
+\label{sec:hvc}
+The HVC is prominent in H I and Fe II multiplet 42. Its Ca II K trough is shallower than that of the LVC, and no corresponding broad Na I D absorption is identified (figure~\ref{fig:hvc-profiles}). This is consistent with higher ionization in the HVC, with line depths also sensitive to column density and covering fraction. The near-UV blend allows an HVC contribution from \beiso\ II, and the trial envelope also includes zero Be absorption. The ionization and abundance analysis that follows uses the LVC column densities.
+
+The HVC blend is fitted separately using broad Fe II templates (figure~\ref{fig:hvc-profiles}). The 54 prescriptions excluding the narrow dips give conditional $N_g(\beiso\,{\rm II})\simeq0$--$2.27\times10^{13}$ cm$^{-2}$, with isolated 3130\,\AA\ EWs of 0--358 m\AA. This finite-prescription envelope is not a confidence upper limit or a detection.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.88\textwidth,height=.59\textheight,keepaspectratio]{fig/V1405Cas_HVC_Be_profile_comparison.pdf}
+\par\raggedright
+\caption{HVC and LVC profiles on the same heliocentric velocity scale. (a) Near-UV blend in the \beiso\ II 3130 frame, with joint Be--Cr and Cr-only fits and their residuals. The displayed fits use the broad Fe II 5018 profile at $C_f=0.8$ and exclude the two narrow dips shaded gray. (b) Isolated Be profiles, the 3130 envelope from trials varying the Fe II template, background, covering fraction and velocity offsets, and dashed LVC profiles from the fit using background B1. (c)--(f) Ca II K, Balmer, Fe II multiplet 42 and Na I D profiles use separate display normalizations. The blue band marks $-1500$ to $-1000$ km s$^{-1}$, and the dotted line marks the LVC at $-793$ km s$^{-1}$. The marked dip in (f) is the D2 LVC on the D1 velocity scale.
+\par Alt text: Six panels compare broad blue absorption in the beryllium--chromium blend, calcium, hydrogen, iron and sodium. The envelope of beryllium models reaches unit transmission. The broad absorption is evident in hydrogen and iron, while the sodium panels show the narrow component and no corresponding broad trough.}
+\label{fig:hvc-profiles}
+\end{figure*}
+
+\subsection{Ionic ratios and the CoG-based Saha correction}
+\label{sec:lte-comparison}
+For the LVC, the joint CoG supplies total-ion columns conditional on its excitation prescription, while the resonance-line fits supply ground-level columns. We use these results here for a conditional LTE ionization benchmark.
+
+We first distinguish total-ion ratios from elemental abundances. Applying the CoG excitation prescription to the measured columns gives the solar-normalized ionic comparison
+\begin{equation}
+D_i=\log_{10}\frac{N({\rm X}^i)}{N({\rm Fe\,II})}
+-\log_{10}({\rm X/Fe})_\odot,
+\label{eq:ionic-proxy}
+\end{equation}
+shown by the CoG series in figure~\ref{ab}b. It has not been corrected for unobserved ionization stages. Ground-level measurements are extrapolated to total-ion columns with the same $T_{\rm ex}$ and partition functions; the Mg I comparison uses the 5183.604\,\AA\ lower level.
+
+For ordinary metals we report $[\mathrm{X/Fe}]=\log_{10}(\mathrm{X/Fe})-\log_{10}(\mathrm{X/Fe})_\odot$ using the solar photospheric scale of \citet{asplund21}.
+
+For an LTE ionization benchmark based on these results, we assume $T_e=T_{\rm ex}=12146$ K and interpret Fe I and Fe II as sampling one common region. The Saha relation is
+\begin{equation}
+\frac{n_{i+1}}{n_i}=\frac{2}{n_e}
+\left(\frac{2\pi m_e k_{\rm B}T_e}{h^2}\right)^{3/2}
+\frac{U_{i+1}(T_e)}{U_i(T_e)}
+\exp\left(-\frac{\chi_{{\rm ion},i}}{k_{\rm B}T_e}\right),
+\label{eq:saha}
+\end{equation}
+using the adopted partition functions (appendix~\ref{app:atomic-repro}) and ionization energies from \citet{bc16}. The CoG-based columns give $N({\rm Fe\,II})/N({\rm Fe\,I})=1.432\times10^4$. Requiring equation~\ref{eq:saha} to reproduce this ratio at the assumed temperature gives $n_e=2.21\times10^{14}$ cm$^{-3}$, or $\log_{10}(n_e/{\rm cm}^{-3})=14.34$. This is a density inferred under the common-region LTE assumptions, not an independent density measurement.
+
+We normalize the Saha populations over stages I--III and define $f_i=N({\rm X}^i)/N({\rm X})$, where $N({\rm X})$ sums those stages. The corresponding elemental ratio is
+\begin{equation}
+[\mathrm{X/Fe}]_{\rm Saha}=D_i+
+\log_{10}\frac{f({\rm Fe\,II})}{f_i}.
+\label{eq:saha-element-ratio}
+\end{equation}
+Thus Fe is corrected along with each measured species. The open orange circles in figure~\ref{ab}c show this CoG-based LTE estimate. The plotted intervals propagate the ionic-column measurement noise with the Saha fractions fixed; uncertainty in the inferred density and in the Saha temperature is not propagated into the correction. The isotope and solar-Li conventions are described in subsection~\ref{sec:empirical-abundances}.
+
+The resulting elemental estimates depend on the assumed excitation and ionization balance. Section~\ref{sec:ionization} tests these population assumptions with non-LTE calculations constrained by the same absorption measurements.
+
+\section{Non-LTE photoionization modeling}
+\label{sec:ionization}
+
+The close CoG fit describes the measured absorption under an effective Boltzmann excitation prescription; it does not establish the LTE ionization balance needed to convert ionic columns to elemental abundances. The absorber is exposed to radiation from the evolving nova. Photoionization and radiative excitation may compete with collisions, so neither Saha ion fractions nor equality of excitation and electron temperatures can be assumed from the CoG agreement alone.
+
+We therefore test non-LTE populations with an irradiated slab. Photometry constrains the directly viewed continuum, and absorption velocities provide geometric scales only with an assumed expansion history. Neither uniquely fixes the radiation incident on the absorber. We prescribe the unobserved ionizing spectrum, sub-Lyman-edge attenuation, density and Fe normalization, distinguish absorption-selected from optically normalized trials, and test their sensitivity. EW-derived lower-level columns constrain abundance adjustments; synthetic Fe I and Fe II EWs and the Balmer excited-hydrogen column screen the slab conditions, as specified below.
+
+Cloudy C25.00 solves ionization, thermal balance and level populations without imposing LTE \citep{chatzikos23,gunasekera25}. Here we use stationary snapshots at $\Delta t\simeq100$ d, not time-dependent outburst evolution. This assumes relaxation faster than changes in irradiation and gas conditions; those timescales are not established here. The transient classification alone does not prove LTE breakdown.
+
+\subsection{Slab setup and observational constraints}
+\label{sec:cloudy-grid}
+We approximate the line-of-sight absorber by a slab of constant hydrogen-nucleus density $n_{\rm H}$; its electron density, temperature and ionization fractions are calculated as functions of depth. The reference $\log_{10}[n_{\rm H}/({\rm cm}^{-3})]=10.40$ is an adopted model input for a slab meeting the Fe/Balmer screens under the prescribed illumination and stopping column, not a directly measured local density.
+
+For the reference geometry, we assume ballistic expansion since discovery and adopt $r=|v_{\rm LVC}|t=6.85\times10^{14}$ cm and $\Phi({\rm H})=Q({\rm H})/(4\pi r^2)$, where $Q({\rm H})$ is the source ionizing photon rate. This assumed travel time does not determine the LVC ejection epoch.
+
+We test a parent blackbody with $\log_{10}(T_{\rm src}/{\rm K})=4.15$ and prescribed attenuation over 10.0--13.59 eV. This probes sensitivity to the incident spectral shape rather than uniquely reconstructing the nova spectrum.
+
+We call the case with plateau optical depth 0.25 UV025:
+\begin{equation}
+F_\nu^{\rm UV025}=F_\nu^{\rm parent}\exp[-0.25\,w(h\nu)],
+\label{eq:uv025}
+\end{equation}
+where $w$ is zero outside 10.0--13.59 eV, unity over 10.1--13.49 eV, and has smooth 0.1 eV edges. The plateau transmission is $e^{-0.25}=0.779$. Appendix~\ref{app:uv025} defines the window and figure~\ref{fig:uv025-spectrum} compares the parent spectrum, the prescribed input and their ratio. This filter is applied before the slab calculation; it is not the computed transmitted spectrum.
+
+The photon flux above 13.5984346 eV is $\log_{10}[\Phi({\rm H})/({\rm cm^{-2}\,s^{-1}})]=17.006295$. The filter changes the incident flux near the Ca II threshold (11.87 eV) while preserving $\Phi({\rm H})$; the bolometric flux is left unrenormalized. Cloudy retains its usual internal Ly$\alpha$ treatment.
+
+The reference slab combines this illumination with the Be II column target measured using background B1. Its archived identifier is UV025 B1 (table~\ref{tab:cloudy-grid}); here UV025 specifies the incident-spectrum prescription and B1 identifies the observational background used for the Be target. We call this model the UV025 reference slab, keeping it distinct from background B1 itself.
+
+The HDS spectra give no independent total hydrogen column for the LVC. We therefore adopt the solar photospheric Fe/H ($\log_{10}({\rm Fe/H})=-4.54$) as the reference for absolute abundances \citep{asplund21}. At fixed Fe II stopping column, changing Fe/H changes the modeled $N_{\rm H}$ and can affect shielding.
+
+The calculation starts from Cloudy's built-in solar GASS abundance mixture (input command \texttt{abundances GASS}), with Fe/H set as above and the other fitted abundances adjusted as described below. With molecules disabled, it requests 320 Fe I, 715 Fe II, 100 Ti II, 280 Cr II and 305 Mg I levels. The grid retains the same atomic files, including the adopted Ti II masterlist. The Cloudy turbulence parameter enters the slab calculation; the empirical template sets the EW profiles. Appendix~\ref{app:density-velocity} reports supplementary tests of local broadening, depth--velocity mapping and prescribed density structure for the same observation.
+
+\begin{table}[t]
+\caption{Inputs to the UV025 B1 reference slab.}
+\label{tab:cloudy-grid}
+\centering\small
+\begin{tabular}{lr}
+\hline
+Quantity & Adopted value\\
+\hline
+$\log_{10}(T_{\rm src}/{\rm K})$ & 4.15\\
+$\log_{10}[\Phi({\rm H})/({\rm cm^{-2}\,s^{-1}})]$ & 17.006295\\
+$\log_{10}[n_{\rm H}/({\rm cm^{-3}})]$ & 10.40\\
+$\log_{10}(r/{\rm cm})$ & 14.83578693\\
+$\log_{10}({\rm Fe/H})$ & $-4.54$\\
+Fe II stopping $\log_{10}[N/({\rm cm^{-2}})]$ & 17.5942\\
+Turbulence (km s$^{-1}$) & 10.3894\\
+Cloudy iterations & 8\\
+\hline
+\end{tabular}
+\end{table}
+
+The stopping column was inherited from the earlier local Fe/Balmer experiment, which tested the initial LTE-based $\log N({\rm Fe\,II})=17.09420992$ and a $+0.50$ dex column perturbation. The higher value, 17.59420992, was retained through subsequent model revisions; it was not reoptimized in the present 118-line analysis. This finite exploratory selection is distinct from the current screening tests. The input digits preserve reproducibility, not measurement precision. At fixed reference-slab inputs, existing hydrogen-stopped controls also test shallower and deeper slabs; only the reference-depth point passes the adopted Fe/Balmer criteria, although the deeper point passes with some alternative Balmer measurements (subsection~\ref{sec:atomic-photoionization}).
+
+We predict EWs from model level columns using the template and measurement windows. We compare the absolute EWs line by line, separately for Fe I and Fe II; transitions sharing a lower level within an ion use the same modeled level column. The criterion requires rms $\log_{10}(W_{\rm model}/W_{\rm obs})\leq0.20$ dex separately for the five Fe I and 38 Fe II lines. We use the opposite residual-sign convention to subsection~\ref{sec:cog-consistency}; reversing the sign of a given residual set leaves its rms unchanged. This is an operational model-discrepancy tolerance (a factor of 1.58 in EW), not a noise-calibrated statistical acceptance level. Passing it does not establish a unique physical solution.
+
+We jointly fit Ub H15 (3711.94\,\AA) and H16 (3703.82\,\AA) with Gaussian optical depths sharing $N(n=2)$, $b$ and central velocity. We fit linear backgrounds over $[-900,-870]$ and $[-730,-700]$ km s$^{-1}$ and weight normalized samples equally over $[-850,-750]$ km s$^{-1}$ (heliocentric). We assume full covering, convolve the flux with a 5 km s$^{-1}$ FWHM Gaussian and use the $n$-averaged oscillator strengths of \citet{wf09} with $N(2p)/N(2s)=3$. The fit gives $\log_{10}[N(n=2)/{\rm cm}^{-2}]=15.5593$, $b_{\rm H}=16.48$ km s$^{-1}$ and $v_{\rm H}=-793.45$ km s$^{-1}$. Tests of background, covering and instrumental width give $\log_{10}N(n=2)=15.5462$--15.6605.
+
+We use 0.10 dex as the screening tolerance for H I $2s+2p$ (subsection~\ref{sec:empirical-abundances}). H15 and H16 constrain a line-of-sight column, $N({\rm H\,I},n=2)$, rather than a local number density. For each trial input $n_{\rm H}$, Cloudy calculates the depth-dependent populations and integrates the local $n=2$ density through the slab for comparison with this column. Its conversion to total $N_{\rm H}$ depends on the slab's excitation and ionization, including Ly$\alpha$ transfer; a local density additionally depends on the path length. The Balmer column alone therefore determines neither $n_{\rm H}$ nor $n_e$. Its joint use with the Fe I and Fe II EWs screens the assumed slab inputs, without establishing a unique density. The tolerance applies to the adopted excitation model. Unity covering is a reference fitting assumption; it does not measure a different geometrical coverage from the metal lines. The Balmer range includes partial-covering alternatives, and the two effective coverings are not fitted jointly.
+% Observational fit provenance: V1405Cas_Balmer_n2_20261017.zip
+% (libfile_2124f9a6b7848191b433d56d568ca63f), review.py, fit_n2.py and summary.json.
+
+We retain UV025 as an absorption-selected reference because it meets the specified integrated Fe I, Fe II and Balmer criteria. Its incident flux is a prescribed input, not a unique measurement from the lines. At the adopted radius it exceeds the optical-flux normalization; the compact trials test that normalization at a smaller radius. Passing the absorption screens therefore does not establish simultaneous agreement with the directly viewed continuum (table~\ref{tab:model-constraint-status}; subsection~\ref{sec:beca-context}).
+
+The compact trials test the absorption diagnostics with the source scaled to the observed $V=7.293$ and $E(B{-}V)=0.53$. Their radius and UV-shape modifications are prescribed trial inputs, not independently determined by this optical normalization. They use $r=3.08\times10^{14}$ cm and $\log_{10}\Phi({\rm H})=16.184$ (cgs). The far-UV boost relative to UV025 peaks at eight and tapers to unity over 1300--3000\,\AA. Plateau factors of 0.75 at 930--1035\,\AA\ and 1.5 at 1600--2400\,\AA\ taper to unity at 912 and 1090\,\AA\ and at 1400 and 2720\,\AA, respectively. All tapers are raised cosines in log flux. At fixed Fe II stopping column, we lower Ca/H by 0.24 dex to match Ca II at the lower density. Subsection~\ref{sec:beca-context} compares the synthetic UVW1 magnitude with the Swift photometry.
+
+\subsection{Inferring abundances from observed lower levels}
+\label{sec:level-matching}
+The CoG and non-LTE analyses share spectra, EWs, oscillator strengths, covering and the empirical opacity template, so their estimates are statistically correlated. For the non-LTE abundance targets, we invert each target transition's template EW response over its measurement windows, match levels by energy and angular momentum, and average logarithmic $N_l/g_l$ for transitions sharing a level. This target extraction uses neither the CoG $T_{\rm ex}$ nor its extrapolation to total ionic columns; it does not remove the imposed Fe normalization.
+
+We adjust eight elemental abundances with equal weight per distinct target level, keeping the Fe/H and inherited Fe II stopping column of subsection~\ref{sec:cloudy-grid} fixed. Fe I and Fe II EWs and the Balmer $n=2$ column serve as the slab screens rather than additional abundance-adjustment targets. Thus the Fe/Balmer screens restrict the slab prescriptions, while the other species determine their abundances within those prescriptions.
+
+For element X, with $L_{\rm X}$ distinct targeted lower levels, we define the mean level-column offset
+\begin{equation}
+\Delta_{\rm X}=\frac{1}{L_{\rm X}}\sum_l
+\left[\log N_{l,\rm obs}-\log N_{l,\rm model}\right],
+\label{eq:level-adjustment}
+\end{equation}
+A positive $\Delta_{\rm X}$ means that the model underpredicts the target columns. We multiply the input X/H by $10^{\Delta_{\rm X}}$, capping the logarithmic update at 0.3 dex per step, and recalculate the slab so that temperature, ionization and level populations respond to the abundance change. Targets are 24 Ti II, 19 Cr II, four Mn II and three Ni II levels, the ground-level columns from the Be II fit using background B1, the Ca II H/K fit and the Na I D1/D2 fit (section~\ref{sec:cog}), and the Mg I 5183.604\,\AA\ lower level.
+
+For V we show the LTE-excitation ionic proxy $D_{\rm V}=\log_{10}[N(\mathrm{V\ II})/N(\mathrm{Fe\ II})]-\log_{10}(\mathrm{V/Fe})_\odot$ and both Saha comparisons. The installed Stout V II model is disabled and has incomplete radiative data and no explicit collision rates, so V is excluded from the Cloudy abundance adjustment (appendix~\ref{app:atomic-repro}).
+
+For the UV025 B1 fit, we repeat these abundance updates and require normal completion, changes below 0.005 dex in targeted columns over the final two internal iterations, and $|\Delta_{\rm X}|\leq0.001$ dex for each element. The abundance-adjusted slab must also satisfy the Fe and Balmer screening criteria. The compact trials fix abundances after adjusting Ca. Passing the observational criteria alone does not imply numerical abundance convergence of all eight abundance targets or agreement of every lower-level population. For the converged reference fit, the input abundances give X/H and hence $({\rm X/Fe})=({\rm X/H})/({\rm Fe/H})_{\rm adopted}$; the inferred ratios therefore retain the fixed Fe normalization.
+
+To quantify the remaining population mismatch, let $r_l=\log_{10}(N_{l,\rm model}/N_{l,\rm obs})$, so that $\overline r=-\Delta_{\rm X}$, and define the centred dispersion
+\begin{equation}
+s_{\rm lev}=\left[\frac{1}{L_{\rm X}-1}\sum_l(r_l-\overline r)^2\right]^{1/2}.
+\label{eq:level-scatter}
+\end{equation}
+The remaining level-to-level residuals and their comparison with the CoG benchmark are reported in subsection~\ref{sec:abundance-pattern}.
+
+\subsection{Ground-state ionization corrections}
+\label{sec:ground-correction}
+For a resonance line, the conversion from ground-level column to elemental column depends both on the ion fraction and on the fraction of that ion in its ground level. We define $f_i=N(i)/N({\rm X})$ and $p_{i,g}=N(i,g)/N(i)$ using columns integrated through the slab, where $N({\rm X})$ sums all ionization stages of element X. The ground-level fraction of the element is then $N(i,g)/N({\rm X})=f_i p_{i,g}$. For Be and Ca we therefore define
+\begin{equation}
+K_g=\frac{({\rm Be/Ca})_{\rm model}}
+{[N({\rm Be\ II},g)/N({\rm Ca\ II},g)]_{\rm model}}
+=\frac{f_{\rm CaII}p_{\rm CaII,g}}
+{f_{\rm BeII}p_{\rm BeII,g}}.
+\label{eq:ground-correction}
+\end{equation}
+As an application to the reference slab, UV025 B1 has $f_{\rm BeII}=0.99988$ and $p_{\rm BeII,g}=0.99999$, while $f_{\rm CaII}=1.647\times10^{-4}$ and $p_{\rm CaII,g}=0.755$ (figure~\ref{cloud}). These fractions give $K_g=1.244\times10^{-4}$. Conditional on this reference slab, multiplying the observed ground-level column ratio 0.591 by this $K_g$ gives observing-epoch $^{7}$Be/Ca of $7.35\times10^{-5}$. This reproduces the abundance fit to within 0.1 per cent, a check on numerical consistency. For the compact trials, we apply the same observed ratio to their predicted $K_g$ values. Sensitivity to the slab inputs and the limitations of the inferred correction are discussed in subsections~\ref{sec:atomic-photoionization} and \ref{sec:beca-context}.
+
+\singlepanel{uv025_b1_ionization_correction.pdf}{UV025 B1 fractions in stage II (top), in the ionic ground level (middle), and their product (bottom). Circles mark Be and diamonds Ca. The Ca-to-Be product ratio gives $K_g$ at the observing epoch.
+\par Alt text: On a logarithmic fraction scale, nearly all beryllium is in its singly ionized ground level. The corresponding calcium fraction is only about one part in eight thousand.}{cloud}
+
+\section{Non-LTE results and abundance comparisons}
+\label{sec:abundance-results}
+Here we evaluate conditional abundance conversions within the prescribed slabs using the lower-level and Fe/Balmer constraints (table~\ref{tab:inference-scope}). UV025 B1 serves as a high-flux diagnostic reference for these conditional comparisons; its source energetics are assessed in subsection~\ref{sec:beca-context}. Sections~\ref{sec:uncertainties} and \ref{sec:discussion} detail sensitivities and physical interpretation.
+
+The UV025 B1 reference slab meets the adopted integrated screening criteria (subsection~\ref{sec:cloudy-grid}). The Fe I and Fe II rms log-EW residuals are 0.194 and 0.190 dex, and the Balmer $n=2$ column is 0.006 dex above the H15/H16 reference. These integrated checks are distinct from the level-by-level and line-core tests discussed below.
+
+\subsection{Depth overlap in the UV025 reference slab}
+\label{sec:depth-overlap}
+In UV025 B1, \beiso\ II and Ca II reach half their ground-level columns at $N_{\rm H}=6.83\times10^{21}$ and $7.11\times10^{21}$ cm$^{-2}$ from the illuminated face; total Fe II reaches half at $6.85\times10^{21}$ cm$^{-2}$ (figure~\ref{depth}). The central 80 per cent accumulates over $(1.37$--$12.30)\times10^{21}$ cm$^{-2}$ for \beiso\ II and $(1.13$--$12.69)\times10^{21}$ cm$^{-2}$ for Ca II.
+
+Ca II can therefore be a trace ion and still accumulate at depths similar to \beiso\ II in this slab. The plot shows cumulative model columns rather than the contribution of each depth to the observed EWs; it does not independently locate the observed line-forming regions.
+
+\singlepanel{UV025_B1_depth_profiles.pdf}{UV025 B1 depth profiles versus hydrogen column from the illuminated face. Top: local neutral H fraction. Bottom: cumulative ground-level \beiso\ II and Ca II and total Fe II columns, each normalized to its final value. The horizontal line marks 50 per cent. Integrating the zone densities from the final Cloudy iteration reproduces the reported slab columns within 0.12 per cent.
+\par Alt text: The neutral hydrogen fraction rises through the slab. The cumulative columns of singly ionized beryllium, calcium and iron rise almost together and reach half their totals at similar depths.}{depth}
+
+\subsection{Elemental pattern within the reference slab}
+\label{sec:abundance-pattern}
+
+Figure~\ref{ab} compares column diagnostics, Saha benchmarks and reference-slab abundances. The latter use EW-inverted lower-level columns without CoG total-ion extrapolation, retaining the prescribed Fe normalization (subsection~\ref{sec:level-matching}); the caption defines each series.
+
+In panel (d), the UV025 B1 abundances are $[\mathrm{Ti/Fe}]=-0.84$, $[\mathrm{Mn/Fe}]=-0.87$, $[\mathrm{Ni/Fe}]=+0.73$, $[\mathrm{Na/Fe}]=-0.77$, $[\mathrm{Mg/Fe}]=-0.47$, $[\mathrm{Ca/Fe}]=+0.33$ and $[\mathrm{Cr/Fe}]=+0.26$ on the solar scale of \citet{asplund21}. Cr II retains excitation-dependent residuals, and Na depends on covering of the emission background.
+
+The abundance fit meets the mean-residual convergence criterion for all eight adjusted elements. Be, Ca, Na and Mg each have one target level, whose column is used to adjust the abundance. Testing the predicted level and ion fractions independently would require additional diagnostics. Table~\ref{tab:level-residuals} gives the remaining level-to-level scatter for ions with multiple targets. Cr II still shows an excitation-dependent mismatch: lower-excitation levels are generally overpredicted and higher-excitation levels underpredicted, with $s_{\rm lev}=0.312$ dex. We retain its equal-level mean and discuss this systematic in section~\ref{sec:uncertainties}.
+
+\begin{table}[t]
+\caption{Lower-level column residuals in the UV025 B1 slab.}
+\label{tab:level-residuals}
+\centering\small
+\begin{tabular}{lrrr}
+\hline
+Ion & Target levels & $s_{\rm lev}$ (dex) & $\max |r_l|$ (dex)\\
+\hline
+Ti II & 24 & 0.088 & 0.185\\
+Cr II & 19 & 0.312 & 0.545\\
+Mn II & 4 & 0.082 & 0.097\\
+Ni II & 3 & 0.039 & 0.042\\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+$s_{\rm lev}$ is the sample dispersion over distinct lower levels (equation~\ref{eq:level-scatter}). Each ion meets the mean-residual convergence criterion $|\overline r|\leq0.001$ dex. The dispersion and maximum residual describe the remaining level-population mismatch.
+\end{tabnote}
+\end{table}
+
+The broadly similar ionic trends in (b) retain offsets from excitation extrapolation, Fe normalization and the Na I target choice; Cloudy ionic columns are predictions rather than fit targets. Na I, Mg I and Ca II are minority stages with depth-dependent fractions, making their elemental conversions sensitive to ionization balance. The endpoint curves illustrate this depth dependence, not uncertainty bounds: before taking logarithms, an integrated ratio is a Fe II-column-weighted mean of local $n({\rm X}^i)/n({\rm Fe\,II})$ and need not lie between the endpoints.
+
+We also compare the Fe normalization with the CoG benchmark. The final iteration reached the input Fe II stopping column, 0.45 dex above the Boltzmann CoG estimate. To trace this difference, we compare the modeled columns in the 21 distinct lower levels sampled by the 38 Fe II lines. These levels hold 14.8 per cent of the total Fe II in the CoG Boltzmann distribution and 7.1 per cent in the reference slab. The difference in these fractions accounts for 0.32 dex of the total column offset. The 0.14 dex difference between the summed columns in the sampled levels accounts for the remainder. In the slab, the sum for the two sampled levels near 1 eV exceeds the CoG sum by 0.33 dex, while the sum for the 18 sampled levels above 2.5 eV is smaller by 0.17 dex. The different population distributions account for the offset at the adopted stop; they do not determine the stopping-column input (subsection~\ref{sec:cloudy-grid}).
+
+The slab gives thickness-weighted averages $T_e=6965$ K and $n_e=2.67\times10^9$ cm$^{-3}$, defined by $\langle Q\rangle=\sum_k Q_k\Delta r_k/\sum_k\Delta r_k$. The CoG-based Saha density is about $8\times10^4$ times this slab average. The key assumption in that estimate is $T_e=T_{\rm ex}=12146$ K: the effective Boltzmann temperature describing the sampled lower-level columns is treated as the electron kinetic temperature. A successful CoG fit does not establish this equality. At a fixed Fe II/Fe I ratio, the temperature dependence of equation~\ref{eq:saha} makes a higher assumed $T_e$ require a higher $n_e$. Cloudy instead calculates thermal and ionization balance with radiative and collisional processes, without imposing Boltzmann populations at $T_e$. The density contrast thus exposes sensitivity to linking excitation and ionization through a single LTE temperature. This is not a temperature-only test: photoionization, level populations and column extrapolations also differ. Neither route establishes a unique density or resolves separate density components within the LVC.
+
+For the second Saha comparison in figure~\ref{ab}c, we retain CoG excitation but evaluate the ion fractions at the slab's mean $T_e,n_e$. This mixed prescription is neither a single-temperature LTE solution nor the non-LTE fit. Shock compression remains a possible origin of dense substructure, rather than an explanation established by the density contrast (subsection~\ref{sec:absorber-origin}).
+
+Na and Mg differ markedly between the two Saha prescriptions in (c). CoG-based Saha gives $[\mathrm{Ca/Fe}]=-1.38$ and $[\mathrm{Ti/Fe}]=+0.44$; panel (d) gives $+0.33$ and $-0.84$. The change to (d) includes both ion fractions and non-LTE excitation (table~\ref{tab:model-constraint-status}).
+
+For this conditional comparison, the observing-epoch elemental \beiso/Fe ratios are $1.41\times10^{-5}$ for CoG-based Saha and $1.09\times10^{-5}$ for the non-LTE UV025 B1 fit, differing by a factor of 1.30. Both precede the radioactive-decay correction and use the common observed $N_g(\beiso\,{\rm II})$. Their ground-level fractions of all Be, $q=f_{\rm BeII}p_{\rm BeII,g}$, are 0.678 and 0.99987, respectively, giving corrections from the observed ground-level to total \beiso\ column of 1.00--1.48.
+
+The Fe normalization helps explain the proximity of the two abundance estimates. CoG-based Saha and the reference slab have total Fe columns of $\log_{10}[N({\rm Fe})/{\rm cm}^{-2}]=17.650$ and 17.596. In this comparison, the larger Fe II column of the slab is largely offset by the larger Saha ionization correction in the CoG route, leaving total Fe estimates only 0.054 dex apart. Their total \beiso\ columns differ by 0.169 dex, giving the 0.115 dex difference in \beiso/Fe. This compensation does not validate either population prescription or total Fe column. Shared spectral inputs correlate the estimates (subsection~\ref{sec:level-matching}); their difference bounds neither total-column nor illumination uncertainty (subsection~\ref{sec:atomic-photoionization}).
+
+As a reference sensitivity check, the mixed Saha series using Cloudy's mean $T_e,n_e$ gives $\beiso/\mathrm{Fe}=1.78\times10^{-5}$ and $q=0.905$. The plotted prescriptions thus span a factor of 1.64 (0.21 dex), not an allowed abundance interval.
+
+For the non-LTE abundances, the conditional measurement-noise intervals use 512 paired draws and a local Cloudy abundance response (subsection~\ref{sec:conditional-noise}). Mg has the widest interval, $-0.100$ to $+0.088$ dex relative to its adopted value; these bars do not include changes in illumination or Fe normalization.
+
+The filled Be symbols in figure~\ref{ab} include the adopted discovery-epoch decay reconstruction; its assumptions and the equivalent daughter-lithium abundance are given in subsection~\ref{sec:empirical-abundances}.
+
+\begin{figure*}[!p]
+\centering
+\includegraphics[width=.92\textwidth,height=.75\textheight,keepaspectratio]{fig/empirical_abundance_pattern.pdf}
+\par\raggedright
+\caption{Column-density and elemental-abundance diagnostics for V1405 Cas.
+Orange circles denote empirical/CoG estimates; blue squares denote non-LTE results. Pale solid lines connect these series.
+(a) Ionic or ground-level columns relative to Fe II; asterisks mark ground-level values.
+(b) Solar-normalized total-ion ratios,
+$D_i=\log_{10}[N({\rm X}^i)/N({\rm Fe\,II})]-\log_{10}({\rm X/Fe})_\odot$:
+CoG (orange circles) and Cloudy (blue squares).
+Thin blue dotted and dash-dotted curves show approximate local ratios at the entrance and exit, using the final reference iteration's printed ionic fractions; they are not uncertainty or extrema.
+(c) Saha elemental ratios normalized over stages I--III.
+Orange circles use $T_e=T_{\rm ex}=12146$ K and $n_e=2.21\times10^{14}$ cm$^{-3}$ from common-region LTE Fe I/Fe II.
+Cyan diamonds with a dotted line retain CoG ionic columns but use Cloudy's slab-averaged $T_e=6965$ K and $n_e=2.67\times10^9$ cm$^{-3}$.
+Both retain CoG excitation; the latter is not a self-consistent LTE solution. The series test sensitivity, not allowed electron-condition bounds.
+(d) Conditional reference-slab abundances fitted to EW-derived lower-level columns without CoG Boltzmann extrapolation.
+Shared EWs, oscillator strengths, covering and opacity template make the estimates correlated.
+CoG ratios in (a)--(c) use $\log N({\rm Fe\,II})=17.14$; Cloudy in (b,d) uses the reference stop of 17.59 and adopted Fe/H.
+V is provisional for CoG and has no Cloudy point; connecting lines skip its position.
+Na uses D1 for CoG and the joint doublet target for Cloudy.
+Be uses solar photospheric Li/Fe in (b)--(d), $A({\rm Li})_\odot=0.96$. Open Be symbols show the observing epoch; filled orange (c) and blue (d) symbols reverse 100 d of decay at fixed Fe.
+Bars give conditional 16th--84th percentiles from measurement noise where evaluated; no intervals are evaluated for Cloudy ionic points in (b).
+Saha fractions are fixed for the intervals, excluding density and temperature uncertainty.
+\par Alt text: Four panels show column ratios and abundance inferences. Orange circles identify CoG estimates, blue squares non-LTE results, and cyan diamonds the mixed Saha comparison. Blue dotted and dash-dotted curves show slab endpoints. Lines connect across vanadium without model points. Filled orange and blue beryllium symbols include decay correction.}
+\label{ab}
+\end{figure*}
+
+\subsection{Model-dependent Be/Ca and daughter-lithium estimates}
+\label{sec:empirical-abundances}
+
+Figure~\ref{fig:feii-model-residuals} shows the remaining excitation trend in the reference Fe II residuals. Its rms of 0.190 dex is close to the 0.20 dex criterion; satisfying this integrated tolerance does not remove the level-population mismatch.
+
+\singlepanel{FeII_model_residuals.pdf}{Residuals for the same 38 Fe II EWs using the empirical CoG (open circles) and archived UV025 B1 populations (squares). The sign is model minus observed, as in the photoionization criteria, opposite to figure~\ref{cogres}. These are line-EW residuals; the level-column accounting in subsection~\ref{sec:abundance-pattern} is a distinct diagnostic. The criterion applies to the rms, not to each plotted line.
+\par Alt text: The CoG points scatter about zero. The reference slab shows an excitation-dependent residual pattern despite an rms just below the working tolerance.}{fig:feii-model-residuals}
+
+For the reference observing-epoch \beiso/Ca derived in subsection~\ref{sec:ground-correction}, table~\ref{tab:empirical-be} reports the abundance and its conditional noise intervals. Using the procedure in subsection~\ref{sec:conditional-noise}, the 16th--84th percentile intervals are $(7.090$--$7.454)\times10^{-5}$ at fixed $K_g$ and $(7.114$--$7.474)\times10^{-5}$ with the local Cloudy response (figure~\ref{fig:empirical-errors}b).
+
+For an initial-runaway comparison, we reconstruct the discovery-epoch \beiso\ inventory by reversing 100 d of decay with the adopted 53.22 d half-life, a factor of 3.68 (0.566 dex). Figure~\ref{ab}c also applies this correction to the CoG-based Saha Be estimate at fixed Fe normalization. Discovery is used as a proxy for synthesis in the initial runaway; the distinction from the launch epoch is discussed in subsubsection~\ref{sec:decay-corrections}. Complete decay of that inventory gives $A(\liiso)_{\rm equiv}=12+\log_{10}[(^{7}{\rm Be/H})_{\rm discovery}]=3.06$ for UV025 B1 (table~\ref{tab:empirical-be}). Here $A({\rm X})=12+\log_{10}[n({\rm X})/n({\rm H})]$ is the logarithmic number-abundance scale. This quantity describes the daughter \liiso\ from \beiso\ decay alone. We use the present-day solar photospheric Li abundance in figure~\ref{ab} to retain the same reference scale as for the other elements. \citet[table 2]{asplund21} give $A({\rm Li})=0.96\pm0.06$ for the photosphere and $3.25\pm0.04$ for CI chondrites, which better represent the early Solar System Li abundance. The reference daughter \liiso/H lies 2.10 dex above the photospheric Li/H and 0.19 dex below the CI Li/H (about 65 per cent of the latter). Using the CI Li zero point and keeping Fe fixed shifts both Be points in the Cloudy panel down by 2.29 dex.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{@{}lcccc@{}}
+\hline
+\multicolumn{5}{@{}l}{\textit{(a) Reference values, conditional noise intervals, and compact trials}} \\
+ & \multicolumn{2}{c}{UV025 B1} & \multicolumn{2}{c}{Compact slabs} \\
+Quantity & Reference & Noise, 16th--84th percentile & $\log n_{\rm H}=10.74$ & 10.82 \\
+\hline
+Ground-level $^{7}$Be II/Ca II & 0.591 & 0.570--0.599 & 0.591 & 0.591 \\
+$K_g$ ($10^{-4}$) & 1.244 & \ldots & 2.132 & 2.451 \\
+Observing-epoch $^{7}{\rm Be/Ca}$ ($10^{-4}$) & 0.735 & 0.711--0.747 & 1.259 & 1.448 \\
+Discovery-epoch $^{7}{\rm Be/Ca}$ ($10^{-4}$) & 2.705 & 2.617--2.749 & 4.632 & 5.325 \\
+Daughter \liiso/Fe ($10^{-5}$) & 3.99 & 3.90--4.06 & 4.00 & 4.00 \\
+$A(\liiso)_{\rm equiv}$ & 3.061 & 3.051--3.069 & 3.062 & 3.062 \\
+\hline
+\multicolumn{5}{@{}l}{\textit{(b) Sensitivity trials and individual model results}} \\
+\multicolumn{2}{@{}l}{Trial set} & Ground-level $^{7}$Be II/Ca II & $^{7}{\rm Be/Ca}$ ($10^{-4}$) & \liiso/Fe ($10^{-5}$) \\
+\hline
+\multicolumn{2}{@{}l}{Background and profile, fixed $K_g$} & 0.411--0.638 & 0.511--0.794 & \ldots \\
+\multicolumn{2}{@{}l}{Differential covering, fixed $K_g$} & 0.514--0.702 & 0.639--0.873 & \ldots \\
+\multicolumn{2}{@{}l}{Common covering and background reruns} & 0.492--0.618 & 0.612--0.760 & 3.32--4.05 \\
+\multicolumn{2}{@{}l}{Cloudy reruns at two blend-fit targets} & \ldots & 0.547--0.795 & 3.21--4.16 \\
+\multicolumn{2}{@{}l}{Fixed-Fe II grid, four models passing the adopted criteria} & 0.591 (fixed) & 0.71--1.07 & 3.96--3.99 \\
+\multicolumn{2}{@{}l}{Ca-adjusted iron-rich trial, prescribed $N_{\rm H}$} & 0.591 (fixed) & 0.39 & 1.73 \\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{V1405 Cas reference abundances, conditional noise intervals, and sensitivity trials.}
+\label{tab:empirical-be}
+\usebox{\manuscripttable}
+\par\smallskip
+\parbox{\wd\manuscripttable}{\footnotesize\raggedright
+(a) The noise percentiles use the adopted background B1 and covering, and the elemental intervals propagate measurement noise through the local Cloudy response. The compact trials apply their own $K_g$ to the reference ground-level column ratio. The compact slabs share the optical flux normalization, Fe/H and the Fe II stopping column. Daughter Li uses the discovery-epoch Be inventory (100 d of decay with a 53.22 d half-life, followed by complete conversion to Li).
+(b) Be/Ca is at the observing epoch. Ranges give the extrema of the stated trials. The first two rows vary the fitted ionic columns (subsections~\ref{sec:blue-opacity} and \ref{sec:background-systematics}). The first row includes the B0 blue-wing taper, which increases the blend residual. The covering reruns use the refitted ionic targets (table~\ref{tab:covering-cloudy}). The blend reruns use the endpoint ratios 0.440 and 0.638 from the combined profile and background tests (subsection~\ref{sec:blue-opacity}). The four fixed-Fe II slabs pass the Fe EW criteria and the adopted Balmer criterion. For these slabs and the Ca-adjusted $[\mathrm{Fe/H}]=+0.30$ trial at $\log_{10}(N_{\rm H}/{\rm cm}^{-2})=22.20$, we apply the model ion and level fractions to the reference observed columns (subsection~\ref{sec:atomic-photoionization}). Ellipses indicate quantities without a separate interval in a trial set.}
+\end{table*}
+
+Table~\ref{tab:empirical-be} gives the sensitivity to the conditions varied in each test. The profile and covering reruns hold the Fe II stopping column fixed. An overall uncertainty interval would require varying covering, profile shape, slab structure and the total Fe II column jointly.
+
+For the optically normalized compact trials specified in subsection~\ref{sec:cloudy-grid}, at $\log_{10}[n_{\rm H}/({\rm cm^{-3}})]=10.74$ and 10.82, the Fe I rms log-EW residuals are 0.240 and 0.191 dex, respectively, and the Fe II residuals are 0.158 and 0.170 dex. The lower-density slab exceeds the Fe I tolerance of 0.20 dex. The denser slab meets the integrated Fe EW and Balmer $n=2$ column criteria, with Ca II and Mg I column offsets of $+0.053$ and $+0.164$ dex. This does not establish eight-element abundance convergence (table~\ref{tab:model-constraint-status}). In the separate line-core test from $-810$ to $-780$ km s$^{-1}$, it underpredicts the EWs of all five Fe I lines by an average of 0.19 dex (subsection~\ref{sec:blue-opacity}). Larger Ca II ion fractions chiefly drive Be/Ca to 1.7--2.0 times the UV025 B1 value, with a 15 per cent rise between the compact trials.
+
+For each prescribed slab, the observed Be II ground-level column and the modeled total hydrogen column give $^{7}{\rm Be/H}=N(\beiso\,{\rm II},g)/(f_{\rm BeII}p_{\rm BeII,g}N_{\rm H})$, using the modeled Be ion and ground-level fractions. We hold Fe/H and the Fe II stopping column fixed across the three slabs, which have similar hydrogen columns. The reference slab gives $N_{\rm H}=1.367\times10^{22}$ cm$^{-2}$. Under these shared assumptions and with nearly all Be in the Be II ground level, the three slab estimates of $^{7}$Be/H lie within 0.3 per cent of $3.13\times10^{-10}$. This stability is conditional on their shared Fe normalization.
+
+\panel{empirical_uncertainty_propagation.pdf}{16th--84th percentiles from 512 paired noise draws for the adopted covering and backgrounds. (a) Offsets in log column ratios relative to Fe II. (b) Observing-epoch $^7$Be/Ca at fixed $K_g$ and with the local Cloudy response applied to UV025 B1.
+\par Alt text: Magnesium has the widest conditional column-ratio interval. The two beryllium-to-calcium estimates on the right have very similar centres and spreads with fixed and locally varying ionization corrections.}{fig:empirical-errors}
+
+\section{Uncertainties and scope}
+\label{sec:uncertainties}
+This section considers uncertainties affecting both the CoG/Saha and non-LTE inferences. Measurement noise, backgrounds, covering, velocity structure and oscillator strengths affect their shared observational inputs. We distinguish these from uncertainties in excitation, ionization and abundance normalization, assessed through method-specific assumptions and photoionization trials. The noise intervals and individual sensitivity tests do not constitute a combined abundance-uncertainty budget.
+
+\subsection{Conditional observational uncertainties}
+\label{sec:conditional-noise}
+We propagate measurement noise to the adopted abundances using the local abundance-response matrix for the UV025 reference model family. The matrix is the Jacobian of the eight mean log-column residuals, evaluated with centred abundance steps of $\pm0.08$ dex for Mg and $\pm0.03$ dex for the other elements at fixed illumination, density and Fe abundance. We use 512 paired draws of the Be II column measured with background B1 and the seven other elemental diagnostics, forming ratios within each draw to retain dependencies from shared fitted parameters. For two draws near the Mg I 16th and 84th percentiles, direct Cloudy recalculations at the solution used to evaluate the matrix agree with the linear response within 0.0047 dex across all eight elements.
+
+The intervals in subsection~\ref{sec:abundance-pattern} hold covering and background B1 fixed. Paired noise draws retain fitted-parameter dependencies, not the full primary--diagnostic cross-covariance. Saha bars hold ion fractions fixed and omit $T_e,n_e$ uncertainty, including Fe I/Fe II density inference. The local response matrix also approximates the abundance solution by a nearby evaluation point and linearization. Illumination, density, covering and backgrounds contribute separate systematics.
+
+\subsection{Velocity-dependent opacity and template sensitivity}
+\label{sec:blue-opacity}
+In the blue wing ($-850$ to $-825$ km s$^{-1}$ heliocentric; figures~\ref{metalshape} and \ref{diagshape}), the median depth-scaled absorption averaged over this interval is 0.084, 0.040 and 0.064 for the weak Fe II, Ti II and Cr II template lines, respectively. For the 17 Fe II lines the 16th--84th percentiles are 0.033--0.109. The three displayed Fe I profiles show little net absorption there and are sensitive to background placement. Excitation, blends and velocity-dependent ionization may also contribute.
+
+The Fe I criterion uses rms residuals from the common template over the individual EW windows (subsection~\ref{sec:cloudy-grid}). For the core check we predict each Fe I line with a template from the other four, keeping the Cloudy level columns fixed. Over $-810$ to $-780$ km s$^{-1}$ both compact slabs underpredict all five EWs, by 0.25 and 0.19 dex on average at the lower and higher density, respectively.
+
+We tested the influence of the blue wing at fixed $C_f=0.8$ by setting the opacity to zero below $-32$ km s$^{-1}$ in the LVC frame, ramping its weight linearly to unity at $-25$ km s$^{-1}$, and renormalizing the template to unit integral. We kept the Be fitting interval and the measured Ca II H/K EWs and windows fixed. With background B1 the taper shifts $\log N_g$ by $-0.040$ dex for \beiso\ II and $+0.042$ dex for Ca II, reducing their column ratio from 0.591 to 0.489. With B0 the corresponding ratios are 0.492 and 0.411 for the full and tapered profiles. The taper reduces the rms Ca II log-EW residual from 0.0131 to 0.0015 dex, while increasing the rms blend flux residual from 0.054 to 0.117 with background B1 and from 0.049 to 0.111 with B0. These shifts quantify sensitivity to this particular wing perturbation.
+
+We also reconstruct the weak-line template from the spectra and form separate Fe II, Ti II and Cr II averages using the same 17, 18 and 13 transitions. The reconstructed common template reproduces the reference Be and Ca log columns within 0.001 dex. At fixed $C_f=0.8$, we apply each shape in turn to the Be--Cr blend and Ca H/K, and refit the Fe II column scale at fixed excitation. With background B1 and the reference fitting interval, the Fe II, Ti II and Cr II shapes give Be II/Ca II ratios of 0.624, 0.540 and 0.602, respectively, relative to 0.591 with the common shape. Using the Cr II shape for the blend contaminant alone reduces the rms flux residual with background B1 from 0.0543 to 0.0517 and changes the Be column by less than 0.001 dex.
+
+For B0/B1 and common/ion-specific templates, we vary background slope by $\pm2$ per cent, trim 0.10\,\AA\ from each fit-window end and shift Cr II by $\pm2$ km s$^{-1}$. At fixed covering and excitation, these give $\log N_g(\beiso\,{\rm II})=12.536$--12.649, Be II/CoG Fe II of 0.778--1.050 times reference, and Be II/Ca II of 0.440--0.638 (common template alone: 0.480--0.603). The Ti II and Fe II endpoint shapes supply targets for the reruns below. The separate B0 wing taper extends Be II/Ca II down to 0.411 but worsens the blend residual (table~\ref{tab:empirical-be}). The large comparison-nova ionic contrast persists without establishing an elemental contrast.
+
+The Cr II 3353.124, 3368.041 and 3408.757 lines share the 2.483 eV level of 3132. With its adopted $\log gf=+0.43$ \citep[table 4]{law17}, they imply $S_{\rm Cr}=158$--196 km s$^{-1}$ (log-mean: 182), versus 208 from the global Cr CoG and free fits 133/126 for B1/B0. Fixing these larger amplitudes changes Be by less than 0.001 dex for either background but raises B1 flux rms from 0.054 to 0.057--0.070. The profile/background trials above span broader blend changes.
+
+For both backgrounds, the red-flank residual peaks near 3123.87\,\AA\ in heliocentric air wavelength, beyond both fitted \beiso\ II profiles (figure~\ref{be}). Adding absorption there at fixed background and fit parameters would further lower the modeled flux and increase the residual. Cr II 3120.359 and 3124.973\,\AA\ show deep blue shoulders (figure~\ref{metalshape}c). Weaker red-wing opacity in Cr II 3132 than implied by the template, nonuniform covering of saturated gas, emission filling or background placement could contribute. The spectra leave the cause undetermined.
+
+In noise-free injection--recovery tests, we convolve synthetic intensities with a Gaussian instrumental profile \citep{savage91}, rebuild the same 48-line opacity template and refit the 118-line CoG. For a representative smooth intrinsic profile at fixed $C_f=0.80$, increasing the instrumental FWHM from 0 to 5 km s$^{-1}$ shifts $T_{\rm ex}$ by $+45$ K and $\log N({\rm Fe\,II})$ by $-0.005$ dex. An idealized \beiso\ II--Cr II blend at fixed background and Ca II H/K fits give a $+0.005$ dex shift in the ground-level \beiso\ II/Ca II ratio. Artificial unresolved-component tests give larger biases; these are not validated absorber models and do not bound the uncertainty from unmeasured velocity structure.
+
+Appendix~\ref{app:density-velocity} complements these empirical-template tests by assigning bulk velocities to the calculated depth-dependent populations. At shared local broadening and fixed composition, a centrally peaked density improves the absolute Fe I core profiles relative to a uniform-density control; the improvement persists in the tested continuum and local-width controls. An approximately 0.2 dex deficit remains in selected Fe II levels. These prescribed structures test sensitivity to the density and depth--velocity assumptions; without abundance readjustment, they supply neither replacement abundances nor an overall uncertainty.
+
+\subsection{Local backgrounds and covering fraction}
+\label{sec:background-systematics}
+B0 lowers the Be II ground-level column by 0.0796 dex relative to background B1 (subsection~\ref{sec:be-ca-columns}), reducing Be/Ca by about 17 per cent at fixed Ca II column and $K_g$. The resulting range, $(6.12$--$7.35)\times10^{-5}$, exceeds the conditional observational spread (figure~\ref{fig:empirical-errors}b). The normalized-flux rms is 0.049 with background B0 and 0.054 with background B1, each with its own background normalization and peak absolute residuals near 0.20. We adopt background B1 because its anchors exclude a region of possible absorption. The B0 slab uses the Be column fitted with that background. Alternative Ca II H/K backgrounds at fixed covering and EW windows shift the Ca II column by $-0.0028$ to $+0.0023$ dex. The opposite-sign H/K residuals also leave profile and emission-filling uncertainties.
+
+Same-level Fe II 5169 is shallower than 5018 despite larger $gf\lambda$ (residuals 0.191/0.180), contradicting uniform common covering. The latter alone requires $C_f\geq0.82$. Thus $C_f=0.80$ is an effective near-UV reference, not a uniquely measured covering (appendix~\ref{app:covering}); Na I against He I is treated in subsection~\ref{sec:na-background}.
+
+For the common-covering Cloudy reruns, we perturb UV025 B1 Be/H and Ca/H by the refitted ground-column changes while fixing illumination, density, radius, Fe/H and Fe II stop. All four complete eight iterations; the reference recovers columns/$K_g$ within 0.01 dex and the largest refitted-target discrepancy is 0.0055 dex.
+
+\begin{table}[t]
+\caption{Sensitivity of V1405 Cas abundances to covering and background in UV025.}
+\label{tab:covering-cloudy}
+\centering\small
+\begin{tabular}{ccrrr}
+\hline
+Background & $C_f$ & $10^5$ Be/Ca & $10^{10}$ Be/H & $10^5$ \liiso/Fe\\
+\hline
+B1 & 0.80 & 7.35 & 3.13 & 3.99 \\
+B1 & 0.79 & 7.32 & 3.18 & 4.05 \\
+B1 & 0.90 & 7.60 & 2.72 & 3.47 \\
+B0 & 0.80 & 6.12 & 2.61 & 3.32 \\
+\hline
+\multicolumn{2}{l}{Trial min--max} & 6.12--7.60 & 2.61--3.18 & 3.32--4.05 \\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+Be ratios are at the observing epoch. The daughter ratio assumes complete decay of the discovery-epoch \beiso\ inventory. The last row gives the extrema of the four listed reruns at fixed slab prescription, opacity template and Fe II stopping column.
+\end{tabnote}
+\end{table}
+
+The shared-covering column shifts partly cancel: B1 Be/Ca changes by $-0.4$ to $+3.4$ per cent, versus daughter Li/Fe $-13.0$ to $+1.5$ per cent. B0 lowers both by about 17 per cent at $C_f=0.80$ with only 0.034 per cent change in $K_g$; all four give $K_g=(1.229$--$1.251)\times10^{-4}$. Differential covering, templates and structure remain additional systematics.
+
+Figure~\ref{fig:covering-sensitivity} extends the fixed-template refits to a common $C_f$ grid from 0.70 to 1.00 in steps of 0.01. Some low-covering trials have Be-window flux samples below the model floor $1-C_f$. For background B1, 0.79 is the first grid value with no such samples. This check applies to the normalized flux in the Be fitting window.
+
+Varying blend and Ca covering independently from 0.80 to 0.90 changes Be II/Ca II by $-13$ and $+19$ per cent, respectively, versus $+3.4$ per cent together. The same fractions apply to Be/Ca at fixed $K_g$; this tests cancellation without measuring either region's covering.
+
+\singlepanel{covering_sensitivity.pdf}{Fixed-template sensitivity to a common covering fraction. (a) Ground-level columns for \beiso\ II with backgrounds B0 and B1, and for the joint Ca II H/K fit. (b) Ground-level column ratios. Open circles mark trials with at least one Be-window flux sample below $1-C_f$. Diamonds show the Cloudy output columns and ratios for the trials in table~\ref{tab:covering-cloudy}. The dotted line marks the reference covering.
+\par Alt text: Both ground-level columns decrease as covering increases, while their ratio rises more slowly. B0 gives lower beryllium columns and ratios than background B1.}{fig:covering-sensitivity}
+
+\subsection{Atomic data and photoionization model}
+\label{sec:atomic-photoionization}
+
+We recompute the reference slab and test eight local changes to its inputs at fixed Fe II stopping column (table~\ref{tab:photoionization-pilot}). We vary $\log({\rm Fe/H})$ by $\pm0.30$ dex, the sub-Lyman-edge filter optical depth from 0.25 to 0 and 0.50 at fixed $\Phi({\rm H})$, and $\log n_{\rm H}$ by $\pm0.20$ dex at fixed radius and flux. Radius trials change $\log r$ by $\pm0.15$ dex at fixed source ionizing photon rate. Two further runs perturb the input Be and Ca abundances to match the endpoint targets of the combined blend-fit trials (table~\ref{tab:empirical-be}). All runs reach the Fe II stopping column after eight iterations. We compare their Fe I and Fe II EWs and Balmer column to the same observational criteria as for the reference.
+
+\begin{table}[t]
+\caption{Photoionization sensitivity near the UV025 B1 slab.}
+\label{tab:photoionization-pilot}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Trial & Fe I & Fe II & H $n=2$ & \shortstack{$10^5$ Be/Ca\\(at targets)}\\
+\hline
+Reference$^{\dagger}$ & 0.194 & 0.190 & +0.006 & 7.35 \\
+Fe/H $-0.30$ & 0.076 & 0.221 & +0.243 & 15.81 \\
+Fe/H $+0.30$ & 0.441 & 0.162 & -0.309 & 4.39 \\
+Unfiltered, ref. Ca/H$^{\dagger}$ & 0.154 & 0.196 & +0.069 & 8.56 \\
+Unfiltered, fitted Ca/H$^{\dagger}$ & 0.154 & 0.196 & +0.069 & 8.43 \\
+UV filter, $\tau_{\rm UV}=0.50$ & 0.236 & 0.185 & -0.056 & 6.41 \\
+Density lower & 0.354 & 0.157 & +0.011 & 4.67 \\
+Density higher & 0.082 & 0.225 & -0.016 & 11.85 \\
+Radius smaller & 0.079 & 0.171 & +0.149 & 13.51 \\
+Radius larger & 0.484 & 0.220 & -0.259 & 4.33 \\
+Profile low$^{\dagger}$ & 0.194 & 0.190 & +0.006 & 5.53 \\
+Profile high$^{\dagger}$ & 0.194 & 0.190 & +0.006 & 7.92 \\
+Fe-rich, $n_{\rm H}$ fixed$^{\dagger}$ & 0.188 & 0.145 & -0.062 & 7.27 \\
+Fe-rich, $n_{\rm H}$ higher$^{\dagger}$ & 0.082 & 0.175 & -0.079 & 10.97 \\
+\hline
+\multicolumn{5}{l}{Additional composition/UV trials$^{\ddagger}$}\\
+% Generated from tables/composition_uv_sensitivity_rows.tex.
+New-grid ref.$^{\dagger\ddagger}$ & 0.194 & 0.190 & +0.006 & 7.37 \\
+He/H $\times4^{\dagger}$ & 0.194 & 0.190 & +0.006 & 7.39 \\
+CNO $\times10$ & 0.341 & 0.179 & -0.029 & 6.10 \\
+CNO $\times30$ & 0.576 & 0.147 & -0.236 & 3.63 \\
+UV filter, $\tau_{\rm UV}=3$ & 0.581 & 0.137 & -0.472 & 2.75 \\
+\hline
+\end{tabular}
+\begin{tabnote}
+\lefttablenote
+Fe columns give rms log-EW residuals and H gives the signed log-column residual for the adopted H15/H16 fit, all in dex. $^{\dagger}$ marks trials with Fe I and Fe II rms $\leq0.20$ dex and absolute Balmer residual $\leq0.10$ dex. This marker tests neither continuum consistency nor convergence of all elemental abundances. The last column gives observing-epoch Be/Ca from the target ground-level ionic ratio multiplied by $K_g$ from each listed slab (equation~\ref{eq:ground-correction}). The target ratio is 0.591 for the common reference columns. The profile trials use their own target ratios from the Be blend and Ca II H/K fits. The Fe-rich rows give the Be- and Ca-adjusted unfiltered models with $\Delta\log({\rm Fe/H})=+0.30$, $\Delta\log r=-0.15$ and $\Delta\log n_{\rm H}=0$ or $+0.20$. After adjustment, the absolute Be II column residuals are below $4\times10^{-6}$ dex and the Ca II residuals are $+0.0100$ and $+0.0098$ dex, respectively. $^{\ddagger}$ identifies selected rows from the new 14-case grid. Its reproduced reference agrees with the archived columns used in the correction to within 0.001 dex and gives target-normalized Be/Ca of $7.37\times10^{-5}$; the adopted reference value $7.35\times10^{-5}$ above is retained. Unless indicated, the He/H and common CNO multipliers are unity and $\tau_{\rm UV}=0.25$ in these new rows; other inputs are fixed as specified in the text.
+\end{tabnote}
+\end{table}
+
+Reference, unfiltered and profile trials pass the three criteria. The unfiltered slab's 0.066 dex Ca II excess is removed by lowering Ca/H: rerun residuals are $-0.0069$ dex (Ca II) and $+0.00012$ dex (Be II). Its target-normalized Be/Ca changes from $8.56$ to $8.43\times10^{-5}$; using its own output ionic ratio gives $8.56\times10^{-5}$, with daughter Li/Fe unchanged at $3.99\times10^{-5}$.
+
+The profile trials reproduce the target Be and Ca columns to within 0.0043 dex and give Be/Ca of $(5.47$--$7.95)\times10^{-5}$ and daughter \liiso/Fe of $(3.21$--$4.16)\times10^{-5}$ directly from the model columns. The two Fe/H perturbations change target-normalized Be/H by factors of 0.50 and 1.99 and change daughter \liiso/Fe by less than 0.11 per cent after normalizing to the observed Be II column. Both individual Fe/H perturbations exceed the Balmer tolerance and at least one Fe EW tolerance.
+
+Four of the 54 fixed-Fe-II-stop slabs pass both Fe criteria and the adopted Balmer fit: reference, unfiltered reference, and two unfiltered iron-rich models at smaller radius (table~\ref{tab:photoionization-pilot}). Their fractions applied to common observed columns give Be/Ca $(0.71$--$1.07)\times10^{-4}$, Be/H $(3.13$--$6.22)\times10^{-10}$ and daughter Li/Fe $(3.96$--$3.99)\times10^{-5}$. The full grid varies Fe/H, density, radius and UV filtering; optical-normalized compact trials are separate.
+
+Using the same Fe EW residuals, we compare each slab with the 54 H15/H16 profile fits. Seven slabs meet both Fe criteria and fall within the Balmer tolerance for at least one profile fit. The three additional slabs have solar Fe/H. UV025 B1 and the unfiltered model at the reference radius and density pass with all 54 fits. The two iron-enhanced slabs pass with 26 and 16 fits, respectively.
+
+After Be/Ca abundance adjustment, both iron-rich models still pass the adopted criteria with Be/H about twice reference. Their nearly constant target-normalized daughter Li/Fe follows from the fixed Be II/Fe II columns and weakly changing Fe II/Be II ground fractions.
+
+At fixed composition and stopping column within each slab family, the turbulence and Lyman-pumping trials shift $K_g$ by up to 52 per cent and change target-normalized Be/H and daughter \liiso/Fe by less than 0.05 per cent. This weak response is conditional on the fixed Fe normalization: when Fe II and ground-level Be II dominate their elements, those abundance ratios are largely set by the observed Be column, the prescribed Fe II column and Fe/H (subsection~\ref{sec:empirical-abundances}). It does not independently constrain the total Fe II column or establish robustness to its choice.
+
+The additional 14-case composition/UV grid varies He/H by 1, 2 and 4, common CNO by 1, 10 and 30, and $\tau_{\rm UV}$ from 0.25 to 1 and 3, plus a C-only tenfold trial. Other abundances, density, radius, H-ionizing flux, Fe II stop, atomic data and EW prescriptions remain fixed; all complete eight iterations. Table~\ref{tab:photoionization-pilot} selects rows; complete combinations are supplied electronically.
+
+Only reference and He-only factors 2/4 pass all Fe/Balmer criteria. CNO enrichment or attenuation can improve Fe II while worsening Fe I/Balmer; these unoptimized tests do not exclude enriched mixtures. Fixed-stop Be/Fe changes by less than 0.20 per cent as Fe II and Be II ground dominate, without bounding total-Fe uncertainty. Target-normalized Be/Ca spans $(1.78$--$7.39)\times10^{-5}$ including failures, not an abundance interval. Smooth attenuation at $\tau_{\rm UV}=3$ tests neither photospheric line blanketing nor the actual UV field.
+
+We also prescribe total hydrogen columns at fixed UV025 B1 illumination, density and radius to let the total Fe II column vary. The solar trial at the reference $N_{\rm H}$ meets both Fe EW criteria and passes the Balmer criterion with all 54 profile fits. The Ca-adjusted trial at $[\mathrm{Fe/H}]=+0.30$ and $\log_{10}(N_{\rm H}/{\rm cm}^{-2})=22.20$ passes the Fe criteria and eight Balmer fits, including the adopted fit. Its Fe II column is 0.365 dex higher than in the reference slab, lowering the daughter \liiso/Fe ratio to $1.7\times10^{-5}$ at the observed Be II column (table~\ref{tab:empirical-be}). The trial results allow both solar and enhanced Fe/H and leave the gas-phase Fe/H undetermined.
+
+Solar-Fe/H hydrogen-stopped controls give $\log N({\rm Fe\,II})=17.294$, 17.594 and 17.895. The thin slab fails both Fe tests and all Balmer prescriptions; the thick one passes Fe but only 17/54 Balmer prescriptions, excluding the adopted fit (reference: 54/54). These are counts, not probabilities. The thick control gives approximately half the reference Be/H and Li/Fe and 6 per cent lower Be/Ca at common observed columns. This depth response is separate from fixed-stop stability and is not a reoptimized solution or calibrated uncertainty.
+
+Coherent changes on the quoted Ti and Mn oscillator-strength scales shift their ionic ratios by about 0.02--0.03 dex in the 118-line controls. The explicit Mn hyperfine correction has a smaller effect. Uncertainties in calculated branching fractions and covariances in oscillator strengths are not quantified here (appendix~\ref{app:atomic-repro}). Subsection~\ref{sec:beca-context} tests selected Ca III recombination-rate perturbations; these trials do not provide a comprehensive uncertainty budget for Cloudy rates or their covariances.
+
+Cr II's 0.312 dex dispersion calibrates neither its abundance error nor the 3132\,\AA\ profile mismatch in the \beiso\ blend. Neither $s_{\rm lev}$ nor $s_{\rm lev}/\sqrt{L_{\rm X}}$ is a calibrated error. Single-level Be, Ca, Na and Mg targets lack an excitation check. Solar values, synthesis/decay timing, geometry and unobserved populations remain outside the noise bars. No forbidden-line density diagnostic is imposed on the absorption slab; the relevance of later emission spectra is discussed in subsection~\ref{sec:absorber-origin}.
+
+\section{Discussion}
+\label{sec:discussion}
+\subsection{The Be/Fe and Be/Ca inferences in context}
+\label{sec:beca-context}
+The empirical CoG has smaller Fe II log-EW residuals than UV025 B1 (rms 0.104 versus 0.190 dex; overall CoG rms 0.0853 dex). These rms values benchmark EW agreement; they do not select an ionization prescription or determine unique electron conditions. Profile, background and covering uncertainties affect both conversions.
+
+The proximity of the observing-epoch \beiso/Fe estimates partly reflects compensating Fe normalization and ionization corrections (subsection~\ref{sec:abundance-pattern}). The total Fe column remains open: UV025 B1 inherits a Fe II stop 0.45 dex above CoG, and a deeper fixed-composition control passes the Fe criteria and some Balmer prescriptions with approximately half its Be/H and daughter Li/Fe (subsections~\ref{sec:abundance-pattern} and \ref{sec:atomic-photoionization}). Absolute Be/H also depends on Fe/H. Fixed-stop stability therefore should not be extended to unconstrained columns or electron conditions.
+
+Within the reference calculation, refitting synthetic Fe II EWs illustrates why the CoG excitation temperature need not equal the electron temperature. Replacing the reference populations by Boltzmann populations at its fixed temperature and Fe II density profiles gives a CoG temperature near the mean $T_e$; the non-LTE populations give a higher value, still below the observed Fe II-only temperature. Rate checks for 21 sampled levels at six cumulative-column depths show high-to-low $n_l/g_l$ ratios 1.6--3.5 times the local-$T_e$ Boltzmann values. The low group samples 0.986 and 1.040 eV; the high group, six levels at 3.89--4.62 eV. At the 10th, 50th and 90th column percentiles of each group, net radiative feeding balances collisional loss in the high levels. These model rates show non-LTE excitation beyond temperature stratification within the adopted slab, without uniquely identifying the actual absorber's pumping field or density. Full rate records are supplied electronically.
+
+In UV025 B1, trace Ca II contrasts with dominant Be II (subsection~\ref{sec:ground-correction}). Adjusting Ca/H to match Ca II leaves its ion fraction untested: Ca III is unmeasured and Ca I gives little leverage (subsection~\ref{sec:absorber-origin}).
+
+The Ca II and Be II thresholds, 11.87 and 18.21 eV, straddle the H I edge and permit differential shielding. In the reference slab, across the middle 80 per cent of the Ca II ground-level column, its photoionization rate is 37--69 s$^{-1}$ per ion and supplies essentially all losses. Be II ionizes much more slowly, while Ca III and Be III recombination rates per parent ion agree within about 5 per cent. The ionization-rate contrast thus drives the different fractions.
+
+In separate recalculations with the other reference-slab inputs held fixed, varying the Ca III radiative and three-body recombination rates by $\pm50$ per cent shifts $K_g$ by up to 33 and 24 per cent, respectively. All five runs meet the Fe I, Fe II and Balmer criteria. At the observed ground-level column ratio, these coefficient trials give observing-epoch \beiso/Ca of $(5.13$--$9.75)\times10^{-5}$.
+
+Preferential Ca II ionization was also found by \citet{c20} for V5668 Sgr. The 0.58--98 per cent Ca II fractions of \citet[table 3]{m22} refer to a different component ($-1175$ km s$^{-1}$, $+58$ d after maximum) from our $-786.2$ km s$^{-1}$, $+69$ d absorber. Our V5668 Sgr reference slab has 0.076 per cent Ca II but fails Fe II excitation (subsubsection~\ref{sec:v5668-ionization}); different illumination and depth preclude a density-only comparison.
+
+At the ballistic radius $6.85\times10^{14}$ cm, UV025 B1 requires $Q({\rm H})=6.0\times10^{47}$ s$^{-1}$, versus $1.8\times10^{46}$ s$^{-1}$ when the same spectrum is normalized to $V=7.293$. At the same radius and other reference-slab inputs, the optical-normalization control fails all three absorption criteria; matching the reference ionizing flux would require about 33 times more ionizing output per unit $V$ luminosity. For comparison, the optically normalized V339 Del STIS-shaped spectrum raises $Q({\rm H})$ by only 2.2 over its blackbody, with both extrapolated beyond STIS (subsubsection~\ref{sec:v339-ionization}).
+
+At $T_{\rm src}=10^{4.15}$ K, isotropic parent-blackbody conversions give $L_{\rm BB}\simeq3.6\times10^{39}$ erg s$^{-1}$ ($9.5\times10^5\,L_\odot$) for the reference $Q({\rm H})$, versus $1.1\times10^{38}$ erg s$^{-1}$ for optical normalization. These precede the sub-Lyman attenuation and are not measured luminosities. For fully ionized H-rich material with $\kappa_{\rm e}=0.34$ cm$^2$ g$^{-1}$, the electron-scattering scale is $L_{\rm Edd}=4\pi GM_{\rm WD}c/\kappa_{\rm e}=1.47\times10^{38}(M_{\rm WD}/M_\odot)$ erg s$^{-1}$. The corresponding $L_{\rm BB}/L_{\rm Edd}$ ratios are $25(M_\odot/M_{\rm WD})$ and $0.74(M_\odot/M_{\rm WD})$; mass is a scaling parameter, not inferred here. Together with the optical excess below, this requirement motivates using UV025 B1 as a high-flux diagnostic reference rather than an established physical source model.
+
+Directly viewing the adopted reference source would give $V\simeq3.5$ and $\mathrm{UVW1}\simeq3.9$ Vega mag for $E(B{-}V)=0.53$ and $R_V=3.1$ \citep{ccm89}, using the SVO UVOT CALDB response \citep{rodrigo24}. The $V$-normalized UV025 and compact spectra give $\mathrm{UVW1}\simeq7.7$ and 7.33, respectively. The Swift measurements (7.28--7.50 mag), four days later and brighter than the calibration limit, give a qualitative check on the nonionizing continuum (figure~\ref{lc}b).
+
+The compact radius, $3.08\times10^{14}$ cm, raises incident flux about fivefold at nearly the optically normalized UV025 $Q({\rm H})$. Its denser slab passes integrated Fe/Balmer criteria but retains a 0.19 dex mean Fe I core EW deficit (subsection~\ref{sec:empirical-abundances}). A hotter component weak in $V$ could supply photons at the larger radius, but would require a different incident spectrum and a new population calculation. Because the LVC lies against the pseudo-photosphere, an anisotropic explanation requires different emission or attenuation toward the LVC and observer. Passing the integrated criteria therefore does not establish a joint absorber--continuum solution.
+
+The unfiltered reference-family slab also passes the integrated criteria; after Ca/H adjustment its target-normalized Be/Ca is $8.43\times10^{-5}$, about 15 per cent above UV025 B1 (table~\ref{tab:photoionization-pilot}). The UV025 sub-Lyman-edge filter is consequently a reproducible prescription, not an observationally selected spectrum. Possible physical departures from a blackbody include Lyman-series line transfer in intervening gas and metal-line blanketing; the latter reprocesses ultraviolet radiation in nova atmospheres \citep{schwarz01}. Such processes motivate testing non-blackbody inputs, but UV025 has not been derived from them and is not identified with Ly$\alpha$ absorption. Appendix~\ref{app:uv025} specifies the wavelength constraints and distinguishes this input perturbation from transfer within the modeled absorber.
+
+Table~\ref{tab:model-constraint-status} separates the absorption, continuum and abundance-convergence checks for the trials in table~\ref{tab:empirical-be}; subsection~\ref{sec:atomic-photoionization} details their selection. Simultaneous optical-normalization, shielding, covering and blue-wing changes remain untested.
+
+\input{tables/model_constraint_status.tex}
+
+These trials demonstrate possible large Ca-based corrections, chiefly from trace Ca II; their extrema neither give confidence limits nor exclude smaller corrections. Continuum/profile discrepancies and the Ti/Ca tension below leave the actual correction undetermined.
+
+\subsection{The elemental pattern and the origin of the absorber}
+\label{sec:absorber-origin}
+The Ni/Mn contrast is positive in all four tested prescriptions: $+0.80$ dex for CoG ionic columns, $+0.34$ for CoG-based Saha, $+0.20$ for Saha at Cloudy's mean conditions and $+1.60$ for non-LTE UV025 B1 (figure~\ref{ab}b--d). These correlated estimates share spectra, $gf$ values and extraction assumptions; conditional noise bars do not establish the significance of an elemental excess. In UV025 B1, Mn II and Ni II fractions exceed 99 per cent, contributing less than 0.01 dex to their contrast, but only four and three levels are sampled (table~\ref{tab:level-residuals}). The Cr excitation mismatch is discussed in subsection~\ref{sec:abundance-pattern}.
+
+Radioactive \beiso\ establishes nova-processed gas, but the narrow absorber could include circumbinary or accreted material \citep{williams08,aydi20}. Assessing a nuclear Ni/Mn contribution needs explicit Ni/Mn yields and initial composition: \citet{jh98} follow nuclei through $^{40}$Ca, \citet{jch01} examine Si--Ca, and the $^{64}$Ge network of \citet{starrfield20} illustrates abundance changes through Ca.
+
+For solar-composition equilibrium condensation, Ti is more refractory than Fe, Ni resembles Fe, and Mn condenses later \citep{lodders03}. Simple depletion could lower gas-phase Ti/Fe but would also tend to lower Ni/Mn. A confirmed positive Ni/Mn excess would require more than this sequence; the unknown composition, thermal history and ionization corrections prevent a unique depletion interpretation.
+
+Ti II's threshold, 13.58 eV, differs from Ca II's 11.87 eV \citep{nist10}. Ti II contains 98 per cent of Ti in UV025 B1; the 0.088 dex level residual dispersion checks its excitation, not the Ca ion fraction. The inferred $[\mathrm{Ti/Fe}]=-0.84$ and $[\mathrm{Ca/Fe}]=+0.33$ imply Ti/Ca of 0.067 solar. As both are highly refractory \citep{lodders03}, this is a tension if initial Ti/Ca were solar and depletion comparable; neither is measured.
+
+Algebraically retaining Ti, Be and the Ca II within-ion fractions, solar gas-phase Ti/Ca requires 14.8 times less total Ca and a Ca II fraction of $2.4\times10^{-3}$ instead of $1.65\times10^{-4}$. At the same observed ionic ratio, $K_g$ and Be/Ca would rise to $1.85\times10^{-3}$ and $1.09\times10^{-3}$. Without recalculated thermal, population and Fe/Balmer checks, this exposes the degeneracy rather than supplying an alternative slab or a trial-range endpoint.
+
+Ca I $\lambda4226.727$ gives little leverage: over $-810$ to $-780$ km s$^{-1}$, three local-background choices yield conditional EW bounds of about 8 m\AA\ in Ub and 14 m\AA\ in Yb. Each bound is the positive measured EW plus three times the nearby equal-window EW dispersion, maximized over backgrounds. The predicted neutral column, $1.2\times10^8$ cm$^{-2}$, gives at most 0.04 m\AA\ even entirely in the ground state.
+
+The Mg I 3838 blend and 5183 line share a lower level and check wavelength-dependent measurements and profiles (figure~\ref{cog}). Mg II 4481, from 8.86 eV levels, has no isolated LVC measurement; the Mg II 2800 doublet and Mg I 2852 lie outside HDS coverage \citep{nist10}. Mg I/Mg II is therefore unmeasured, leaving Mg and Ca abundances dependent on adopted ion/level fractions.
+
+The trial compact radius would imply 45 d of ballistic expansion at the line-of-sight speed, or launch near day 55. It is not an independently measured radius and does not corroborate the delayed bulk ejection inferred by \citet{a26}. Nor does launch date determine \beiso\ synthesis: an initial-runaway reconstruction includes pre-launch decay (subsubsection~\ref{sec:decay-corrections}).
+
+For $N_{\rm H}\simeq1.37\times10^{22}$ cm$^{-2}$, the uniform slabs have $\Delta r=N_{\rm H}/n_{\rm H}=5.4\times10^{11}$ cm (UV025 B1) and $(2.1$--$2.5)\times10^{11}$ cm (compact), or $\Delta r/r=7.9\times10^{-4}$ and $(6.7$--$8.0)\times10^{-4}$. Radial homologous expansion spans only 0.5--0.6 km s$^{-1}$ across them, about twenty times smaller than the 10.39 km s$^{-1}$ Cloudy turbulence input and much smaller than the blue wing. Shock compression and cooling could produce a thin layer \citep{hk22}. Radiative-shock models reach gas densities of $10^{13}$--$10^{14}$ cm$^{-3}$ at one to two weeks after outburst \citep{derdzinski17}; gas and electron densities need not coincide. Here $\Delta t\simeq100$ d is measured from discovery, not absorber ejection or shock formation; later collisions could create younger compressed layers. The profile evolution in appendix~\ref{app:absorption-evolution} is compatible with this possibility but does not identify the same gas across epochs or establish a shock origin or electron density.
+
+The prescribed density and velocity structures in appendix~\ref{app:density-velocity} improve absolute Fe I cores but retain Fe II deficits. These fixed-composition tests offer a possible structural description, without establishing a unique geometry or origin.
+
+An ONeMg interpretation from early N III/Al II emission and the neon-nova classification \citep{tag23} has been questioned \citep{tar24,habtie26}. From the slow evolution and narrow emission, \citet{habtie26} infer a low white-dwarf mass of about $0.7\,M_\odot$. Our absorption analysis lacks Al, Ne and CNO constraints, so its Mg/Fe and Ni/Fe cannot identify the core without the absorber's origin and mixing fraction.
+
+\citet{perron23} found weak or absent [O I--III] in 2022 August despite higher-ionization lines; \citet{rudy23} reproduced weak low-ionization emission after two years with a matter-bounded solar model. This later, volume-integrated emission need not sample the foreground absorber at $\Delta t\simeq100$ d. It therefore establishes neither oxygen depletion nor an independent density constraint or validation of that slab's abundance corrections.
+
+Our single-template, fixed-covering implementation targets a relatively separable absorber. Broad HVC-like troughs or overlapping components can mix populations, covering fractions and saturation; integrated EWs may then fail to describe a common slab (subsection~\ref{sec:hvc}). Width alone does not preclude a CoG analysis, but extension requires testing those variations across the profile. These component-specific inferences alone do not determine the mass-weighted ejecta composition. The implication is to evaluate ionization corrections for each absorber, rather than apply the large reference-slab Be/Ca correction universally.
+
+\section{Comparison novae and implications for lithium yields}
+\label{sec:comparison-novae}
+
+The shared-lower-level comparison is the principal observational result here. We then test elemental conversions using additional excitation and normalization assumptions. Comparison slabs fail the joint diagnostics, so their abundances and yield scalings remain model-sensitivity examples; no revised component abundances or mass-weighted ejecta yields are established.
+
+\subsection{Absorption profiles and empirical curves of growth}
+We reanalyse the Subaru/HDS spectra used by \citet{t16} for V5668 Sgr (2015 May 29 UT) and V2944 Oph (2015 July 3 UT), and by \citet{t15} for V339 Del (2013 October 2 UT). Figures~\ref{fig:comparison-sgr}, \ref{fig:comparison-oph}, and \ref{fig:comparison-del} show the profiles, the joint fit to the two \beiso\ II lines and the neighbouring Cr II line, and the empirical CoG. We build a separate opacity template from weak lines in each absorber. The V339 Del blend fit includes both the blue ($-1268$ km s$^{-1}$) and red ($-1103$ km s$^{-1}$) components. The comparison uses the red component.
+
+\comparisonpanel[.54]{V5668Sgr_profiles_Be_CoG.pdf}{V5668 Sgr 69 days after optical maximum (approximately 74.4 days after discovery) at $-786.2$ km s$^{-1}$ with $C_f=0.60$. (a) Velocity-aligned absorption profiles. The metal-line panels show depth-scaled fluxes and their median (dark line). The bottom row shows the observed diagnostics and the isolated \beiso\ II model profiles. (b) Observed spectrum, combined \beiso\ II and Cr II fit, isolated absorption depths, and flux residual. (c) Empirical CoG and EW residuals at the reference covering fraction. Filled circles are primary metal-line EWs, open squares are the predictions at native sampling, and white-filled symbols are diagnostic EWs (circles for \beiso\ II, squares for Ca II, and upward triangles for Na I). The solid curve is the continuous CoG.
+\par Alt text: Aligned metal profiles show a common absorption trough. The blended beryllium feature has a broad, nearly flat bottom, and the beryllium doublet lies at the shallow-slope end of the curve of growth.}{fig:comparison-sgr}
+\comparisonpanel[.54]{V2944Oph_profiles_Be_CoG.pdf}{V2944 Oph 80 days after optical maximum (approximately 95.2 days after discovery) at $-878$ km s$^{-1}$ with $C_f=0.25$. (a) Velocity-aligned absorption profiles. The metal-line panels show depth-scaled fluxes and their median (dark line). The bottom row shows the observed diagnostics and the isolated \beiso\ II model profiles. (b) Observed spectrum, combined \beiso\ II and Cr II fit, isolated absorption depths, and flux residual. (c) Empirical CoG and EW residuals at the reference covering fraction. Filled circles are primary metal-line EWs, open squares are the predictions at native sampling, and white-filled symbols are diagnostic EWs (circles for \beiso\ II, squares for Ca II, and upward triangles for Na I). The solid curve is the continuous CoG. The Na I inset uses $C_f=0.176$.
+\par Alt text: The metal lines align in velocity. The beryllium and chromium fit separates three overlapping absorptions. An inset shows the sodium diagnostic for a lower covering fraction.}{fig:comparison-oph}
+\begin{figure*}[!t]\centering\includegraphics[width=\textwidth,height=.54\textheight,keepaspectratio]{fig/V339Del_profiles_Be_CoG.pdf}\par\raggedright\caption{V339 Del 47 days after optical maximum (approximately 48.7 days after discovery) at $-1103$ km s$^{-1}$ with $C_f=0.30$. (a) Velocity-aligned absorption profiles. The metal-line panels show depth-scaled fluxes and their median (dark line). The bottom row shows the observed diagnostics and the isolated \beiso\ II model profiles. (b) Observed spectrum, combined \beiso\ II and Cr II fit, isolated absorption depths, and flux residual. (c) Empirical CoG and EW residuals at the reference covering fraction. Filled circles are primary metal-line EWs, open squares are the predictions at native sampling, and white-filled symbols are diagnostic EWs (circles for \beiso\ II, a square for Ca II, a hexagon for Ni II, and a diamond for Mn II). The solid curve is the continuous CoG. In (b), dashed and solid lines denote the blue and red velocity components. The isolated \beiso\ II profiles in (a) and the CoG in (c) refer to the red component. Mn II 3441.99\,\AA\ is provisional because of a possible Fe I blend.
+\par Alt text: The spectrum shows two velocity components in the beryllium and chromium region. The isolated red-component beryllium profiles and curve of growth are shown beside the aligned metal profiles.}\label{fig:comparison-del}\end{figure*}
+
+The CoG fits use 38, 21, and 29 primary lines at effective covering fractions of 0.60, 0.25, and 0.30 for V5668 Sgr, V2944 Oph, and V339 Del, respectively. The adopted fractions define the reference columns for the covering trials in table~\ref{tab:comparison-covering}. The overall CoG log-EW rms values are 0.146, 0.084 and 0.162 dex for V5668 Sgr, V2944 Oph and V339 Del, respectively; the Fe II subsets give 0.171, 0.082 and 0.186 dex. For V2944 Oph we explored 0.23--0.35 in the profile fits, motivated at the low end by the smoothed trough depth, and used the optical value $C_f=0.176$ for both Na I lines. The fitted \beiso\ II EWs and the measured Ca II K EWs are diagnostics with zero weight in the primary fit.
+
+The $+38$ d V339 Del spectrum illustrates strong \beiso\ II saturation in overlapping absorption components between $-1010$ and $-940$ km s$^{-1}$ (appendix~\ref{app:v339del-38d}). The ratios and mass fractions below use the distinct $-1103$ km s$^{-1}$ component at $+47$ d.
+
+Table~\ref{tab:comparison-ratios} compares the ground-level column ratios at the observing epochs. For the three comparison novae we use the shared Be doublet amplitude (expressed as the integrated opacity of the weaker 3131\,\AA\ line) and Ca II K. For V1405 Cas we use the joint Ca II H/K fit. The conventional optically thin calculation uses the deblended 3131\,\AA\ EW and Ca II K for all four novae, with column per unit EW proportional to $(f\lambda^2)^{-1}$.
+
+Saturation and covering most strongly affect V5668 Sgr. Ca H overlaps H$\epsilon$ in V5668 Sgr and V2944 Oph; the latter's Be II/Ca II ground-level ratio from Ca K is 2.71, close to V339 Del. Differential saturation can shift thin-limit ratios in either direction, and V1405 Cas also changes to a joint H/K fit. Appendix~\ref{app:comparison-ew} supplies all adopted rest EWs.
+
+To assess the sensitivity of the iron-normalized comparison, we vary the common Be II and Fe II covering fraction separately for each absorber. At each $C_f$ we refit the observed Fe II EWs at fixed excitation and the observed \beiso\ II--Cr II blend at fixed background and component velocities. We retain the reference opacity shapes, tie the two Be II lines, and refit the Cr II amplitudes for V2944 Oph and V339 Del. For V5668 Sgr this test holds Cr II at its reference optical depth. We apply the fractional changes in the Be and Fe columns, relative to the fits at each reference $C_f$, to the adopted CoG ratio.
+
+V5668 Sgr's low-covering trials poorly describe the trough: at $C_f=0.40$, 0.50 and 0.60, respectively, 219, 126 and five blend samples lie below $1-C_f$, and rms is 0.124, 0.067 and 0.033. A joint metal-CoG/velocity refit confirms the deterioration. The resulting Fe-normalized contrasts are discussed in subsubsection~\ref{sec:comparison-cog-iron}.
+
+\begin{table}[t]
+\centering
+\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{@{}lccc@{}}
+\hline
+Nova & $C_f$ (ref.; trials) & Ref.\ ratio & Trial range \\
+\hline
+V5668 Sgr  & 0.60; 0.40--1.00 & 1.31 & 0.65--4.26 \\
+V2944 Oph & 0.25; 0.23--1.00 & 0.71 & 0.50--0.76 \\
+V339 Del  & 0.30; 0.23--1.00 & 1.24 & 0.92--1.46 \\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Sensitivity of ground-level \beiso\ II/total Fe II (in units of $10^{-3}$) to a common $C_f$. The ranges span discrete trials at fixed excitation and opacity shapes. They include the low-covering stress tests, such as $C_f=0.40$ and 0.50 for V5668 Sgr, where many blend pixels lie below the model floor. The ranges describe the covering test at fixed analysis assumptions.}
+\label{tab:comparison-covering}
+\usebox{\manuscripttable}
+\end{table}
+
+\input{tables/comparison_ratios.tex}
+
+\subsection{Beryllium relative to shared Fe II lower levels}
+\label{sec:comparison-iron-ratios}
+
+For each shared lower level we form
+\[
+R_l=\frac{N_g(\beiso\,{\rm II})}{N_l({\rm Fe\,II})}.
+\]
+We invert individual Fe II EWs with each nova's covering, opacity template and finite-window response, match levels by energy and $J$, and average their logarithmic columns. This removes the Fe II total-ion extrapolation, not the Be blend-fit assumptions (including CoG-constrained Cr where applicable). Archived model EWs are recovered within 0.002 dex. Common $gf$ values are used; harmonizing 3210.444, 3213.309 and 3227.742\,\AA\ to $-1.70,-1.28,-1.08$ changes only one shared-level V5668 Sgr ratio by 0.04 dex, without changing extrema or signs. Historical global CoGs retain their original inputs. Table~\ref{tab:common-fe-levels} lists 15 shared levels: six in V1405 Cas/V5668 Sgr/V339 Del and two in all four novae.
+
+Every shared-level ratio exceeds its V1405 Cas counterpart (figure~\ref{fig:common-fe-levels}): observing-epoch contrasts are 22--83 (V5668 Sgr), 22--95 (V339 Del) and 27--37 (V2944 Oph). Scaling only Be back to discovery gives 16--60, 11--49 and 26--34 (subsubsection~\ref{sec:decay-corrections}); Fe excitation and ionization are not evolved. Thus the direction persists without extrapolating unmeasured Fe II levels, but the magnitude remains level-dependent and conditional on profiles, covering, backgrounds and atomic data. Shared Be columns and the V1405 reference correlate the ratios. Within-level bars show line differences, not confidence intervals, elemental abundances or independent measurements to average down.
+
+\input{tables/common_fe_levels.tex}
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth,keepaspectratio]{fig/common_FeII_level_comparison.pdf}
+\par\raggedright
+\caption{Beryllium relative to shared Fe II lower levels. Points give each comparison nova's $R_l$ divided by V1405 Cas, with $R_l=N_g(\beiso\,{\rm II})/N_l({\rm Fe\,II})$; unity marks V1405 Cas. (a) Observing epoch. (b) Only Be is scaled for decay since discovery, using a 53.22 d half-life and intervals of 100, 74.4, 95.2 and 48.7 d for V1405 Cas, V5668 Sgr, V2944 Oph and V339 Del. Their reference $C_f$ values are 0.80, 0.60, 0.25 and 0.30. All shared levels are displayed at categorical spacing in energy and $J$. Points use within-level logarithmic means; bars span extreme individual-transition ratios between the two novae and omit Be-fit uncertainty. A single-line level supplies no internal spread. Shared Be columns and the V1405 Cas reference correlate the points. These conditional level ratios require no total-ion extrapolation and give neither elemental Be/Fe nor confidence limits.
+\par Alt text: All comparison-to-V1405 ratios exceed unity across fifteen shared iron lower levels. The contrasts vary by level and decrease after decay scaling. Bars show within-level line differences.}
+\label{fig:common-fe-levels}
+\end{figure*}
+
+\subsubsection{Comparison using total CoG Fe II columns}
+\label{sec:comparison-cog-iron}
+
+The CoG ground-level \beiso\ II/total Fe II ratio bypasses Ca normalization while retaining the empirical Boltzmann excitation prescription. At reference coverings, V5668 Sgr and V339 Del exceed V1405 Cas by about 40 (table~\ref{tab:comparison-covering}). Decay scaling gives $1.14\times10^{-4}$ for V1405 Cas, $3.45\times10^{-3}$ for V5668 Sgr, $2.46\times10^{-3}$ for V2944 Oph and $2.33\times10^{-3}$ for V339 Del: contrasts of about 30 and 20. The covering trials give contrasts of 31--42 for V5668 Sgr at $C_f=0.60$--0.70 and 29--47 for V339 Del. Even including the poor V5668 Sgr stress tests, both exceed the fixed V1405 reference by about 20. These observing-epoch covering comparisons retain the total-Fe-II excitation extrapolation and give no lower bound with unmeasured populations free. Elemental conversions follow in subsection~\ref{sec:comparison-revised-abundances}.
+
+\subsection{Photoionization models for the comparison novae}
+\label{sec:comparison-ionization}
+
+The comparison slabs use optical normalization and CoG Fe II stops. None of the tested comparison prescriptions meets the Fe II excitation criterion together with the other available diagnostics; their elemental conversions below are conditional sensitivity examples rather than adopted abundance solutions. We test excitation and vary Fe/H and hydrogen column, using H15/H16 in V339 Del and background-sensitive Na I as a secondary check in the others. Here the dimensionless ionization parameter $U=\Phi({\rm H})/(cn_{\rm H})$ differs from the partition function $U_j$. Detailed trial grids are retained in the accompanying reproduction material; table~\ref{tab:comparison-model-checks} summarizes their diagnostic status.
+
+\subsubsection{V5668 Sgr}
+\label{sec:v5668-ionization}
+
+We normalize a 15,500 K blackbody to same-day $V=5.989$, with $E(B{-}V)=0.30$, $R_V=3.1$ \citep{shore2018sgr,ccm89} and ballistic radius $5.05\times10^{14}$ cm. Distance trials 1.20, 1.54 and 2.80 kpc \citep{takeda2022sgr,gordon2021sgr} give $\log U=-5.51$ to $-4.78$ at $\log n_{\rm H}=11.125$. At fixed composition and $\log N({\rm Fe\,II})=16.90147$, 320 Fe I/715 Fe II levels and five iterations give Ca II and Na I deficits of 0.13--0.24 and 0.20--0.57 dex. $K_g=(6.83$--$8.74)\times10^{-4}$ (last-three-iteration span $\leq0.041$ dex), implying Be/Ca of $(5.30$--$6.78)\times10^{-3}$.
+
+Using the reference opacity template with $C_f=0.60$, we predict EWs for the 19 Fe II lines from the non-LTE level columns. At the CoG stopping column, varying the distance gives rms log-EW residuals of 0.96--1.20 dex. At 1.54 kpc, varying the Fe II stopping column at fixed illumination, density and composition reduces the minimum rms to 0.84 dex. A common H15 and H16 column could not be established for this absorber, so the Balmer criterion is unavailable.
+
+A 36-case temperature/density/Fe-II-stop grid at 1.54 kpc lowers the minimum Fe II rms to 0.34 dex, still above 0.20 dex. The optimum lies at 20,000 K, $\log n_{\rm H}=10.625$ and a stop 0.85 dex above CoG. Seven cases match Ca II and Na I within 0.30 dex but have Fe II rms $\geq0.56$ dex.
+
+In the lowest-rms model, the four Ub Fe II lines with lower-level energies of 0.99--1.72 eV are stronger than observed by factors of 2.3--4.2. The six Ub lines with lower-level energies of 3.90--4.15 eV are weaker by factors of 1.2--3.2. The residuals retain their signs when the local background windows are changed. Varying the common $C_f$ from 0.50 to 1.00 at fixed model level columns and template gives a minimum rms of 0.32 dex.
+
+The 36-case grid spans Be/H of $5.8\times10^{-9}$--$7.4\times10^{-8}$ and discovery-epoch mass fractions $7.9\times10^{-8}$--$1.0\times10^{-6}$, chiefly through the hydrogen column inferred at fixed Fe/H. At the CoG stop, all are near $5.6\times10^{-7}$; over 99.8 per cent of Be is in the Be II ground level and the Ca II ground fraction remains below 0.9 per cent. These are model-sensitivity ranges.
+
+Another 28 Fe/H--$N_{\rm H}$ trials yield seven Ca II matches and two joint Ca II/Na I matches. The best Fe II rms is 0.306 dex in the hotter family at $[\mathrm{Fe/H}]=+0.30$, $\log N_{\rm H}=22.25$. Its discovery mass fraction, $7.9\times10^{-8}$, is one-seventh of the conditional CoG-stop reference. Changing Fe/H at fixed illumination, density and $N_{\rm H}$ changes this fraction by less than 0.1 per cent, identifying hydrogen depth as the main difference within these trials (table~\ref{tab:be-mass-comparison}).
+
+\subsubsection{V2944 Oph}
+\label{sec:v2944-ionization}
+
+We scale the compact V1405 Cas spectral shape to $V=11.53$, interpolated from AAVSO photometry, with $E(B{-}V)=0.59$ \citep{srivastava2016oph}, $R_V=3.1$, a trial distance of 1.8 kpc and a ballistic radius of $7.22\times10^{14}$ cm. At fixed composition we scan $\log n_{\rm H}=9.25$--10.75 with a CoG stopping column $\log N({\rm Fe\,II})=16.73488$. At $\log n_{\rm H}=10.25$ the Ca II K column is 1.39 times the observed value. The two ultraviolet trials enhance the 1050--1500 and 1550--2700\,\AA\ bands separately, with peak factors of three and smooth tapers at fixed optical normalization and hydrogen-ionizing photon flux. They give Ca II ground-level columns within 0.07 dex of the observed value.
+
+For the Fe II diagnostic, we convert the level columns to EWs using the empirical opacity template and the same sampling, integration windows and local backgrounds as in the measurements. The ratio of $N_l/g_l$ at 2.891 and 0.986 eV required by the measured EWs is 0.111--0.119 for $C_f=0.23$--0.35. The near-UV trial gives the largest model ratio, 0.0171. At $C_f=0.25$, its EWs for Fe II 4924, 5018 and 5169\,\AA\ are 5.9, 8.8 and 11.7 m\AA, compared with 84, 113 and 148 m\AA\ in the spectrum. We also fit the Na I doublet on the He I 5876\,\AA\ background using separate effective covering factors for the continuum and broad emission (equation~\ref{eq:na-background}). Varying the continuum windows, covering fraction and template width gives $\log N_g({\rm Na\,I})=12.87$--13.16. The UV trials predict $\log N_g\simeq11.9$, about a factor of ten below the lower end of this trial range.
+
+A 24-case spectrum/density/Fe-II-stop grid gives minimum Fe II rms 0.42 dex at a stop 1.05 dex above CoG. Its level ratio remains 0.0048--0.0173 versus the observed 0.111--0.119; a common post-processing column rescaling still leaves rms 0.29--0.43 dex. Four Ca II matches reach only $\log N_g({\rm Na\,I})\leq12.14$; three Na I matches overpredict Ca II by at least 1.20 dex. Be/H spans $1.8\times10^{-9}$--$2.1\times10^{-8}$, corresponding to discovery mass fractions $3.3\times10^{-8}$--$3.7\times10^{-7}$, without a joint diagnostic solution.
+
+A further 28 slabs vary Fe/H and $N_{\rm H}$ for the reference and near-UV-enhanced spectra at $\log n_{\rm H}=10.25$. The minimum Fe II rms is 0.385 dex overall and 0.417 dex among the eight trials that match the observed Ca II column within 0.30 dex. These eight trials predict $\log N_g({\rm Na\,I})\leq12.08$. The two trials in the adopted Na I range overpredict Ca II by factors of 31--32. The joint diagnostics leave the elemental abundance undetermined.
+
+\subsubsection{V339 Del}
+\label{sec:v339-ionization}
+
+We use the 2013 September 18 HST/STIS spectrum of \citet{shore2016del} to constrain the ultraviolet shape. We fit a smooth modification of the 15,500 K blackbody to the broad flux distribution from 1325 to 2825\,\AA\ after correcting for foreground reddening with $E(B-V)=0.23$ and $R_V=3.1$ \citep{shore2016del,ccm89}. We use the independent $V$ photometry of \citet{munari2013del} to scale each incident spectrum. The interpolated magnitudes are 7.91 at the STIS epoch, 8.23 at $+38$ d and 9.17 at $+47$ d, giving flux scales of 0.74 and 0.31 relative to the STIS epoch. With a distance of 4.2 kpc and ballistic radii of $3.36\times10^{14}$ and $4.63\times10^{14}$ cm, we obtain $\log U=-4.83$ and $-5.49$ for the two STIS-shaped slabs at $\log n_{\rm H}=11.25$. Carrying the ultraviolet shape forward assumes that the ultraviolet-to-optical flux ratio is unchanged over about 5 and 14 d, respectively. To test the unobserved ionizing spectrum, we also vary the 912--1250\,\AA\ band and wavelengths below 912\,\AA\ independently by up to factors of 3 and $1/3$ with smooth tapers.
+
+\begin{table*}[!t]
+\centering
+\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{@{}lp{.24\textwidth}p{.27\textwidth}p{.33\textwidth}@{}}
+\hline
+Nova & Observational inputs & Model assumptions or trials & Diagnostic checks \\
+\hline
+V5668 Sgr & Same-day $V$ flux and CoG Fe II column &
+Optically normalized blackbodies. Distance tests and a grid in temperature, density and Fe II stopping column. Additional Fe/H and $N_{\rm H}$ trials at 1.54 kpc &
+In the Fe/H--$N_{\rm H}$ grid, two trials match Ca II and the adopted Na I column. The minimum Fe II rms is 0.306 dex, above the 0.20 dex tolerance. The Balmer column is unmeasured. \\
+V2944 Oph & Interpolated $V$ flux and CoG Fe II column &
+Optically normalized V1405 Cas spectral shape. Density, Fe II stopping column and ultraviolet shape are varied. Additional trials vary Fe/H and $N_{\rm H}$. &
+The Fe/H--$N_{\rm H}$ grid gives a minimum Fe II rms of 0.385 dex overall and 0.417 dex among Ca II matches. No trial matches Ca II and the adopted Na I range together. No validated Balmer $n=2$ column is available. \\
+V339 Del & Interpolated $V$ flux, earlier STIS spectral shape and CoG Fe II column &
+Adopted distance, ballistic radius and density. STIS-shaped trials assume a fixed UV-to-optical flux ratio to $+47$ d. Additional trials vary Fe/H and $N_{\rm H}$ &
+At $+47$ d the reference Ca II column is 0.105 dex low, and the illumination trials satisfy the Na I limit. The five Fe II stopping-column trials fail both the Fe II and Balmer criteria. The Fe/H--$N_{\rm H}$ grid gives no joint Fe II and Balmer match. \\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Observational inputs, assumptions and diagnostic checks for the comparison slabs. The reference stopping columns use the CoG Fe II values. No validated Fe I/Fe II density constraint is available: V339 Del candidates remain sensitive to backgrounds and blends, and Fe I has not been quantified in the other comparison absorbers.}
+\label{tab:comparison-model-checks}
+\usebox{\manuscripttable}
+\end{table*}
+
+At $+47$ d we use the same 320 Fe I/715 Fe II levels and five iterations, stopping at $\log N({\rm Fe\,II})=16.01253$. The STIS-shaped reference gives $K_g=2.109\times10^{-3}$, Be/Ca $=5.84\times10^{-3}$ and a 0.105 dex Ca II deficit. Final-three-iteration spans are 0.0071 dex (reference) and at most 0.0241 dex (grid). FUV variants give $K_g=(1.956$--$2.413)\times10^{-3}$ and Be/Ca $=(5.42$--$6.68)\times10^{-3}$; attenuation gives the smallest Ca residual, 0.047 dex. EUV variants give $(2.100$--$2.240)\times10^{-3}$; the optically normalized blackbody gives $3.187\times10^{-3}$ and a $+0.074$ dex Ca residual. At $+38$ d, Ca II is 0.155--0.306 dex high and saturated Be II limits inference (appendix~\ref{app:v339del-38d}).
+
+Five Fe II stops at $0$, $\pm0.25$ and $\pm0.45$ dex around CoG all complete but fail excitation. For 13 lines synthesized at $C_f=0.30$, rms falls from 0.79 to 0.55 dex at the largest stop; 4.15 eV lines remain nearly tenfold too weak.
+
+The joint H15 and H16 fit shares a column, central velocity and Doppler width, using the oscillator strengths of \citet{wf09} and an instrumental FWHM of 5 km s$^{-1}$. Its center is near $-1098$ km s$^{-1}$. Across fits with different local backgrounds and velocity windows, $\log[N({\rm H\,I},n=2)/{\rm cm}^{-2}]$ spans 14.47--14.65 at full covering and 15.03--15.21 at $C_f=0.30$. The modeled columns span 13.24--13.91, with the largest still 0.55 dex below the lowest full-covering estimate. The stopping-column trials thus fail both diagnostics within the tested STIS-shaped prescription.
+
+The Balmer diagnostic constrains $n=2$, not total hydrogen or $n_e$. Fe I 3570/3749/3825 candidates depend on backgrounds and H12 blending; extrapolating H13--H16 leaves systematic H12 residuals. They remain zero-weight diagnostics without adopted Fe I columns or density. Fe I is also unquantified in the other two absorbers.
+
+Telluric water overlaps both V339 Del Na I D lines. We checked the HITRAN mask against the near-contemporaneous BD$+28^{\circ}$4211 spectrum, injected template doublets, and resampled residuals in wavelength blocks while varying the mask and local background. The largest one-sided 95 per cent upper limit is $N_g({\rm Na\,I})\lesssim1.4\times10^{12}$ cm$^{-2}$ at $C_f=0.30$, rising to about $1.7\times10^{12}$ cm$^{-2}$ at $C_f=0.25$. The six illumination trials at $+47$ d predict $(4.6$--$5.9)\times10^{11}$ cm$^{-2}$ at the adopted Na abundance.
+
+Nineteen Fe/H--$N_{\rm H}$ trials lower the best Fe II rms to 0.46 dex but give no joint match. Three Balmer matches overpredict Ca II by at least twentyfold and Na I by sevenfold. Four Ca II/Na I matches have Fe II rms $\geq0.514$ dex and discovery mass fractions $4.4\times10^{-8}$--$3.5\times10^{-7}$, chiefly reflecting $N_{\rm H}$ (table~\ref{tab:be-mass-comparison}). Fe/H remains undetermined; the STIS reference supplies only conditional elemental estimates.
+
+\subsubsection{Fe II excitation across the absorbers}
+\label{sec:comparison-excitation}
+
+The Ub Fe II residuals in V5668 Sgr change sign with excitation energy. The V339 Del Fe II stopping-column trials underpredict the 4.15 eV lines and the Balmer $n=2$ column. Rescaling all Fe II level columns at fixed relative populations leaves rms residuals of 0.26--0.39 dex in the 36 V5668 Sgr trials and 0.35--0.41 dex in the five V339 Del trials. For V2944 Oph, a separate $[\mathrm{Fe/H}]=-1.0$ trial in the Fe/H--$N_{\rm H}$ grid has an Fe II rms of 1.512 dex. Multiplying its Fe II level columns by 39 reduces the rms to 0.146 dex without recalculating the slab. This is a post-processing normalization control, distinct from the 24-model grid above; Ca II and Na I remain discrepant, so it does not establish a joint solution.
+
+The uniform-density slabs already include temperature/ionization gradients. Density structure, overlapping layers, shocks \citep{aydi20,hk22} and UV pumping remain possible, not established explanations. Unlike V1405 Cas, the comparison slabs lack equivalent rate checks and quantitative Fe I constraints; even V1405 Cas has no joint absorber--continuum solution.
+
+\subsection{Conditional elemental conversions and mass fractions}
+\label{sec:comparison-revised-abundances}
+
+We first assess conditional Saha conversions of the measured level ratios in subsection~\ref{sec:comparison-iron-ratios}. Unlike V1405 Cas in subsection~\ref{sec:lte-comparison}, the comparison absorbers lack reliable Fe I columns for a common-region Fe I/Fe II Saha density estimate. The Balmer $n=2$ column does not independently supply that local electron density. LTE abundance calculations are therefore possible at assumed densities, but the present diagnostics do not select a unique density or elemental abundance even under LTE. We hold the CoG excitation distributions and reference covering fractions fixed, assume $T_e=T_{\rm ex}$, and vary $n_e$. The conversion from ground-level \beiso\ II/total Fe II to elemental \beiso/Fe includes both the Be II excitation factor $U_{\rm Be\,II}(T_{\rm ex})/2$ and the Saha factor $f({\rm Fe\,II})/f({\rm Be\,II})$. Table~\ref{tab:comparison-saha-density} gives observing-epoch examples at three assumed densities; no decay correction is applied.
+
+Over the illustrative $n_e=10^{12}$--$10^{16}$ cm$^{-3}$ interval, Be/Fe changes by 5.4--5.7 (0.73--0.76 dex). This is neither an allowed-density interval nor a confidence bound; I--III normalization also requires higher-stage checks if extrapolated downward. The missing density constraint, rather than the photoionization-model failures, prevents selection of a unique LTE abundance. The $+38$ d V339 Del CoG permits Ti/Fe and Cr/Fe trials, but saturated Be II supplies no adopted Be column (appendix~\ref{app:v339del-38d}).
+
+\input{tables/comparison_saha_density_trials.tex}
+
+Open blue symbols in figure~\ref{fig:comparison-abundance-patterns} identify comparison slabs failing Fe II excitation. ``CoG plus Cloudy'' uses observed lower-level columns for V1405 Cas, but CoG total-Fe-II stops for comparison slabs. The resulting mass fractions lie below published-EW estimates by about 430 (V5668 Sgr) and 180 (V339 Del), chiefly through $1/K_g$ (table~\ref{tab:ca-fe-normalizations}). These failed-model examples quantify Ca-ionization sensitivity; they establish neither abundance revisions nor an allowed abundance range. V2944 Oph remains unresolved.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig/comparison_novae_abundance_patterns.pdf}
+\par\raggedright
+\caption{Column diagnostics and conditional conversions. Open blue symbols ($\dagger$) mark comparison slabs failing Fe II excitation (table~\ref{tab:comparison-model-checks}); filled blue marks the absorption-selected V1405 reference with continuum/profile mismatches (subsection~\ref{sec:beca-context}). (a) Orange circles: observing-epoch ground-level \beiso\ II/CoG Fe II; blue squares: daughter \liiso/Fe after complete decay of discovery-epoch \beiso. Connectors link estimates differing in decay reconstruction, level populations, ionization fractions and Fe normalization. The V1405 Cas Fe II stop is 0.45 dex above CoG; comparison slabs stop at CoG columns (table~\ref{tab:fe-column-contrasts}). (b) Discovery-epoch \beiso\ mass fractions from published EWs, thin EWs and slabs; V2944 Oph remains unresolved. (c) Ti/Fe (circles) and Cr/Fe (squares): ionic orange, elemental blue. Solid bars: conditional V1405 Cas measurement noise; dotted: published EW errors; dashed: V5668 Sgr Be-profile ranges at fixed Fe II. Bars omit uncertainties in total Fe, composition and illumination.
+\par Alt text: Orange marks ionic and thin-EW estimates; open blue marks comparison slabs failing the Fe II criterion. Filled blue denotes the V1405 reference. Panels compare Be/Li, Be mass fractions and Ti/Cr.}
+\label{fig:comparison-abundance-patterns}
+\end{figure}
+
+\input{tables/be_mass_fraction_comparison.tex}
+
+\subsubsection{Decay corrections}
+\label{sec:decay-corrections}
+
+We reconstruct discovery-epoch Be with $2^{\Delta t/(53.22\,\mathrm d)}$, using discovery-to-spectrum intervals of 100, 74.4, 95.2 and 48.7 d for V1405 Cas, V5668 Sgr, V2944 Oph and V339 Del. Discovery dates for the comparison novae are 2015 March 15.634, March 29.766 and 2013 August 14.584 UT \citep{banerjee2015sgr,srivastava2016oph,t15}. The V1405 factor 3.68 assumes initial-runaway synthesis; later launch does not restart decay. Discovery maximizes the correction among synthesis dates at or after discovery. An illustrative day-55 synthesis instead gives $2^{45/53.22}=1.80$, 49 per cent of the adopted factor, and UV025-equivalent daughter $A(\liiso)\simeq2.75$, Li/Fe $\simeq2.0\times10^{-5}$. This date test is unrelated to the inferred launch time. All within-nova comparisons share the same elapsed time and constant half-life; no time-dependent ionization/decay history is calculated.
+
+\subsubsection{Beryllium mass fractions and abundance normalizations}
+
+Table~\ref{tab:be-mass-comparison} lists the discovery-epoch \beiso\ mass fractions plotted in figure~\ref{fig:comparison-abundance-patterns}b. The mass fraction $X(^{7}{\rm Be})$ is the mass of that isotope divided by the total gas mass; the subscript in $X_0$ denotes reconstruction back to discovery, not a directly observed initial condition. The published ground-level \beiso\ II/Ca II column-density ratios are $8.1\pm2.0$ for V5668 Sgr and $2.5\pm1.5$ for V2944 Oph \citep[table 3]{t16}, and about 2.9 for V339 Del from \beiso\ II 3131\,\AA\ and Ca II K \citep{t15}. We use the same Ca normalization and decay factor for both EW estimates of each component.
+
+Model-based values use a fixed mass per H nucleus, $\mu_{\rm H}=1.356m_{\rm u}$:
+$X_0(\beiso)=(7/1.356)(\beiso/{\rm H})_{\rm obs}2^{\Delta t/(53.22\,{\rm d})}$.
+We retain this convention and unrounded abundances when composition changes. For another mixture,
+$X_0^{\rm mix}=X_0^{\rm tab}(1.356m_{\rm u}/\mu_{\rm H}^{\rm mix})$.
+He/CNO enrichment lowers the conversion and may also alter inferred Be/H. He/H factors 2 and 4 leave the V1405 fixed-input diagnostics nearly unchanged while He is mostly neutral (subsection~\ref{sec:atomic-photoionization}), so those checks do not determine $\mu_{\rm H}$. The tabulated values are not composition-specific mass fractions for H-poor ejecta; EW estimates retain the Ca normalization below.
+
+Let $R_{\rm EW}$ and $R_{\rm CoG}$ denote the observed ground-level \beiso\ II/Ca II ratios from the thin EW conversion and the curve of growth (table~\ref{tab:comparison-ratios}). The ratio of the two Be mass-fraction estimates is
+\begin{equation}
+\frac{X_0^{\rm EW}(^{7}{\rm Be})}{X_0^{\rm CoG+Cloudy}(^{7}{\rm Be})}
+\simeq
+\frac{R_{\rm EW}}{R_{\rm CoG}}\,
+\frac{1}{K_g}\,
+\frac{X_{\rm Ca}^{\rm EW}}{X_{\rm Ca}^{\rm eff}} .
+\label{eq:be-method-ratio}
+\end{equation}
+The common decay factor cancels. Here $X_{\rm Ca}^{\rm EW}=10^{-4.19}$ \citep{t15}. For V1405 Cas, the same conversion gives $X_{\rm Ca}^{\rm eff}=(40/1.356)({\rm Ca/H})_{\rm UV025}=1.26\times10^{-4}$, using mass number 40 for Ca. The adopted V5668 Sgr and V339 Del Be mass fractions use the Be II column and the hydrogen column inferred from Fe II. To express these results in the same form, we define the effective Ca mass fraction as $X_{\rm Ca}^{\rm eff}=(40/1.356)(^{7}{\rm Be/H})/(R_{\rm CoG}K_g)$. This is the Ca normalization that reproduces the Fe-normalized result and corresponds to matching the observed Ca II ground-level column at fixed model ion and level fractions.
+
+\begin{table*}[t]
+\centering
+\small
+\begin{lrbox}{\manuscripttable}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\hline
+Nova & $R_{\rm EW}/R_{\rm CoG}$ & $1/K_g$ &
+$X_{\rm Ca}^{\rm EW}/X_{\rm Ca}^{\rm eff}$ & Thin EW/Cloudy &
+$^{7}{\rm Be/Ca}$ & $[\mathrm{Ca/Fe}]_{\rm slab}$ & $[\mathrm{Ca/Fe}]_{\rm eff}$ \\
+\hline
+V1405 Cas & 1.62 & $8.04\times10^3$ & 0.514 & $6.7\times10^3$ & $7.35\times10^{-5}$ & $+0.33$ & $+0.33$ \\
+V5668 Sgr & 0.856 & $1.46\times10^3$ & 0.281 & $3.5\times10^2$ & $5.30\times10^{-3}$ & $+0.31$ & $+0.55$ \\
+V2944 Oph & 1.25 & \ldots & \ldots & \ldots & \ldots & $+0.31$ & \ldots \\
+V339 Del & 1.18 & $4.74\times10^2$ & 0.358 & $2.0\times10^2$ & $5.84\times10^{-3}$ & $+0.38$ & $+0.49$ \\
+\hline
+\end{tabular}
+\end{lrbox}
+\aligntablecaption{\wd\manuscripttable}
+\caption{Factors in equation~\ref{eq:be-method-ratio} and Ca and Fe normalizations for the nova absorbers.}
+\label{tab:ca-fe-normalizations}
+\usebox{\manuscripttable}
+\begin{tabnote}
+\lefttablenote
+Thin EW/Cloudy gives the mass-fraction ratios in table~\ref{tab:be-mass-comparison}; the constituent factors are rounded. The $^{7}{\rm Be/Ca}$ values are at the observing epochs. The slab and effective Ca/Fe ratios both use $A(\mathrm{Ca})_\odot=6.30$ and $A(\mathrm{Fe})_\odot=7.46$ \citep{asplund21}. The entries use UV025 B1, the 1.54 kpc V5668 Sgr model, the $\log n_{\rm H}=10.25$ V2944 Oph baseline, and the V339 Del $+47$ d STIS-shaped reference. For V2944 Oph, the slab [Ca/Fe] is an input to the trial, and Be/Ca and the effective [Ca/Fe] remain undetermined. See table~\ref{tab:comparison-model-checks} for the comparison model diagnostics.
+\end{tabnote}
+\end{table*}
+
+The ionic-ratio factors range from 0.86 to 1.62, and the mass-normalization factors from 0.28 to 0.51. By contrast, $1/K_g$ ranges from about $4.7\times10^2$ to $8.0\times10^3$. Its large value in V1405 Cas reflects the particularly small Ca II ground-level fraction in UV025 B1 and explains most of the difference among the three thin-EW to Cloudy ratios.
+
+For V5668 Sgr and V339 Del, we infer the hydrogen column from Fe II at the adopted Fe/H. We divide the CoG Be II ground-level column by the model Be II ground-level fraction and by $N_{\rm H}$. The Fe II stopping column, Fe II ion fraction and adopted Fe/H ($3.16\times10^{-5}$ for V5668 Sgr and $2.88\times10^{-5}$ for V339 Del) fix $N_{\rm H}$ at about $2.52\times10^{21}$ and $3.57\times10^{20}$ cm$^{-2}$, respectively. The resulting observing-epoch $^{7}{\rm Be/H}$ values are $4.13\times10^{-8}$ and $3.57\times10^{-8}$. With the common conversion and decay factors defined above, the discovery-epoch mass fractions are $X_0(^{7}{\rm Be})=5.62\times10^{-7}$ and $3.47\times10^{-7}$. Table~\ref{tab:be-mass-comparison} gives the equivalent daughter $A(\liiso)$ values for comparison with the CI chondrite value of 3.25 (subsection~\ref{sec:empirical-abundances}).
+
+We retain the models' Fe/H inputs (V5668 Sgr: $A(\mathrm{Fe})=7.50$; others: 7.46), but use solar 7.46 for all bracket ratios. Correcting the reference Ca II deficits at fixed fractions raises effective [Ca/Fe] by 0.24 dex (V5668 Sgr) and 0.11 dex (V339 Del), without establishing Ca enrichment. Within these reference prescriptions, Be/Ca contrasts with V1405 Cas are 72--79, versus Be/Fe contrasts 110--120 because effective Ca/Fe is larger. These slab-based elemental contrasts differ from the common-CoG ionic comparison.
+
+The comparison models quantify the contribution of $1/K_g$ in equation~(\ref{eq:be-method-ratio}) for the adopted slab prescriptions. At fixed illumination, density and composition, raising the Fe II stopping column by 0.45 dex lowers $\log K_g$ by 0.03 dex in V5668 Sgr and 0.17 dex in V339 Del. Lowering the stopping column by 0.45 dex in V339 Del raises $\log K_g$ by 0.18 dex. The inverse differential Be/Ca correction factor $1/K_g$ remains several hundred or larger in both scans, even though the Fe II excitation criterion is unmet. In V1405 Cas the individual Fe/H perturbations of $+0.30$ and $-0.30$ dex at fixed Fe II stop change $K_g$ by factors of about 0.60 and 2.15, respectively, as inferred at the same ionic ratio (table~\ref{tab:photoionization-pilot}). The change in Fe/H alters the hydrogen column and shielding. In the comparison-nova illumination trials at fixed Fe II stop, Fe II and ground-level Be II dominate their respective elements and the Fe-normalized Be mass fractions vary by less than 0.1 per cent. The stopping-column scans substantially change the inferred hydrogen columns and hence those mass fractions (table~\ref{tab:be-mass-comparison}).
+
+\subsubsection{Model-based Be/Fe and the total Fe II column}
+\label{sec:comparison-model-iron}
+
+\input{tables/fe_column_contrasts.tex}
+
+The squares in figure~\ref{fig:comparison-abundance-patterns}a show daughter \liiso/Fe after complete decay of the inferred discovery-epoch \beiso\ inventories. The reference slab retains an inherited Fe II stopping column 0.45 dex above the V1405 Cas CoG estimate; the smaller fraction in sampled lower levels accounts for most of this offset (subsection~\ref{sec:abundance-pattern}). Its Be/Fe follows from Be/H and the adopted Fe/H. The comparison slabs stop at their CoG columns, giving elemental Be/Fe equal to the ionic ratio times $f({\rm Fe\,II})/q({\rm Be\,II},g)$, where $q({\rm Be\,II},g)=f_{\rm BeII}p_{\rm BeII,g}$ is the ground-level Be II fraction of all Be (subsection~\ref{sec:ground-correction}). The V2944 Oph daughter point uses the conditional \liiso/Fe ratio from its baseline trial (subsubsection~\ref{sec:v2944-ionization}).
+
+The V1405 reference's 2.8-fold larger Fe II column drives most of the change from decay-scaled CoG contrasts 20--30 to daughter Li/Fe contrasts 58--86. The Ca-adjusted iron-rich trial raises the latter to 135--200; its Fe II stop is 0.365 dex above reference and daughter ratio 2.3 times lower (table~\ref{tab:fe-column-contrasts}). Comparison excitation still fails at stop increases of 0.85, 1.05 and 0.45 dex for V5668 Sgr, V2944 Oph and V339 Del. A deeper fixed-composition V1405 control can halve Be/Fe while passing Fe and some Balmer criteria. Stability under fixed-stop He/CNO/UV changes therefore does not constrain these total-column effects.
+
+Figure~\ref{fig:comparison-abundance-patterns} bars retain their conditional meanings: solid V1405 bars are 16th--84th measurement-noise percentiles, with local Cloudy response for elemental values; thin-EW bars propagate distinct Be 3131/Ca K windows. V5668 Sgr dashed ranges vary saturated-Be profile/background/covering at fixed metal CoG and slab, holding Ca K fixed for EWs. Common covering, Fe/H and slab systematics are additional.
+
+In the three comparison reference slabs, Ti II, Cr II and Fe II fractions exceed 0.99, so Ti/Fe and Cr/Fe ionization corrections are below 0.004 dex and the conditional elemental ratios are near solar (figure~\ref{fig:comparison-abundance-patterns}c). Their CoG extrapolations remain unvalidated by Fe II excitation. UV025 B1 instead gives $[\mathrm{Ti/Fe}]=-0.84$ and $[\mathrm{Cr/Fe}]=+0.26$.
+
+\subsection{Conditional mass and lithium-yield scalings}
+\label{sec:comparison-li-yields}
+
+The column measurements and conditional abundances refer to individual absorption components. We use the model-inferred radial hydrogen column to estimate a mass scale for the V1405 Cas LVC. If a thin shell carries this column $N_{\rm H}$ over a solid angle $\Omega$ as seen from the nova, its mass is $M_{\rm LVC}\simeq f_\Omega M_{4\pi}$, where $f_\Omega=\Omega/(4\pi)$ and
+\begin{equation}
+ M_{4\pi}=4\pi r^2 N_{\rm H}\,\mu_{\rm H},
+\end{equation}
+with the same fixed normalization $\mu_{\rm H}=1.356\,m_{\rm u}$. At fixed $r$ and $N_{\rm H}$, $M_{4\pi}$ scales with $\mu_{\rm H}$, whereas the isotope mass fraction scales inversely at fixed Be/H. The full-shell equivalent $M_{4\pi}$ is $9.1\times10^{-5}\,M_\odot$ for UV025 B1 and $1.8\times10^{-5}\,M_\odot$ for either compact trial, chiefly because of the different radii. At the reference-slab radius and $\mu_{\rm H}$, the Ca-adjusted iron-rich trial with $\log_{10}(N_{\rm H}/{\rm cm}^{-2})=22.20$ gives $1.06\times10^{-4}\,M_\odot$, 16 per cent above the reference-slab value (subsection~\ref{sec:atomic-photoionization}). Using the CoG Fe II column at fixed Fe/H, Fe II fraction and radius would lower $M_{4\pi}$ by a factor of about 2.8.
+
+The reference full-shell equivalent is close to the emission-model ejecta mass $1.1\times10^{-4}\,M_\odot$ \citep{habtie26} and one eighth of the orbital-period estimate $7.5\times10^{-4}\,M_\odot$ \citep{schaefer26}. The compact value is about 17 and 2 per cent, respectively. But projected-background covering $C_f$ does not determine the nova-centred solid angle $f_\Omega$ or its column distribution. The LVC mass and its ejecta-weighted Be contribution remain unknown.
+
+The lower ionic Be II/Fe II in V1405 Cas could reflect Be-poor processed gas or dilution only if it traces lower elemental Be/Fe at comparable Fe abundance. Delayed ejection alone does not imply later synthesis: initially formed \beiso\ also decays before launch (subsubsection~\ref{sec:decay-corrections}). If later burning involved gas already depleted in $^{3}$He, the remaining fuel could limit fresh \beiso\ production \citep{h96}. Such processing is a possibility, not established for the LVC. Its nuclear history and ejecta mass fraction remain unknown, so its conditional abundance need not represent the ejecta average.
+
+Nova yield calculations average all ejecta shortly after explosion, whereas our conditional decay-corrected estimates select individual components and the comparison slabs fail Fe II excitation. They therefore cannot establish a yield discrepancy or core composition. For scale, the V5668 Sgr/V339 Del reference fractions ($\sim10^{-7}$) overlap the lower ONe range $4.6\times10^{-8}$--$2.4\times10^{-6}$ in \citet{jh98}; V5668 Sgr lies near the CO lower end ($4.4\times10^{-7}$--$8.1\times10^{-6}$), V339 Del below it, and V1405 Cas below both. Delayed-mixing CO models reach $\sim2\times10^{-5}$ \citep{starrfield20}, 36--58 times the two comparison reference fractions.
+
+The daughter $^{7}$Li yield from ejected $^{7}$Be is approximately $M_{\rm ej}\langle X_0(^{7}{\rm Be})\rangle_{\rm ej}$ per eruption, with ejected mass $M_{\rm ej}$ and mass-weighted mean discovery-epoch fraction $\langle X_0\rangle_{\rm ej}$. The binary lifetime yield sums this product over eruptions.
+
+For this illustrative scaling we use the ejecta mass of $10^{-5}\,M_\odot$ per eruption adopted in the order-of-magnitude estimate of \citet{cescutti19}, and $10^4$ eruptions over a nova binary's lifetime \citep{romano21}. Using the V1405 Cas ejecta masses discussed above would increase the yield at fixed mass-weighted composition by factors of 11 or 75. If the reference-slab mass fractions for the V339 Del and V5668 Sgr absorbers (table~\ref{tab:be-mass-comparison}(a)), $(3.47$--$5.62)\times10^{-7}$, represented the mass-weighted composition of the entire ejecta in every eruption, the resulting \liiso\ yields would be $(3.5$--$5.6)\times10^{-12}\,M_\odot$ per eruption and $(3.5$--$5.6)\times10^{-8}\,M_\odot$ per binary over its lifetime. For comparison, the Galactic thin-disc model of \citet{cescutti19} infers an effective lifetime yield of $(1.8\pm0.6)\times10^{-5}\,M_\odot$ per binary. At the same assumed ejected mass and eruption count, its central value would correspond to a mean decay-corrected \beiso\ mass fraction of $1.8\times10^{-4}$ if the lithium came entirely from \beiso\ decay. These scalings illustrate the sensitivity to the assumed mass-weighted composition. The observed components leave the total yield per eruption and the population-integrated yield undetermined.
+
+\FloatBarrier
+\section{Conclusions}
+\label{sec:conclusions}
+For the $-793$ km s$^{-1}$ absorber of V1405 Cas at $\Delta t\simeq100$ d, the 118-line CoG gives an effective Boltzmann excitation benchmark (log-EW rms 0.0853 dex), without establishing thermal LTE or unmeasured-level populations. Separate fits give ground-level \beiso\ II/Ca II of 0.591 at $C_f=0.80$ and background B1; background/profile trials span 0.411--0.638 at fixed covering. Radioactive \beiso\ identifies nova-processed material.
+
+At the reference coverings, \beiso\ II relative to every shared measured Fe II lower level is higher in the three comparison novae. Scaling only Be back to discovery for decay gives contrasts of 16--60 for V5668 Sgr, 11--49 for V339 Del and 26--34 for V2944 Oph, without extrapolating unmeasured Fe II populations. These ionic comparisons depend on covering, profiles, backgrounds and atomic data; they give neither elemental Be/Fe nor covering-independent lower limits.
+
+No abundance-converged model has been demonstrated to reproduce continuum, detailed profiles and sampled populations jointly. UV025 B1 meets integrated Fe/Balmer criteria but requires high source luminosity (subsection~\ref{sec:beca-context}) and overpredicts the optical continuum. Optically normalized compact slabs underpredict Fe I cores; fixed-composition density peaks improve Fe I at shared local broadening but retain Fe II deficits, without an abundance-adjusted replacement (appendix~\ref{app:density-velocity}). Reference-slab rates show local non-LTE excitation. Trace Ca II permits large Be/Ca corrections, but the actual value remains undetermined; Ti/Ca exposes abundance--ionization degeneracy (subsection~\ref{sec:absorber-origin}).
+
+With prescribed populations and Fe normalizations, CoG-based Saha and UV025 non-LTE give observing-epoch \beiso/Fe of $1.41\times10^{-5}$ and $1.09\times10^{-5}$; their ground-level-to-total Be factors are 1.48 and 1.00, respectively. Their factor-of-1.30 difference partly reflects compensating Fe/ionization corrections, not an uncertainty bound (subsection~\ref{sec:abundance-pattern}). The Fe II stop remains unoptimized; absolute Be/H depends on Fe/H. The present diagnostics, lacking reliable Fe I columns, select no unique LTE/Saha abundance for the comparison novae; Balmer $n=2$ alone does not determine $n_e$. Their tested non-LTE slabs fail Fe II excitation, leaving revised abundances, including V2944 Oph, unresolved (table~\ref{tab:comparison-model-checks}).
+
+Small Be/Fe responses to He/CNO and smooth-UV changes assume fixed Fe II normalization; total-column and structured-UV uncertainty remain open. Mass fractions also assume a fixed mass per H nucleus (subsection~\ref{sec:comparison-revised-abundances}). Unknown solid-angle coverage and ejecta-average composition leave total lithium yields undetermined (subsection~\ref{sec:comparison-li-yields}). Delayed ejection demonstrates neither later synthesis nor $^{3}$He depletion; further burning of $^{3}$He-depleted gas remains an untested possibility. The absorber's origin, mixing fraction and white-dwarf composition remain open. For broad or overlapping profiles, population and covering variations must be tested and ionization corrections assessed for each absorber; contemporaneous optical/UV fluxes, Fe I/Fe II and high-order Balmer absorption would help constrain the required illumination and populations.
+
+\section*{Funding}
+This work received no specific external funding.
+
+\begin{ack}
+This research is based in part on data collected at the Subaru Telescope, which is operated by the National Astronomical Observatory of Japan. We are honored and grateful for the opportunity of observing the Universe from Maunakea, which has the cultural, historical, and natural significance in Hawaii.
+
+We thank the observers who contributed the photometry used in this study to the AAVSO International Database. We used the NIST Atomic Spectra Database \citep{nist10} for atomic reference data. This work has made use of the VALD database, operated at Uppsala University, the Institute of Astronomy RAS in Moscow, and the University of Vienna. Photoionization calculations were performed with version C25.00 of Cloudy \citep{gunasekera25}.
+OpenAI ChatGPT assisted manuscript/caption revision, alternative text, and analysis/plotting scripts. Model versions across sessions could not be verified. The authors directed the work, checked outputs against observations and numerical results, and take responsibility for this manuscript.
+\end{ack}
+
+\section*{Data Availability}
+SMOKA provides raw Subaru/HDS spectra \citep{baba02,smoka-nova-hds} for V1405 Cas (2021 April 23, June 26, August 13, November 29), V5668 Sgr (2015 May 29), V2944 Oph (2015 July 3), and V339 Del (2013 September 23, October 2). V1405 Cas June has obs-ID \texttt{o21207} and reduced-frame IDs \texttt{HDSA00150589}/\texttt{HDSA00150580} (Ub/Yb); auxiliary frame IDs are \texttt{HDSA00149452}, \texttt{HDSA00151693} and \texttt{HDSA00153346} (April/August/November).
+
+Reduced spectra, inputs, code and archived models/controls are in the GitHub archive \citep{taj26data}, V64, commit \texttt{aea3e97}. Frozen figures/scripts are in \path{figures_v64/} and \path{plotting_v64/}; \path{revision_20261219/} and archive indices give provenance, checksums and reproduction instructions.
+
+\onecolumn
+\appendix
+\input{appendix_absorption_evolution.tex}
+\FloatBarrier
+\input{excluded_lines.tex}
+\FloatBarrier
+\input{primary_lines.tex}
+\FloatBarrier
+\input{atomic_data_appendix.tex}
+\FloatBarrier
+\input{covering_appendix.tex}
+\input{uv025_spectrum_appendix.tex}
+\input{appendix_density_velocity.tex}
+\FloatBarrier
+\input{v339del_38d_appendix.tex}
+\FloatBarrier
+\input{comparison_ew_appendix.tex}
+\FloatBarrier
+
+\twocolumn
+\begin{thebibliography}{99}
+\bibitem[Arai et al.(2016)]{arai16} Arai, A., Kawakita, H., Shinnaka, Y., \& Tajitsu, A. 2016, ApJ, 830, 30
+\bibitem[Arai et al.(2021)]{arai21} Arai, A., Tajitsu, A., Kawakita, H., \& Shinnaka, Y. 2021, ApJ, 916, 44
+\bibitem[Asplund et al.(2021)]{asplund21} Asplund, M., Amarsi, A. M., \& Grevesse, N. 2021, A\&A, 653, A141
+\bibitem[Aydi et al.(2020)]{aydi20} Aydi, E., et al. 2020, ApJ, 905, 62
+\bibitem[Aydi et al.(2026)]{a26} Aydi, E., et al. 2026, Nat. Astron., 10, 271
+\bibitem[Baba et al.(2002)]{baba02} Baba, H., et al. 2002, in Astronomical Data Analysis Software and Systems XI, ed. D. A. Bohlender, D. Durand, \& T. H. Handley, ASP Conf. Ser., 281, 298
+\bibitem[Banerjee et al.(2015)]{banerjee2015sgr} Banerjee, D. P. K., et al. 2015, MNRAS, 455, L109
+\bibitem[Barklem \& Collet(2016)]{bc16} Barklem, P. S., \& Collet, R. 2016, A\&A, 588, A96
+\bibitem[Baschek et al.(1970)]{bas70} Baschek, B., Garz, T., Holweger, H., \& Richter, J. 1970, A\&A, 4, 229
+\bibitem[Cardelli et al.(1989)]{ccm89} Cardelli, J. A., Clayton, G. C., \& Mathis, J. S. 1989, ApJ, 345, 245
+\bibitem[Cescutti \& Molaro(2019)]{cescutti19} Cescutti, G., \& Molaro, P. 2019, MNRAS, 482, 4372
+\bibitem[Chatzikos et al.(2023)]{chatzikos23} Chatzikos, M., et al. 2023, Rev. Mex. Astron. Astrofis., 59, 327
+\bibitem[Chugai \& Kudryashov(2020)]{c20} Chugai, N. N., \& Kudryashov, A. D. 2020, Astron. Lett., 46, 92
+\bibitem[Clear et al.(2026)]{clear26} Clear, C. P., Uylings, P., \& Raassen, T. 2026, A\&A, 706, A120
+\bibitem[Den Hartog et al.(2011)]{dh11} Den Hartog, E. A., Lawler, J. E., Sobeck, J. S., Sneden, C., \& Cowan, J. J. 2011, ApJS, 194, 35
+\bibitem[Den Hartog et al.(2019)]{dh19} Den Hartog, E. A., et al. 2019, ApJS, 243, 33
+\bibitem[Derdzinski et al.(2017)]{derdzinski17} Derdzinski, A. M., Metzger, B. D., \& Lazzati, D. 2017, MNRAS, 469, 1314
+\bibitem[Edl\'en(1966)]{edlen66} Edl\'en, B. 1966, Metrologia, 2, 71
+\bibitem[Fuhr \& Wiese(2010)]{fw10} Fuhr, J. R., \& Wiese, W. L. 2010, J. Phys. Chem. Ref. Data, 39, 013101
+\bibitem[Fuhr et al.(1988)]{fmw88} Fuhr, J. R., Martin, G. A., \& Wiese, W. L. 1988, J. Phys. Chem. Ref. Data, 17, Suppl. 4
+\bibitem[Gordon et al.(2021)]{gordon2021sgr} Gordon, A. C., et al. 2021, ApJ, 910, 134
+\bibitem[Gunasekera et al.(2025)]{gunasekera25} Gunasekera, C. M., et al. 2025, Rev. Mex. Astron. Astrofis., 61, 120
+\bibitem[Habtie et al.(2026)]{habtie26} Habtie, G. R., Das, R., Aydi, E., \& Dubovsky, P. A. 2026, ApJ, 1008, 87
+\bibitem[Hachisu \& Kato(2022)]{hk22} Hachisu, I., \& Kato, M. 2022, ApJ, 939, 1
+\bibitem[Hernanz et al.(1996)]{h96} Hernanz, M., Jos\'e, J., Coc, A., \& Isern, J. 1996, ApJ, 465, L27
+\bibitem[Hettrich et al.(2015)]{het15} Hettrich, M., Ruster, T., Kaufmann, H., Roos, C. F., Schmiegelow, C. T., Schmidt-Kaler, F., \& Poschinger, U. G. 2015, Phys. Rev. Lett., 115, 143003
+\bibitem[Izzo et al.(2018)]{izzo18} Izzo, L., et al. 2018, MNRAS, 478, 1601
+\bibitem[Izzo et al.(2022)]{izzo22smc} Izzo, L., et al. 2022, MNRAS, 510, 5302
+\bibitem[Jos\'e \& Hernanz(1998)]{jh98} Jos\'e, J., \& Hernanz, M. 1998, ApJ, 494, 680
+\bibitem[Jos\'e et al.(2001)]{jch01} Jos\'e, J., Coc, A., \& Hernanz, M. 2001, ApJ, 560, 897
+\bibitem[Kroll \& Kock(1987)]{kk87} Kroll, S., \& Kock, M. 1987, A\&AS, 67, 225
+\bibitem[Lawler et al.(2017)]{law17} Lawler, J. E., Sneden, C., Nave, G., Den Hartog, E. A., Emraho\u{g}lu, N., \& Cowan, J. J. 2017, ApJS, 228, 10
+\bibitem[Lodders(2003)]{lodders03} Lodders, K. 2003, ApJ, 591, 1220
+\bibitem[Meir et al.(2020)]{meir20} Meir, Z., Sinhal, M., Safronova, M. S., \& Willitsch, S. 2020, Phys. Rev. A, 101, 012509
+\bibitem[Mel\'endez \& Barbuy(2009)]{mb09} Mel\'endez, J., \& Barbuy, B. 2009, A\&A, 497, 611
+\bibitem[Molaro et al.(2016)]{m16} Molaro, P., Izzo, L., Mason, E., Bonifacio, P., \& Della Valle, M. 2016, MNRAS, 463, L117
+\bibitem[Molaro et al.(2020)]{molaro20} Molaro, P., Izzo, L., Bonifacio, P., Hernanz, M., Selvelli, P., \& Della Valle, M. 2020, MNRAS, 492, 4975
+\bibitem[Molaro et al.(2022)]{m22} Molaro, P., et al. 2022, MNRAS, 509, 3258
+\bibitem[Molaro et al.(2023)]{molaro23rs} Molaro, P., et al. 2023, MNRAS, 518, 2614
+\bibitem[Munari et al.(2013)]{munari2013del} Munari, U., Henden, A., Dallaporta, S., \& Cherini, G. 2013, Inf. Bull. Var. Stars, 6080, 1
+\bibitem[Murphy \& Berengut(2014)]{murphy14} Murphy, M. T., \& Berengut, J. C. 2014, MNRAS, 438, 388
+\bibitem[National Astronomical Observatory of Japan(2026)]{smoka-nova-hds} [dataset] National Astronomical Observatory of Japan 2026 (access year), Subaru/HDS raw spectra of V1405 Cas, V5668 Sgr, V2944 Oph, and V339 Del, SMOKA, Subaru obs-ID \texttt{o21207} for V1405 Cas; targets and UTC dates in Data Availability, \url{https://smoka.nao.ac.jp/}
+\bibitem[Noguchi et al.(2002)]{nog02} Noguchi, K., et al. 2002, PASJ, 54, 855
+\bibitem[N\"ortersh\"auser et al.(2015)]{noer15} N\"ortersh\"auser, W., et al. 2015, Phys. Rev. Lett., 115, 033002
+\bibitem[O'Brian et al.(1991)]{ob91} O'Brian, T. R., Wickliffe, M. E., Lawler, J. E., Whaling, W., \& Brault, J. W. 1991, J. Opt. Soc. Am. B, 8, 1185
+\bibitem[Ou et al.(2025)]{ou25} Ou, Z.-W., Tam, P.-H. T., Wang, H.-H., Pei, S.-P., \& Huang, W.-J. 2025, Res. Astron. Astrophys., 25, 025022
+\bibitem[Page et al.(2013)]{page13streak} Page, M. J., et al. 2013, MNRAS, 436, 1684
+\bibitem[Pehlivan Rhodin et al.(2017)]{pr17} Pehlivan Rhodin, A., Hartman, H., Nilsson, H., \& J\"onsson, P. 2017, A\&A, 598, A102
+\bibitem[Perron et al.(2023)]{perron23} Perron, I., Woodward, C., Wagner, R. M., \& Starrfield, S. 2023, AAS Meeting, 241, 274.03
+\bibitem[Pickering et al.(2001)]{ptp01} Pickering, J. C., Thorne, A. P., \& Perez, R. 2001, ApJS, 132, 403
+\bibitem[Pickering et al.(2002)]{ptp02} Pickering, J. C., Thorne, A. P., \& Perez, R. 2002, ApJS, 138, 247 (erratum)
+\bibitem[Placco et al.(2021)]{placco21} Placco, V. M., et al. 2021, Res. Notes AAS, 5, 92
+\bibitem[Raassen \& Uylings(1998)]{ru98} Raassen, A. J. J., \& Uylings, P. H. M. 1998, A\&A, 340, 300
+\bibitem[Ralchenko et al.(2010)]{nist10} Ralchenko, Yu., Kramida, A. E., Reader, J., \& NIST ASD Team 2010, NIST Atomic Spectra Database (ver. 4.0.0), National Institute of Standards and Technology
+\bibitem[Rodrigo et al.(2024)]{rodrigo24} Rodrigo, C., et al. 2024, A\&A, 689, A93
+\bibitem[Romano et al.(2021)]{romano21} Romano, D., et al. 2021, A\&A, 653, A72
+\bibitem[Rudy et al.(2023)]{rudy23} Rudy, R. J., Subasavage, J. P., \& Mauerhan, J. C. 2023, Res. Notes AAS, 7, 277
+\bibitem[Ryabchikova et al.(1999)]{rya99} Ryabchikova, T. A., Piskunov, N. E., Stempels, H. C., Kupka, F., \& Weiss, W. W. 1999, Phys. Scr., T83, 162
+\bibitem[Ryabchikova et al.(2015)]{rya15} Ryabchikova, T., et al. 2015, Phys. Scr., 90, 054005
+\bibitem[Sansonetti \& Nave(2014)]{sn14} Sansonetti, C. J., \& Nave, G. 2014, ApJS, 213, 28
+\bibitem[Savage \& Sembach(1991)]{savage91} Savage, B. D., \& Sembach, K. R. 1991, ApJ, 379, 245
+\bibitem[Schaefer(2026)]{schaefer26} Schaefer, B. E. 2026, ApJ, 1011, 35
+\bibitem[Schwarz et al.(2001)]{schwarz01} Schwarz, G. J., Shore, S. N., Starrfield, S., Hauschildt, P. H., Della Valle, M., \& Baron, E. 2001, MNRAS, 320, 103
+\bibitem[Selvelli et al.(2018)]{selvelli18} Selvelli, P., Molaro, P., \& Izzo, L. 2018, MNRAS, 481, 2261
+\bibitem[Shore \& De Gennaro Aquino(2020)]{s20} Shore, S. N., \& De Gennaro Aquino, I. 2020, A\&A, 639, L12
+\bibitem[Shore et al.(2016)]{shore2016del} Shore, S. N., et al. 2016, A\&A, 590, A123
+\bibitem[Shore et al.(2018)]{shore2018sgr} Shore, S. N., Kuin, N. P., Mason, E., \& De Gennaro Aquino, I. 2018, A\&A, 619, A104
+\bibitem[Srivastava et al.(2016)]{srivastava2016oph} Srivastava, M. K., et al. 2016, MNRAS, 462, 2074
+\bibitem[Starrfield et al.(2020)]{starrfield20} Starrfield, S., Bose, M., Iliadis, C., et al. 2020, ApJ, 895, 70
+\bibitem[Taguchi et al.(2023)]{tag23} Taguchi, K., et al. 2023, ApJ, 958, 156
+\bibitem[Tajitsu(2026)]{taj26data} [dataset] Tajitsu, A. 2026, Beryllium-7 in classical novae: data and figure reproduction, GitHub, version V64 (2026 December 19), commit \texttt{aea3e97}, \url{https://github.com/chimari/V1405Cas-7Be-data/tree/aea3e97e29159bc03bdf1bb162749a8c6fa40926}
+\bibitem[Tajitsu et al.(2010)]{taj10} Tajitsu, A., Aoki, W., Kawanomoto, S., \& Narita, N. 2010, Publ. Natl. Astron. Obs. Japan, 13, 1
+\bibitem[Tajitsu et al.(2015)]{t15} Tajitsu, A., et al. 2015, Nature, 518, 381
+\bibitem[Tajitsu et al.(2016)]{t16} Tajitsu, A., et al. 2016, ApJ, 818, 191
+\bibitem[Tajitsu et al.(2026)]{taj26tau} Tajitsu, A., et al. 2026, PASJ, submitted
+\bibitem[Takeda et al.(2022)]{takeda2022sgr} Takeda, L., et al. 2022, MNRAS, 511, 1591
+\bibitem[Tarasova(2024)]{tar24} Tarasova, T. N. 2024, Astron. Lett., 50, 317
+\bibitem[Valisa et al.(2023)]{v23} Valisa, P., Munari, U., Dallaporta, S., Maitan, A., \& Vagnozzi, A. 2023, arXiv:2302.04656
+\bibitem[Ward et al.(2023)]{ward23} Ward, J. W., Li, J. J., Schwartz, J., Nave, G., Raassen, T. A. J. J., \& Uylings, P. H. M. 2023, ApJ, 959, 8
+\bibitem[Wheeler et al.(2023)]{wheeler23} Wheeler, A. J., Abruzzo, M. W., Casey, A. R., \& Ness, M. K. 2023, AJ, 165, 68
+\bibitem[Wiese \& Fuhr(2009)]{wf09} Wiese, W. L., \& Fuhr, J. R. 2009, J. Phys. Chem. Ref. Data, 38, 565
+\bibitem[Williams et al.(2008)]{williams08} Williams, R., Mason, E., Della Valle, M., \& Ederoclite, A. 2008, ApJ, 685, 451
+\bibitem[Wood et al.(2013)]{wood13} Wood, M. P., Lawler, J. E., Sneden, C., \& Cowan, J. J. 2013, ApJS, 208, 27
+\bibitem[Wood et al.(2014)]{wood14} Wood, M. P., Lawler, J. E., Den Hartog, E. A., Sneden, C., \& Cowan, J. J. 2014, ApJS, 214, 18
+\bibitem[Yan et al.(1998)]{yan98} Yan, Z.-C., Tambasco, M., \& Drake, G. W. F. 1998, Phys. Rev. A, 57, 1652
+\end{thebibliography}
+\end{document}

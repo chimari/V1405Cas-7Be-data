@@ -1,0 +1,134 @@
+\section{Ionization and abundance inference}
+\label{sec:ionization}
+We first construct an LTE excitation and Saha comparison, then use irradiated slabs to predict the observed lower-level populations without imposing a Boltzmann distribution. Subsection~\ref{sec:cloudy-grid} defines the trial radiation fields, the Fe-based model screen and the reference model BB\_062; subsection~\ref{sec:level-matching} describes the abundance adjustment and its residuals. The resulting ground-state correction provides the conversion from the measured Be II/Ca II ratio to an elemental ratio. Throughout this section, the accepted set denotes the 28 models that satisfy the numerical and Fe-EW criteria defined below.
+
+\subsection{Ionic columns and the LTE comparison}
+\label{sec:lte-comparison}
+The CoG yields conditional ionic columns under its excitation prescription, while the observed resonance doublets constrain ground-level columns. Neither quantity is an elemental abundance until the populations in unobserved levels and ionization stages are considered. We therefore distinguish three steps: the observed ionic or ground-level ratios, a Boltzmann and Saha comparison, and an inference using the level populations predicted by an irradiated slab. The CoG excitation temperature describes relative level populations and is not imposed as the kinetic temperature in the photoionization models.
+
+For the LTE comparison we use the frozen partition functions described in appendix~\ref{app:atomic-repro} and ionization energies from the compilation of \citet{bc16}. We calculate the Saha fractions in stages I--III,
+\begin{equation}
+\frac{n_{i+1}}{n_i}=\frac{2}{n_e}
+\left(\frac{2\pi m_e kT_e}{h^2}\right)^{3/2}
+\frac{U_{i+1}(T_e)}{U_i(T_e)}
+\exp\left(-\frac{\chi_{{\rm ion},i}}{kT_e}\right).
+\end{equation}
+Here $T_e$ and $n_e$ are the depth-averaged values from each accepted slab, evaluated as $\langle Q\rangle=\sum Q_k\Delta r_k/\sum\Delta r_k$. They are used only to construct the one-zone comparison; they do not replace the depth-dependent physical conditions. The accepted models have $\langle T_e\rangle=6464$--7689 K and $\langle n_e\rangle=(1.62$--$6.01)\times10^9$ cm$^{-3}$. The reference model gives 6835 K and $2.30\times10^9$ cm$^{-3}$, respectively.
+
+If $f_i$ is the fraction of an element in the observed ionization stage, the additive Saha correction to its total-ionic-column ratio relative to Fe II is $\log_{10}[f({\rm Fe\ II})/f_i]$. Figure~\ref{saha} illustrates the strong element dependence of this correction, especially for neutral Na and Mg. The ionic proxies use the CoG excitation prescription at $T_{\rm ex}=11700$ K, including the conversion from measured lower-level columns to total ionic columns. The Saha factors are then evaluated separately at the slab-averaged $T_e$ and $n_e$. This comparison therefore combines an empirical excitation prescription with a one-zone ionization calculation; it is not a self-consistent single-temperature LTE solution. An ion fraction alone cannot correct a ground-level ratio. Because the Saha fractions are nonlinear in temperature and density, their values at the slab averages need not equal integrated fractions. We use this comparison as a diagnostic, not as the adopted abundance solution.
+
+\panel{saha_ionization.pdf}{One-zone Saha comparison for the 28 accepted slab models. (a) Fractions in the observed ionization stages, calculated at each model's depth-averaged electron temperature and density. (b) Additive ionization corrections relative to Fe II, to be applied to LTE total-ionic proxies rather than directly to ground-state columns. Diamonds mark BB\_062. The horizontal offsets separate the models for visibility; their spread describes the sampled model dependence and is not a confidence interval. A Saha fraction at the slab averages is not the depth-integrated Cloudy fraction.}{saha}
+
+\subsection{Irradiated slabs and the model grid}
+\label{sec:cloudy-grid}
+We use Cloudy C25.00 to calculate the ionization, thermal balance and level populations in constant-hydrogen-density irradiated slabs; the general code framework is described by \citet{chatzikos23}. The adopted grid contains 125 blackbody conditions spanning five source temperatures, five luminosities and five hydrogen densities, plus five density trials using the archived alternative incident spectrum denoted UV025. Table~\ref{tab:cloudy-grid} specifies the sampled and fixed inputs. These are trial radiation fields for the absorber, not independent measurements of the central source.
+
+UV025 is constructed from a cooler blackbody with $\log_{10}(T_{\rm src}/{\rm K})=4.15$. Its unfiltered normalization corresponds to $\log_{10}[L/({\rm erg\,s^{-1}})]=39.657821$ at the adopted radius, chosen to preserve the incident hydrogen-ionizing photon flux of the reference blackbody. The incident spectrum is modified as
+\begin{equation}
+F_\nu^{\rm UV025}=F_\nu^{\rm parent}\exp[-0.25\,w(h\nu)],
+\label{eq:uv025}
+\end{equation}
+where $w=0$ outside 10.0--13.59 eV and $w=1$ over 10.1--13.49 eV, with smooth edges of width 0.1 eV. The imposed optical depth is 0.25, giving a plateau transmission $e^{-0.25}=0.779$. The edge functions and tabulated-spectrum verification are given in appendix~\ref{app:uv025}.
+
+The normalization is $\log_{10}[\Phi({\rm H})/({\rm cm^{-2}\,s^{-1}})]=17.106295$, defined above 13.5984346 eV. The filter leaves this ionizing part of the incident spectrum unchanged; the bolometric flux is not renormalized after filtering. UV025 tests the sensitivity to the external radiation field. It does not solve absorption and re-emission by a physical foreground screen or directly suppress internally generated Ly$\alpha$; the usual Cloudy Ly$\alpha$ treatment is retained. Its sub-Lyman-edge attenuation is a phenomenological prescription, rather than ground-state H I continuum absorption.
+
+\begin{table*}[t]
+\caption{Inputs of the adopted Cloudy grid.}
+\label{tab:cloudy-grid}
+\centering\small
+\begin{tabular}{lll}
+\hline
+Quantity & Grid or fixed input & Reference model BB\_062\\
+\hline
+Blackbody $\log_{10}(T_{\rm src}/{\rm K})$ & 4.0--4.4, step 0.1 & 4.2\\
+Blackbody $\log_{10}[L/({\rm erg\,s^{-1}})]$ & 38.970784--39.570784, step 0.15 & 39.270784\\
+$\log_{10}[n_{\rm H}/({\rm cm^{-3}})]$ & 10.0--11.0, step 0.25 & 10.5\\
+$\log_{10}(r/{\rm cm})$ & 14.83578693, fixed & same\\
+$\log_{10}({\rm Fe/H})$ & $-4.54$, fixed & same\\
+Fe II stopping column, $\log_{10}[N/({\rm cm^{-2}})]$ & 17.7, fixed & same\\
+Cloudy turbulence command (km s$^{-1}$) & 10.3894, fixed; pressure contribution disabled & same\\
+EW post-processing $b$ (km s$^{-1}$) & 11.0353, fixed & same\\
+EW covering fraction & 0.9, fixed & same\\
+UV025 parent $\log_{10}(T_{\rm src}/{\rm K})$ & 4.15, fixed; five density trials & ---\\
+UV025 filter & $\tau=0.25$ over 10.0--13.59 eV; equation~(\ref{eq:uv025}) & ---\\
+UV025 $\log_{10}[\Phi({\rm H})/({\rm cm^{-2}\,s^{-1}})]$ & 17.106295, fixed & ---\\
+\hline
+\end{tabular}
+\begin{tabnote}
+The blackbody grid contains $5^3=125$ conditions, and the tabulated UV025 family adds five. The source temperature, electron temperature and CoG excitation temperature have distinct roles. Radius, Fe/H and stopping column are fixed assumptions in this grid. The inherited turbulence input in the Cloudy calculation is distinct from the width used to convert predicted level columns to observed EWs. The full incident spectra, input abundances, level models and atomic-file hashes are retained with the calculations.
+\end{tabnote}
+\end{table*}
+
+The fixed radius is $r=6.85\times10^{14}$ cm, corresponding to $|v_{\rm LVC}|\,t$ for 793 km s$^{-1}$ and 100 days. This is a ballistic scale based on the discovery epoch and the line-of-sight velocity, not a measured three-dimensional radius or launch time. For a source emitting $Q({\rm H})$ ionizing photons per second, the incident flux is $\Phi({\rm H})=Q({\rm H})/(4\pi r^2)$. At fixed spectral shape, a change in radius can therefore be compensated by a luminosity change when specifying the incident flux; this does not guarantee an unchanged depth-dependent slab structure. The sampled luminosities are conditional on the adopted radius.
+
+Fe/H and the stopping Fe II column define the normalization and extent of each trial slab. We retain $\log_{10}({\rm Fe/H})=-4.54$ as the reference abundance scale instead of fitting an absolute hydrogen column. Accordingly, this calculation primarily constrains ratios relative to the adopted Fe normalization. The stopping value $\log_{10}[N({\rm Fe\ II})/({\rm cm^{-2}})]=17.7$ is inherited from the earlier density/column trials that admitted the reference radiation field. It is not equated with the total Fe II column inferred from a Boltzmann CoG ($\log N=17.123$). The present non-LTE comparison tests the observed lower levels and their forward-calculated EWs, rather than imposing that LTE total-ionic proxy as an additional constraint. The main grid holds the stopping column fixed; its separate sensitivity test does not make the adopted value an independently measured slab thickness.
+
+The input uses the GASS abundance mixture as its starting background and explicitly adjusts the selected elements. Molecules are disabled. The archived inputs request 320 Fe I levels, 715 Fe II levels, 100 Ti II levels, 100 Cr II levels and 305 Mg I levels. The same installed atomic files are retained across the grid, including the archived Ti II masterlist. Updating the observational $gf$ values does not imply rewriting the Cloudy atomic transition data.
+
+For runs satisfying the numerical-stability and mean-target criteria in subsection~\ref{sec:level-matching}, we forward-calculate the Fe I and Fe II EWs from the predicted level columns, using the same finite integration and background response as the measurements. The comparison uses five Fe I and 31 level-matched Fe II transitions; four Fe II lines without an adopted level match are omitted from this screening diagnostic, while remaining in the primary CoG sample. We require an rms log-EW residual of at most 0.20 dex for each ion separately. The accepted set comprises 28 conditions: 26 blackbody and two UV025 models. In BB\_062 the Fe I and Fe II rms values are 0.088 and 0.129 dex. The EW calculation is post-processing of the level columns with the adopted opacity model, not a Cloudy synthesis of the complete observed line-plus-emission spectrum. The acceptance cut defines an admissible subset of the sampled grid, not a likelihood threshold or statistical confidence region.
+
+BB\_062 provides the reference corrections and depth profiles. Its $(\log T_{\rm src},\log L,\log n_{\rm H})=(4.2,39.270784,10.5)$ condition lies at the centre of the blackbody parameter grid and preserves the reference radiation field used in the preceding trials. It satisfies the acceptance criteria but does not minimize the Fe residual: UV025\_126 gives $\max({\rm rms}_{\rm FeI},{\rm rms}_{\rm FeII})=0.117$ dex, compared with 0.129 dex for BB\_062. We retain BB\_062 as a comparison point and use all 28 accepted models to define the model range. Neither proximity to BB\_062 nor a preferred Be/Ca value enters the selection. The range is conditional on the fixed inputs in table~\ref{tab:cloudy-grid}.
+
+\subsection{Matching the observed lower levels}
+\label{sec:level-matching}
+For the abundance inference we invert the EW response for each transition to obtain $N_l/g_l$ at the adopted width and covering fraction. This step does not require the CoG Boltzmann law to describe the actual non-LTE level populations. We match the lower levels to the Cloudy atom using the archived energy and angular-momentum assignments. Lines sharing a lower level are combined by averaging their logarithmic column estimates before the different levels are given equal weight. This prevents levels represented by many transitions from dominating the abundance normalization.
+
+For element X we define the mean level-column offset
+\begin{equation}
+\Delta_{\rm X}=\frac{1}{L_{\rm X}}\sum_l
+\left[\log N_{l,\rm obs}-\log N_{l,\rm model}\right],
+\label{eq:level-adjustment}
+\end{equation}
+and update its logarithmic abundance by $\Delta_{\rm X}$, capped at 0.3 dex per step, before recomputing the slab. The targets comprise 23 distinct Ti II levels, 18 Cr II levels, three Mn II levels and three Ni II levels. Be II, Ca II and Na I use their ground levels; Mg I uses the lower level of 5183\,\AA. The auxiliary Mg I 3838 measurement is not an additional target in this abundance sequence. Matching the mean offset can leave level-dependent residuals, which are retained as model diagnostics rather than absorbed into the measurement-noise errors.
+
+Each abundance-adjustment sequence contains at most six slab calculations, each with eight internal Cloudy iterations. We require normal completion, changes below 0.005 dex in the targeted level columns between the last two internal iterations, and an absolute mean log-column residual no greater than 0.01 dex for each adjusted element. These conditions test numerical stability and mean target agreement. They do not require every lower level to agree individually or establish that the physical model is unique.
+
+To quantify the remaining population mismatch, let $r_l=\log_{10}(N_{l,\rm model}/N_{l,\rm obs})$, so that $\overline r=-\Delta_{\rm X}$, and define the centred dispersion
+\begin{equation}
+s_{\rm lev}=\left[\frac{1}{L_{\rm X}}\sum_l(r_l-\overline r)^2\right]^{1/2}.
+\label{eq:level-scatter}
+\end{equation}
+This is the rms about the mean over distinct levels, using divisor $L_{\rm X}$, rather than an observational standard error. Table~\ref{tab:level-residuals} gives the values for BB\_062 against the archived targets used in the abundance-feedback calculation. All four mean offsets are below 0.003 dex in absolute value, but Cr II retains $s_{\rm lev}=0.321$ dex and a maximum absolute residual of 0.535 dex. Its levels at 2.42--2.54 eV are overpredicted by approximately 0.28--0.48 dex, whereas those at 3.86--4.98 eV are underpredicted by approximately 0.09--0.54 dex. An abundance rescaling alone cannot remove this excitation-dependent pattern. The smaller dispersions for Ti II, Mn II and Ni II describe the sampled levels; the latter two each have only three independent levels.
+
+\begin{table}[t]
+\caption{Lower-level column residuals in BB\_062.}
+\label{tab:level-residuals}
+\centering\small
+\begin{tabular}{lrrrr}
+\hline
+Ion & $L_{\rm X}$ & $\overline r$ & $s_{\rm lev}$ & $\max|r_l|$\\
+ & & (dex) & (dex) & (dex)\\
+\hline
+Ti II & 23 & $-0.00001$ & 0.097 & 0.190\\
+Cr II & 18 & $+0.00252$ & 0.321 & 0.535\\
+Mn II & 3 & $-0.00001$ & 0.072 & 0.090\\
+Ni II & 3 & $+0.00235$ & 0.029 & 0.040\\
+\hline
+\end{tabular}
+\begin{tabnote}
+Residuals use the archived observational targets of the converged calculation, before the final optical-EW target shifts. Positive $r_l$ denotes an overpredicted level column. Values are unweighted over distinct levels; $s_{\rm lev}$ is defined in equation~(\ref{eq:level-scatter}). A single-level target cannot constrain a level-to-level dispersion.
+\end{tabnote}
+\end{table}
+
+The Cr II trend can reflect the excitation or radiative-transfer model, atomic rates, or the inferred observational level columns; these residuals do not isolate the cause. We retain its mean abundance under the equal-level weighting, but interpret small differences between Cr and other elements cautiously. The implications of these residuals for the abundance uncertainties are discussed in section~\ref{sec:uncertainties}.
+
+The adopted grid and Fe-based selection are retained when propagating the final observational updates. Small changes to four optical Ti II/Cr II EWs are applied as mean target shifts at fixed returned structure; this does not amount to rerunning the full grid with those changes or re-establishing level-by-level agreement. The separate response of the Fe stopping column is treated in the uncertainty analysis. Likewise, the Cloudy turbulence input is retained from the archived models, while the empirical EW conversion uses the updated CoG width; the present grid does not explore that input independently.
+
+V is treated separately. Its two diagnostic lines provide an LTE excitation-based ionic estimate, supplemented by the available Cloudy ion-fraction tests. It is not included in the eight-element abundance-feedback loop and does not have a 28-model non-LTE level-column interval.
+
+\subsection{Ground-state ionization corrections}
+\label{sec:ground-correction}
+For a resonance line, the conversion from ground-level column to elemental column depends both on the ion fraction and on the fraction of that ion in its ground level. If $p_{i,g}=N(i,g)/N(i)$, then $N(i,g)/N({\rm X})=f_i p_{i,g}$. For Be and Ca we therefore define
+\begin{equation}
+K_g=\frac{({\rm Be/Ca})_{\rm model}}
+{[N({\rm Be\ II},g)/N({\rm Ca\ II},g)]_{\rm model}}
+=\frac{f_{\rm CaII}p_{\rm CaII,g}}
+{f_{\rm BeII}p_{\rm BeII,g}}.
+\label{eq:ground-correction}
+\end{equation}
+The fractions here are formed from slab-integrated columns, so they include the model's depth dependence. In BB\_062, $f_{\rm BeII}=0.99988$, $f_{\rm CaII}=1.92\times10^{-4}$, and about 81 per cent of Ca II is in its ground level. These populations give $K_g=1.55\times10^{-4}$; the accepted models span $1.05\times10^{-4}$ to $3.82\times10^{-4}$ (figure~\ref{cloud}). Multiplying the measured ground-state column ratio by $K_g$ gives the elemental Be/Ca ratio at observation. This population correction contains no radioactive-decay extrapolation. The resulting abundance range and the separate lithium-equivalent convention are presented in subsection~\ref{sec:be-epoch}.
+
+\panel{cloudy_ionization.pdf}{Cloudy ground-state and ionization diagnostics at $C_f=0.9$. (a) Slab-integrated Be II and Ca II ion fractions and the fractions of those ions in their ground levels for the accepted models. (b) Ground-to-elemental Be/Ca factor $K_g$, plotted against the larger of the Fe I and Fe II log-EW rms residuals. The dotted line marks the 0.20 dex threshold; numerical stability and mean abundance-target agreement are also required. Grey points lie outside the adopted set and are shown for context. Diamonds mark BB\_062. The model spread is a conditional sensitivity range.}{cloud}
+
+The small Ca II fraction explains why similar ionization stages do not imply a small Be/Ca correction. In a hydrogen-shielded radiation field, the ionization thresholds of the two ions sample different parts of the incident spectrum; the correction must be calculated for the absorber rather than assumed to cancel. Whether the two ground-state columns accumulate over comparable slab depths is examined in the next section. For the ordinary metal abundances we use $[\mathrm{X/Fe}]=\log_{10}(\mathrm{X/Fe})-\log_{10}(\mathrm{X/Fe})_\odot$, with the present-day photospheric scale of \citet{asplund21}. That display normalization is distinct from the Cloudy starting mixture. The isotope and decay conventions for $\beiso$ are specified separately below.
+

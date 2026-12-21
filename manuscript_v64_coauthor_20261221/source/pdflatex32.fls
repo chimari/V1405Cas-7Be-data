@@ -1,0 +1,4 @@
+PWD /workspace/scratch/8bf9ea2cb284/output/V1405Cas_PASJ_Fig4_template_20261111
+INPUT /etc/texmf/web2c/texmf.cnf
+INPUT /usr/share/texmf/web2c/texmf.cnf
+INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
